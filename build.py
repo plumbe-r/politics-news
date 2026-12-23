@@ -29,7 +29,10 @@ from cards import FACTS
 from deep import DEEP
 from extras import EXAMPLES, THINKERS
 from guide import EXEMPLARS, LINKS, MODELS, PREDICT, SPOT
+from people import JUSTICES, OFFICES, PAST
 from plans import EXAM, IDEAS, MISTAKES, PLANS
+from practice import MARKS, OFFICIAL, SOURCES
+from timelines import EXAMPLE_PAGES, TIMELINES
 from topics import BY_ID, SECTIONS, TOPICS
 
 ROOT = Path(__file__).resolve().parent
@@ -374,6 +377,19 @@ def unsupported(source_text, items):
     return {n - 1 for n in range(1, len(items) + 1) if n not in kept or n in wrong}
 
 
+def outlets_for(fact, reports):
+    """Which outlets' text contains this fact: every number and name, and most of the other words."""
+    wanted = set(words(fact))
+    marks = {n.replace(",", "").strip(".") for n in re.findall(r"\d[\d,.]*", fact)}
+    marks |= {n.lower() for n in re.findall(r"(?<=[a-z,;] )[A-Z][A-Za-z’'-]+", fact)}
+    found = []
+    for report in reports:
+        text = (report["title"] + ". " + report["text"]).lower().replace(",", "")
+        if all(m in text for m in marks) and len(wanted & set(words(text))) >= 0.5 * max(1, len(wanted)):
+            found.append(report["outlet"])
+    return found
+
+
 def same_fact(one, two):
     a, b = set(words(one)), set(words(two))
     return len(a & b) >= 0.7 * max(1, min(len(a), len(b)))
@@ -436,7 +452,7 @@ def add_ai(story, region):
     if detail:
         story["detail"], used = detail, True
     if facts:
-        story["facts"], used = facts, True
+        story["facts"], used = [[f, outlets_for(f, story["reports"])] for f in facts], True
     pick = lookup.get(answer.get("statement"))
     if not pick:
         return used
@@ -543,6 +559,158 @@ def names_in(story):
         if name.lower() not in outlets and " " in name:
             found[name] += 1
     return [n for n, _ in found.most_common(12)]
+
+
+def wiki(params):
+    """Ask Wikipedia's API. Returns (pages by title, map from the asked-for title to the final one)."""
+    query = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": "2", "redirects": "1", **params})
+    request = urllib.request.Request("https://en.wikipedia.org/w/api.php?" + query, headers={
+        "User-Agent": "PoliticsNewsFeed/3.0 (student revision page; github.com/plumbe-r/politics-news)"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        result = json.loads(response.read())["query"]
+    renamed = {}
+    for change in result.get("normalized", []) + result.get("redirects", []):
+        renamed[change["from"]] = change["to"]
+    def final(title):
+        for _ in range(3):
+            title = renamed.get(title, title)
+        return title
+    return {p["title"]: p for p in result.get("pages", []) if not p.get("missing") and not p.get("invalid")}, final
+
+
+def page_url(title):
+    return "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
+
+
+def read_json(path, empty):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return empty
+
+
+def introductions(titles, limit):
+    """The opening of each Wikipedia page, trimmed."""
+    result = {}
+    for start in range(0, len(titles), 20):
+        batch = titles[start:start + 20]
+        pages, final = wiki({"prop": "extracts", "exintro": "1", "explaintext": "1", "exlimit": "20", "titles": "|".join(batch)})
+        for title in batch:
+            text = (pages.get(final(title)) or {}).get("extract") or ""
+            text = re.sub(r"\s+", " ", re.sub(r"\s*\([^()]*\)", "", text)).strip()
+            if text:
+                result[title] = shorten(text, limit)
+    return result
+
+
+def office_holder(wikitext):
+    """Read 'incumbent = [[Name]]' from the box at the top of a page about a job."""
+    text = re.sub(r"<!--.*?-->|<ref[^>/]*/>|<ref.*?</ref>", "", wikitext, flags=re.S)
+    line = re.search(r"\|\s*incumbent\s*=\s*([^\n]*)", text)
+    link = re.search(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", line[1]) if line else None
+    if not link:
+        return None
+    since = re.search(r"\|\s*incumbent_?since\s*=\s*([^\n|{<]*)", text)
+    return {"page": link[1].strip(), "name": re.sub(r"\s*\([^()]*\)$", "", link[1].strip()).split(",")[0],
+            "since": since[1].strip() if since else "", "acting": bool(re.search(r"acting", line[1], re.I))}
+
+
+def people(day):
+    """Who holds each job today. Yesterday's answers are kept in case the lookup fails."""
+    path = DATA / "people.json"
+    saved = read_json(path, {})
+    holders = saved.get("holders", {})
+    texts = saved.get("texts", {})
+    checked = saved.get("checked", "")
+    try:
+        pages, final = wiki({"prop": "revisions", "rvprop": "content", "rvslots": "main", "rvsection": "0",
+                             "titles": "|".join(o[2] for o in OFFICES)})
+        for _, job, page, *_rest in OFFICES:
+            found = pages.get(final(page))
+            holder = office_holder(found["revisions"][0]["slots"]["main"]["content"]) if found else None
+            if holder:
+                before = holders.get(job)
+                holder["changed"] = day if before and before["page"] != holder["page"] else (before or {}).get("changed", "")
+                holder["before"] = before["name"] if before and before["page"] != holder["page"] else (before or {}).get("before", "")
+                holders[job] = holder
+        texts.update(introductions(list(dict.fromkeys([h["page"] for h in holders.values()] + [j[0] for j in JUSTICES])), 650))
+        checked = day
+        print(f"People: {len(holders)} of {len(OFFICES)} jobs looked up")
+    except Exception as error:
+        print(f"People: using the last saved names ({type(error).__name__}: {error})")
+    write_json(path, {"checked": checked, "holders": holders, "texts": texts})
+    result = []
+    for group, job, page, fallback, use, topic in OFFICES:
+        holder = holders.get(job) or {"page": fallback, "name": fallback, "since": "", "changed": "", "before": "", "acting": False}
+        if holder["name"]:
+            result.append({"group": group, "name": holder["name"], "role": job + (" (acting)" if holder.get("acting") else ""), "since": holder["since"],
+                           "text": texts.get(holder["page"], ""), "use": use, "topic": topic, "live": job in holders,
+                           "new": holder["changed"], "before": holder["before"], "url": page_url(holder["page"])})
+    for name, president, joined, use in JUSTICES:
+        text = texts.get(name, "")
+        left = bool(re.search(r"\b(retired|former associate justice|was an American|served as an associate justice)\b", text[:300]))
+        result.append({"group": "US courts", "name": name, "role": "Associate Justice of the Supreme Court", "since": joined, "text": text,
+                       "use": f"Chosen by {president}. {use}", "topic": "us-court", "live": True, "left": left, "url": page_url(name)})
+    for group, name, when, summary, moments, use, topic in PAST:
+        result.append({"group": group, "name": name, "role": when, "since": "", "text": summary, "moments": moments, "use": use,
+                       "topic": topic, "url": page_url(name)})
+    return {"checked": checked, "list": result}
+
+
+def source_links():
+    """Web addresses for timeline events and classic examples, only where the page really exists."""
+    path = DATA / "links.json"
+    known = read_json(path, {})
+    titles = sorted({e[4] for t in TIMELINES for e in t["events"]} | set(EXAMPLE_PAGES.values()))
+    try:
+        fresh = {}
+        for start in range(0, len(titles), 50):
+            pages, final = wiki({"prop": "info", "titles": "|".join(titles[start:start + 50])})
+            for title in titles[start:start + 50]:
+                if final(title) in pages:
+                    fresh[title] = page_url(final(title))
+        known = fresh or known
+        print(f"Sources: {len(known)} of {len(titles)} pages found. Missing: {[t for t in titles if t not in known]}")
+    except Exception as error:
+        print(f"Sources: using saved links ({type(error).__name__}: {error})")
+    write_json(path, known)
+    return known
+
+
+def story_threads(bank, day):
+    """Follow one story across several days by linking each report to the most similar recent one."""
+    today = datetime.fromisoformat(day)
+    recent = [s for s in bank if (today - datetime.fromisoformat(s["day"])).days <= 60]
+    documents = [Counter(words(s["title"]) * 2 + words(s["summary"][:220])) for s in recent]
+    spread = Counter(w for d in documents for w in d)
+    vectors = []
+    for d in documents:
+        v = {w: n * math.log(1 + len(recent) / spread[w]) for w, n in d.items()}
+        size = math.sqrt(sum(x * x for x in v.values())) or 1
+        vectors.append({w: x / size for w, x in v.items()})
+    threads = []
+    for i, story in enumerate(recent):
+        best, best_score = None, 0.0
+        for thread in threads:
+            if recent[thread[-1]]["region"] != story["region"]:
+                continue
+            if (datetime.fromisoformat(story["day"]) - datetime.fromisoformat(recent[thread[-1]]["day"])).days > 14:
+                continue
+            score = max(sum(x * vectors[m].get(w, 0) for w, x in vectors[i].items()) for m in thread[-4:])
+            if score > best_score:
+                best, best_score = thread, score
+        if best is not None and best_score >= 0.28:
+            best.append(i)
+        else:
+            threads.append([i])
+    result = []
+    for thread in threads:
+        items = [recent[i] for i in thread]
+        if len({s["day"] for s in items}) >= 2:
+            result.append({"id": items[0]["links"][0]["url"], "title": items[-1]["title"], "region": items[-1]["region"],
+                           "topic": (items[-1]["topics"] or items[0]["topics"] or [""])[0],
+                           "items": [{"day": s["day"], "title": s["title"], "url": s["links"][0]["url"], "outlet": s["links"][0]["outlet"]} for s in items]})
+    return sorted(result, key=lambda t: (t["items"][-1]["day"], len(t["items"])), reverse=True)[:40]
 
 
 def add_background(stories):
@@ -656,6 +824,9 @@ def main():
     today = {"updated": now.isoformat(timespec="seconds"), "day": day, "stories": stories,
              "explainers": explainers(items, now), "checks": checks, "status": status}
     bank = save_bank(stories, day)
+    today["threads"] = story_threads(bank, day)
+    links = source_links()
+    who = people(day)
 
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -666,11 +837,12 @@ def main():
     for each in sorted({s["day"] for s in bank}):
         write_json(SITE / "days" / f"{each}.json", [s for s in bank if s["day"] == each])
     payload = json.dumps({"today": today, "sections": SECTIONS, "topics": [
-        {**{k: v for k, v in t.items() if k != "keywords"}, "examples": EXAMPLES.get(t["id"], []),
+        {**{k: v for k, v in t.items() if k != "keywords"}, "examples": [e + [links.get(EXAMPLE_PAGES.get(e[0]), "")] for e in EXAMPLES.get(t["id"], [])],
          "thinkers": {n: THINKERS.get(n, "") for n in t.get("thinkers", [])},
          "plans": PLANS[t["id"]], "deep": DEEP[t["id"]], "cards": FACTS[t["id"]], "themes": IDEAS.get(t["id"], [])} for t in TOPICS],
          "exam": EXAM, "mistakes": MISTAKES, "icons": icons(), "models": MODELS, "exemplars": EXEMPLARS,
-         "predict": PREDICT, "links": LINKS, "spot": SPOT},
+         "predict": PREDICT, "links": LINKS, "spot": SPOT, "people": who, "marks": MARKS, "official": OFFICIAL, "sources": SOURCES,
+         "timelines": [{**t, "events": [e[:4] + [links.get(e[4], "")] for e in t["events"]]} for t in TIMELINES]},
         ensure_ascii=False)
     # "<" is escaped so that no headline can ever close the script tag
     payload = payload.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
