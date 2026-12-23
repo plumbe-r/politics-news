@@ -19,6 +19,10 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 | News outlets | `sources.json` |
 | Topics, essay debates, key terms | `topics.py` (add new debates at the end of a list) |
 | Classic examples, thinkers | `extras.py` |
+| Essay plans, exam guide | `plans.py` and `deep.py` (same order as the debates in `topics.py`) |
+| Flashcard questions | `cards.py` |
+| Model answers, predictions, links | `guide.py` |
+| Colours and layout | `static/app.css` |
 | Number of stories | `STORIES` near the top of `build.py` |
 | Update time | the `cron` lines in `.github/workflows/update.yml` (minute first, then hour) |
 | AI model | `AI_MODEL` in the same file |
@@ -33,6 +37,10 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 ## Good to know
 
 - Every day's stories are saved in `data/`. Don't delete that folder.
+- Every AI line passes four checks (names and numbers, copying, and two more AI readings). Lines that fail are removed.
+- Predictions are guesses based on past topics. Update `PREDICT` in `guide.py` after each summer's exams.
 - Your folders, notes and flashcard progress are stored in your browser, one set per device. Use **Folders > Download backup** to copy them across.
 - AI summaries, topic matches and essay angles can be wrong. Read the linked article before using it in an essay.
+- The AI writes only from the text outlets put in their feeds, so some stories have more detail than others.
+- Background notes come from Wikipedia (CC BY-SA). Icons are from Lucide (ISC) and the headline font is Figtree (OFL).
 - Headlines and blurbs belong to the outlets and always link back to them.

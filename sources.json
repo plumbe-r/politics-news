@@ -9,11 +9,14 @@
   {"name": "Left Foot Forward", "region": "uk", "kind": "comment", "leaning": "left-wing comment site", "url": "https://leftfootforward.org/feed/"},
   {"name": "The Conversation", "region": "uk", "kind": "explainer", "url": "https://theconversation.com/uk/politics/articles.atom"},
   {"name": "Commons Library", "region": "uk", "kind": "explainer", "url": "https://commonslibrary.parliament.uk/feed/"},
-
   {"name": "NPR", "region": "us", "kind": "news", "url": "https://feeds.npr.org/1014/rss.xml"},
   {"name": "Fox News", "region": "us", "kind": "news", "url": "https://moxie.foxnews.com/google-publisher/politics.xml"},
   {"name": "The Hill", "region": "us", "kind": "news", "url": "https://thehill.com/homenews/feed/"},
   {"name": "The Guardian US", "region": "us", "kind": "news", "url": "https://www.theguardian.com/us-news/us-politics/rss"},
   {"name": "BBC US", "region": "us", "kind": "news", "filter": true, "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
-  {"name": "SCOTUSblog", "region": "us", "kind": "explainer", "url": "https://www.scotusblog.com/feed/"}
+  {"name": "Stateline", "region": "us", "kind": "news", "filter": true, "url": "https://stateline.org/feed/"},
+  {"name": "SCOTUSblog", "region": "us", "kind": "explainer", "url": "https://www.scotusblog.com/feed/"},
+  {"name": "Full Fact", "region": "uk", "kind": "factcheck", "url": "https://fullfact.org/feed/all/"},
+  {"name": "FactCheck.org", "region": "us", "kind": "factcheck", "url": "https://www.factcheck.org/feed/"},
+  {"name": "PolitiFact", "region": "us", "kind": "factcheck", "url": "https://www.politifact.com/rss/factchecks/"}
 ]

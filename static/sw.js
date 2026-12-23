@@ -7,10 +7,11 @@ self.addEventListener("fetch", e => {
     const cache = await caches.open("politics-news");
     try {
       const fresh = await fetch(e.request);
-      if (fresh.ok) await cache.put(e.request, fresh.clone());
+      // Saved without the "?v=" part, so each day replaces the last instead of piling up
+      if (fresh.ok) await cache.put(e.request.url.split("?")[0], fresh.clone());
       return fresh;
     } catch (error) {
-      const old = await cache.match(e.request, {ignoreSearch: true});
+      const old = await cache.match(e.request.url.split("?")[0]);
       if (old) return old;
       throw error;
     }
