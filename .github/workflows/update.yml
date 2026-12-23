@@ -5,16 +5,14 @@ on:
     # Every morning, UK time (clock changes are handled automatically).
     - cron: "23 5 * * *"
       timezone: "Europe/London"
-    # Backup, in case GitHub is too busy to run the first one. Skips itself if today is done.
+    # Backup, in case the first one is missed or fails. Skips itself if today's page is up.
     - cron: "41 7 * * *"
       timezone: "Europe/London"
   # Adds the "Run workflow" button.
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: morning-update
@@ -24,12 +22,14 @@ env:
   AI_MODEL: "qwen2.5:7b"
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    timeout-minutes: 110
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      ready: ${{ steps.ready.outputs.ready }}
     steps:
       - uses: actions/checkout@v7
 
@@ -37,7 +37,9 @@ jobs:
         id: check
         run: |
           today="$(TZ=Europe/London date +%F)"
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"day\":\"$today\"" data/last-run.json 2>/dev/null; then
+          page="https://${GITHUB_REPOSITORY%/*}.github.io/${GITHUB_REPOSITORY#*/}/"
+          curl -fsSL "$page" -o /tmp/live.html || true
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"day\": *\"$today\", *\"stories\"" /tmp/live.html 2>/dev/null; then
             echo "Today's page is already up."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
@@ -62,19 +64,17 @@ jobs:
         if: steps.check.outputs.skip == 'false'
         run: python3 build.py
 
-      - uses: actions/configure-pages@v6
-        if: steps.check.outputs.skip == 'false'
-
       - uses: actions/upload-pages-artifact@v5
         if: steps.check.outputs.skip == 'false'
         with:
           path: site
 
-      - name: Publish
-        id: deploy
+      - name: Mark the page as ready to publish
+        id: ready
         if: steps.check.outputs.skip == 'false'
-        uses: actions/deploy-pages@v5
+        run: echo "ready=true" >> "$GITHUB_OUTPUT"
 
+      # Saved before publishing, so a publishing problem can't lose the day's stories.
       - name: Save today's stories to the example bank
         if: steps.check.outputs.skip == 'false'
         run: |
@@ -84,3 +84,40 @@ jobs:
           git diff --cached --quiet || git commit -m "Stories for $(TZ=Europe/London date +%F)"
           git pull --rebase
           git push
+
+  # A separate job, so "Re-run failed jobs" only repeats this quick part.
+  publish:
+    needs: build
+    if: ${{ !cancelled() && needs.build.outputs.ready == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.third.outputs.page_url || steps.second.outputs.page_url || steps.first.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: first
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait a minute
+        if: steps.first.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publish (second try)
+        id: second
+        if: steps.first.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait five minutes
+        if: steps.second.outcome == 'failure'
+        run: sleep 300
+
+      - name: Publish (last try)
+        id: third
+        if: steps.second.outcome == 'failure'
+        uses: actions/deploy-pages@v5
