@@ -1,0 +1,19 @@
+[
+  {"name": "BBC News", "region": "uk", "kind": "news", "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"},
+  {"name": "Sky News", "region": "uk", "kind": "news", "url": "https://feeds.skynews.com/feeds/rss/politics.xml"},
+  {"name": "The Guardian", "region": "uk", "kind": "news", "url": "https://www.theguardian.com/politics/rss"},
+  {"name": "The Telegraph", "region": "uk", "kind": "news", "url": "https://www.telegraph.co.uk/politics/rss.xml"},
+  {"name": "The Independent", "region": "uk", "kind": "news", "url": "https://www.independent.co.uk/news/uk/politics/rss"},
+  {"name": "PoliticsHome", "region": "uk", "kind": "news", "url": "https://www.politicshome.com/news/rss"},
+  {"name": "ConservativeHome", "region": "uk", "kind": "comment", "leaning": "Conservative comment site", "url": "https://conservativehome.com/feed/"},
+  {"name": "Left Foot Forward", "region": "uk", "kind": "comment", "leaning": "left-wing comment site", "url": "https://leftfootforward.org/feed/"},
+  {"name": "The Conversation", "region": "uk", "kind": "explainer", "url": "https://theconversation.com/uk/politics/articles.atom"},
+  {"name": "Commons Library", "region": "uk", "kind": "explainer", "url": "https://commonslibrary.parliament.uk/feed/"},
+
+  {"name": "NPR", "region": "us", "kind": "news", "url": "https://feeds.npr.org/1014/rss.xml"},
+  {"name": "Fox News", "region": "us", "kind": "news", "url": "https://moxie.foxnews.com/google-publisher/politics.xml"},
+  {"name": "The Hill", "region": "us", "kind": "news", "url": "https://thehill.com/homenews/feed/"},
+  {"name": "The Guardian US", "region": "us", "kind": "news", "url": "https://www.theguardian.com/us-news/us-politics/rss"},
+  {"name": "BBC US", "region": "us", "kind": "news", "filter": true, "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
+  {"name": "SCOTUSblog", "region": "us", "kind": "explainer", "url": "https://www.scotusblog.com/feed/"}
+]
