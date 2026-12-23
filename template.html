@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Division Bell</title>
+<title>Politics News Feed - A Levels</title>
 <meta name="description" content="UK and US politics every morning, matched to A-level Politics topics.">
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="Politics News">
 <link rel="apple-touch-icon" href="icon.png">
 <style>
 :root{
@@ -120,7 +121,7 @@ footer p{margin:0 0 8px;max-width:75ch}
 </head>
 <body>
 <header><div class="wrap">
-  <h1>Division Bell</h1>
+  <h1>Politics News Feed - A Levels</h1>
   <p class="date" id="date"></p>
   <p class="stale" id="stale" hidden></p>
 </div></header>
@@ -511,15 +512,15 @@ async function copyAll(list) {
   catch { toast("Your browser blocked copying"); }
 }
 function backup() {
-  const url = URL.createObjectURL(new Blob([JSON.stringify({divisionBell: 1, folders: getFolders(), notes, cards: boxes})], {type: "application/json"}));
-  const a = el("a", {href: url, download: "division-bell-folders.json"});
+  const url = URL.createObjectURL(new Blob([JSON.stringify({politicsNews: 1, folders: getFolders(), notes, cards: boxes})], {type: "application/json"}));
+  const a = el("a", {href: url, download: "politics-news-folders.json"});
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
 async function restore(file) {
   let list = null;
   let data = {};
   try { data = JSON.parse(await file.text()); list = tidy(data.folders); } catch {}
-  if (!list) return toast("That isn't a Division Bell backup file");
+  if (!list) return toast("That isn't a backup file from this app");
   for (const f of list) {                       // adds to what's here, never deletes
     const mine = findFolder(f.name);
     if (mine) Object.assign(mine.items, f.items); else getFolders().push(f);

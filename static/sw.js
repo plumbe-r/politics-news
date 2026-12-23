@@ -4,7 +4,7 @@ self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith((async () => {
-    const cache = await caches.open("division-bell");
+    const cache = await caches.open("politics-news");
     try {
       const fresh = await fetch(e.request);
       if (fresh.ok) await cache.put(e.request, fresh.clone());

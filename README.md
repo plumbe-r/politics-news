@@ -1,4 +1,4 @@
-# Division Bell
+# Politics News Feed - A Levels
 
 UK and US politics every morning, matched to A-level Politics topics. It runs on GitHub for free and doesn't use Claude.
 

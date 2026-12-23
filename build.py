@@ -1,4 +1,4 @@
-"""Division Bell: builds the morning politics page. Uses only Python's standard library.
+"""Politics News Feed - A Levels: builds the morning politics page. Uses only Python's standard library.
 
 1. Downloads each feed in sources.json (a broken feed is skipped, not fatal).
 2. Groups stories different outlets are covering and picks the biggest.
@@ -135,7 +135,7 @@ def fetch_all(sources):
     for source in sources:
         try:
             request = urllib.request.Request(source["url"], headers={
-                "User-Agent": "DivisionBell/1.0 (personal RSS reader; runs once a day)",
+                "User-Agent": "PoliticsNewsFeed/1.0 (personal RSS reader; runs once a day)",
                 "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
             with urllib.request.urlopen(request, timeout=30) as response:
                 found = parse_feed(response.read(8_000_000), source)
