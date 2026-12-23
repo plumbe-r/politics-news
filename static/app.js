@@ -1,5 +1,5 @@
 "use strict";
-const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines} = window.DATA;
+const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines, always} = window.DATA;
 const byId = Object.fromEntries(topics.map(t => [t.id, t]));
 const $ = id => document.getElementById(id);
 const main = $("main");
@@ -68,7 +68,7 @@ const tidy = list => Array.isArray(list) ? list.filter(f => f && typeof f.name =
     Array.isArray(s.topics) && Array.isArray(s.ideas)))})) : null;
 let folders = tidy(load("folders", null)) || [{name: "Elections", items: {}}];
 let notes = load("notes", {}), boxes = load("cards", {}), essays = load("essays", {}), read = load("read", []);
-let stats = load("stats", {}), hidden = load("hidden", []);     // answers per topic; stories removed from timelines
+let stats = load("stats", {}), hidden = load("hidden", []), bigPicks = load("big", {});     // answers per topic; stories removed from timelines
 const factText = f => Array.isArray(f) ? f[0] : f, factFrom = f => Array.isArray(f) ? f[1] : [];
 const saveFolders = () => store("folders", folders);
 
@@ -133,7 +133,9 @@ function noteBox(s) {
 /* ----------------------------------------------------------- story pieces */
 const chips = ids => el("ul", {class: "chips", "aria-label": "A-level topics"}, ids.filter(i => byId[i]).map(i =>
   el("li", {class: "s-" + byId[i].section}, el("a", {href: "#topic/" + i}, icon(ICON[i]), byId[i].name))));
-function tile(s, showDate) {
+const isBig = s => key(s) in bigPicks ? !!bigPicks[key(s)] : !!s.big?.length;     // your own choice beats the rules
+const bigWhy = s => s.big?.length ? s.big.join(" · ") : "Added by you";
+function tile(s, showDate, why) {
   const t = topicOf(s);
   const star = button("star", () => chooseFolders(s, () => {
     star.setAttribute("aria-pressed", String(isSaved(s)));
@@ -143,8 +145,9 @@ function tile(s, showDate) {
   return el("article", {class: "tile " + tone(s) + (read.includes(key(s)) ? " read" : "")},
     el("div", {class: "pic"}, icon(picture(s))),
     el("h3", {}, el("a", {href: storyHash(s)}, s.title)),
+    why && el("p", {class: "reason"}, icon("flame"), bigWhy(s)),
     el("p", {class: "sum"}, s.summary),
-    el("div", {class: "foot"}, el("span", {}, el("b", {}, t ? t.name : "In the news"), " · " +
+    el("div", {class: "foot"}, el("span", {}, !why && isBig(s) && el("b", {class: "flag"}, "Big news · "), el("b", {}, t ? t.name : "In the news"), " · " +
       (showDate ? niceDate(s.day) : s.links.length > 1 ? plural(s.links.length, "outlet") : s.links[0].outlet + " only")), star));
 }
 // Marks numbers, money, dates and percentages like a highlighter pen
@@ -224,6 +227,8 @@ async function viewToday(live) {
   if (lead) main.append(el("a", {class: "lead " + tone(lead), href: storyHash(lead)}, icon(picture(lead), "art"),
     el("p", {class: "kick"}, icon(picture(lead)), (topicOf(lead) || {name: "Top story"}).name),
     el("h1", {}, lead.title), el("p", {}, lead.summary), el("span", {class: "go"}, "Read the full breakdown", icon("arrow-right"))));
+  const huge = list.filter(isBig).length;
+  if (huge) main.append(el("p", {class: "bignote"}, icon("flame"), el("a", {href: "#big"}, plural(huge, "story") + " in Big news today")));
   for (const [id, name] of [["uk", "UK"], ["us", "USA"]]) {
     if (region !== "all" && region !== id) continue;
     const rest = list.filter(s => s.region === id && s !== lead);
@@ -259,6 +264,12 @@ async function viewStory(live, day, id) {
   const save = button("btn", () => chooseFolders(s, () => label2()), icon("bookmark"), el("span", {}));
   const label2 = () => save.lastChild.textContent = isSaved(s) ? "Saved" : "Save";
   label2();
+  const bigText = () => isBig(s) ? "Remove from Big news" : "Add to Big news";
+  const mark = button("btn alt", () => {
+    const now = !isBig(s);
+    if (now === !!s.big?.length) delete bigPicks[key(s)]; else bigPicks[key(s)] = now ? 1 : 0;
+    store("big", bigPicks); mark.lastChild.textContent = bigText(); toast(now ? "Added to Big news" : "Removed from Big news");
+  }, icon("flame"), el("span", {}, bigText()));
   const listen = "speechSynthesis" in window && button("btn alt", () => {
     if (speaking) { stopSpeaking(); listen.lastChild.textContent = "Listen"; return; }
     const parts = [s.title, ...(s.detail?.length ? s.detail : [s.summary])];
@@ -270,7 +281,8 @@ async function viewStory(live, day, id) {
   const top = el("div", {class: "top"}, el("h1", {}, s.title),
     el("p", {class: "small soft"}, niceDate(s.day) + " · " + reports.map(l => l.outlet).join(", ")),
     chips(s.topics.concat(s.ideas)),
-    el("div", {class: "row"}, save, listen, button("btn alt", () => copy(noteText(s), "Copied as a revision note"), icon("copy"), "Copy as note")));
+    s.big?.length > 0 && el("p", {class: "reason"}, icon("flame"), "Big news: " + bigWhy(s)),
+    el("div", {class: "row"}, save, mark, listen, button("btn alt", () => copy(noteText(s), "Copied as a revision note"), icon("copy"), "Copy as note")));
 
   const left = el("div"), side = el("aside");
   const written = s.detail && s.detail.length;
@@ -462,6 +474,26 @@ async function viewWeek(live) {
     best.length > 0 && el("div", {class: "row sec"}, button("btn alt", () => copy(best.map(noteText).join("\n\n"), "Roundup copied"), icon("copy"), "Copy as notes")));
 }
 
+/* ------------------------------------------------------------- big news */
+let bigSpan = "all", bigRegion = "all";
+async function viewBig(live) {
+  const every = (await getBank()).filter(isBig).reverse(); if (!live()) return;
+  const list = every.filter(s => (bigRegion === "all" || s.region === bigRegion) && (bigSpan === "all" || (bigSpan === "today" ? s.day === today.day : inPeriod(s, bigSpan))));
+  main.append(el("h1", {}, "Big news"), el("p", {class: "lede"}, "The major events, all in one place. They still show up in Today and Past news too."),
+    el("div", {class: "row", style: "margin-bottom:22px"}, segment("Choose a time period", PERIODS, bigSpan, id => { bigSpan = id; render(); }),
+      segment("Choose a country", [["all", "All"], ["uk", "UK"], ["us", "USA"]], bigRegion, id => { bigRegion = id; render(); })),
+    list.length ? [...new Set(list.map(s => s.day))].map(d => el("section", {class: "sec"}, el("h2", {}, niceDate(d)), el("div", {class: "grid two"}, list.filter(s => s.day === d).map(s => tile(s, false, true)))))
+      : el("div", {class: "box"}, el("p", {}, every.length ? "Nothing big for this choice. Try a longer time period or both countries." : "Nothing huge has happened since the app started. Big stories will appear here by themselves."),
+        el("p", {class: "small soft", style: "margin-top:6px"}, "You can also open any story and press Add to Big news.")),
+    el("section", {class: "region"}, el("h2", {}, "The all-time big ones"), el("p", {class: "lede"}, "Famous events that work in lots of essays, whatever is in the news."),
+      Object.entries(always).filter(([name]) => bigRegion === "all" || name === (bigRegion === "uk" ? "UK" : "USA")).map(([name, titles]) => [el("h3", {style: "margin:20px 0 10px"}, name), el("div", {class: "grid two"}, titles.map(title => {
+        const t = topics.find(x => x.examples.some(e => e[0] === title)), [, text, url] = t.examples.find(e => e[0] === title);
+        return el("div", {class: "box s-" + t.section}, el("h3", {}, title), el("p", {}, text), el("p", {class: "small", style: "margin-top:8px"}, el("a", {href: "#topic/" + t.id}, t.name), url && [" · ", out(url, "Source: Wikipedia")]));
+      }))])),
+    el("details", {class: "plan sec"}, el("summary", {}, "How stories get in here"), el("div", {}, el("p", {}, "A story counts as big if its headline reports a change of leader, an election result, a major court ruling, a big vote or new law, a change to how the country is run, a national crisis or a Budget. It also gets in if at least four outlets cover it."),
+      el("p", {style: "margin-top:8px"}, "Rules like these can miss things, so you can add or remove any story yourself."))));
+}
+
 /* ------------------------------------------------------------ past news */
 async function viewPast(live) {
   const list = (await getBank()).slice().reverse(); if (!live()) return;
@@ -497,7 +529,7 @@ function viewFolders() {
       el("div", {class: "row"}, button("btn", backup, icon("send"), "Send"), button("btn alt", () => pick.click(), icon("plus"), "Add"), pick)));
 }
 async function backup() {
-  const text = JSON.stringify({politicsNews: 3, folders, notes, cards: boxes, essays, stats});
+  const text = JSON.stringify({politicsNews: 3, folders, notes, cards: boxes, essays, stats, big: bigPicks});
   const file = new File([text], "politics-news-progress.json", {type: "application/json"});
   // Phones open the share menu; computers download the file
   if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({files: [file]})) {
@@ -515,7 +547,8 @@ async function restore(file) {
   for (const [k, v] of Object.entries(data.cards || {})) if (v && v.box >= (boxes[k]?.box || 0)) boxes[k] = {box: +v.box || 0, due: +v.due || 0};
   for (const [k, v] of Object.entries(data.essays || {})) if (v && Array.isArray(v.text) && !essays[k]) essays[k] = {text: v.text.map(String), ticks: Array.isArray(v.ticks) ? v.ticks : []};
   for (const [k, v] of Object.entries(data.stats || {})) if (byId[k] && Array.isArray(v) && v.length > (stats[k] || []).length) stats[k] = v.slice(-40).map(x => x ? 1 : 0);
-  saveFolders(); store("notes", notes); store("cards", boxes); store("essays", essays); store("stats", stats);
+  saveFolders(); store("notes", notes); store("cards", boxes); for (const [k, v] of Object.entries(data.big || {})) if (/^https?:/.test(k) && !(k in bigPicks)) bigPicks[k] = v ? 1 : 0;
+  store("essays", essays); store("stats", stats); store("big", bigPicks);
   toast("Progress added"); render();
 }
 function viewFolder(id) {
@@ -797,7 +830,7 @@ function writingPad({id, back, topic, title, aqa, minutes, before, parts, checks
 }
 
 /* ---------------------------------------------------------------- router */
-const TABS = [["today", "Today", "newspaper"], ["topics", "Topics", "landmark"], ["past", "Past news", "calendar-clock"], ["revise", "Revise", "graduation-cap"], ["folders", "Folders", "folder"]];
+const TABS = [["today", "Today", "newspaper"], ["big", "Big news", "flame"], ["topics", "Topics", "landmark"], ["past", "Past news", "calendar-clock"], ["revise", "Revise", "graduation-cap"], ["folders", "Folders", "folder"]];
 const HOME = {topic: "topics", folder: "folders", cards: "revise", quiz: "revise", terms: "revise", write: "revise", guide: "revise", marks: "revise", sources: "revise", source: "revise", weak: "revise", timelines: "topics", timeline: "topics", thread: "topics", people: "topics", arguments: "topics", week: "topics", predict: "revise", models: "revise", links: "revise", checks: "revise", story: "today"};
 const view = () => { const v = location.hash.slice(1).split("/"); return v[0] ? v : ["today"]; };
 let turn = 0, cameFrom = null, here = location.hash;
@@ -811,7 +844,7 @@ async function render() {
   await ({today: () => viewToday(live), topics: () => viewTopics(live), topic: () => viewTopic(live, a, b), past: () => viewPast(live), story: () => viewStory(live, a, b),
     folders: viewFolders, folder: () => viewFolder(+a), revise: viewRevise, cards: () => viewCards(a), quiz: () => viewQuiz(a), terms: () => viewTerms(a),
     write: () => viewWrite(a, b), guide: viewGuide, marks: viewMarks, weak: viewWeak, sources: viewSources, source: () => viewSource(+a), timelines: viewTimelines, timeline: () => viewTimeline(live, a), thread: () => viewThread(a),
-    people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: viewModels, links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
+    big: () => viewBig(live), people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: viewModels, links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
 }
 let goingBack = false;
 history.scrollRestoration = "manual";

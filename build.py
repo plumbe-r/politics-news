@@ -25,6 +25,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from big import ALWAYS, why_big
 from cards import FACTS
 from deep import DEEP
 from extras import EXAMPLES, THINKERS
@@ -825,6 +826,10 @@ def main():
              "explainers": explainers(items, now), "checks": checks, "status": status}
     bank = save_bank(stories, day)
     today["threads"] = story_threads(bank, day)
+    for story in bank + stories:             # worked out fresh each time, so better rules also apply to old stories
+        reports = [link for link in story["links"] if not link.get("comment")]
+        story["big"] = why_big([link["title"] for link in reports], len({link["outlet"] for link in reports}))
+    print(f"Big news: {sum(bool(s['big']) for s in stories)} of today's stories, {sum(bool(s['big']) for s in bank)} in all")
     links = source_links()
     who = people(day)
 
@@ -841,7 +846,7 @@ def main():
          "thinkers": {n: THINKERS.get(n, "") for n in t.get("thinkers", [])},
          "plans": PLANS[t["id"]], "deep": DEEP[t["id"]], "cards": FACTS[t["id"]], "themes": IDEAS.get(t["id"], [])} for t in TOPICS],
          "exam": EXAM, "mistakes": MISTAKES, "icons": icons(), "models": MODELS, "exemplars": EXEMPLARS,
-         "predict": PREDICT, "links": LINKS, "spot": SPOT, "people": who, "marks": MARKS, "official": OFFICIAL, "sources": SOURCES,
+         "predict": PREDICT, "links": LINKS, "spot": SPOT, "people": who, "marks": MARKS, "official": OFFICIAL, "sources": SOURCES, "always": ALWAYS,
          "timelines": [{**t, "events": [e[:4] + [links.get(e[4], "")] for e in t["events"]]} for t in TIMELINES]},
         ensure_ascii=False)
     # "<" is escaped so that no headline can ever close the script tag

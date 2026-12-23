@@ -190,6 +190,11 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 .heat a:hover span{text-decoration:underline}
 .heat i{grid-column:1/-1;grid-row:2;height:9px;border-radius:9px;background:color-mix(in srgb,var(--c) 55%,var(--mix))}
 .heat b{font-weight:500;color:var(--soft);font-size:.88rem}
+.reason{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:650;color:var(--gov)}
+.reason svg,.bignote svg{width:17px;height:17px;flex:none}
+.tile .reason{margin-top:2px}.tile:has(.reason) .pic{grid-row:1/5}.tile .reason,.tile .foot{grid-column:2}
+.flag{color:var(--gov)}
+.bignote{display:flex;align-items:center;gap:7px;margin:20px 0 26px;color:var(--gov);font-weight:650}.sec+.region,.box+.region{margin-top:48px}
 .line{list-style:none;margin:8px 0 0;padding:0 0 0 24px;border-left:2px solid color-mix(in srgb,var(--c,var(--pol)) 35%,var(--line));max-width:72ch}
 .line li{position:relative;padding:0 0 26px}.line li:last-child{padding-bottom:4px}
 .line li::before{content:"";position:absolute;left:-31px;top:.42em;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--c,var(--pol))}
@@ -230,6 +235,7 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
   nav a{flex:1;flex-direction:column;gap:3px;padding:9px 2px 8px;font-size:.74rem;border:0}
   nav a[aria-current]{color:var(--pol)}
   nav svg.i{width:23px;height:23px}
+  @media (max-width:359px){nav a{font-size:.64rem;padding-inline:0;white-space:nowrap}.seg button{padding-inline:7px}}
   footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
   html{scroll-padding-top:14px}
   .lead svg.art{top:-8%;bottom:auto;right:-12%;opacity:.13}

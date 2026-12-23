@@ -23,6 +23,7 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 | Flashcard questions | `cards.py` |
 | Model answers, predictions, links | `guide.py` |
 | History timelines | `timelines.py` |
+| What counts as Big news | `big.py` |
 | People, and which jobs are looked up | `people.py` |
 | Practice sources and mark schemes | `practice.py` |
 | Exam dates | `EXAMS` near the top of the exam code in `static/app.js` |
@@ -33,6 +34,7 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 
 ## If something goes wrong
 
+- **"Deployment failed, try again later":** this is GitHub's publishing step. The app tries three times by itself. If it still fails, open the run and press **Re-run jobs > Re-run failed jobs**, which only repeats that step.
 - **Red cross in Actions:** click the run, then the step with the cross, to see the message.
 - **An outlet is missing:** the bottom of the page lists any that didn't load. The rest still work.
 - **No AI summaries:** the page uses the outlets' own words when the AI fails or its answer doesn't match the sources.
