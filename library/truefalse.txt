@@ -1,0 +1,62 @@
+# T or F | statement | explanation | topic.   Mostly mistakes that students really make.
+F | The UK doesn't have a written constitution. | Most of it is written down, in Acts, court rulings and books. What it lacks is a single codified document. | uk-constitution
+F | Conventions can be enforced by the courts. | Courts may recognise them, but breaking one isn't illegal. The Supreme Court said so about the Sewel Convention in 2017. | uk-constitution
+T | Parliament could legally abolish the Scottish Parliament. | In law it's still sovereign. In politics it would be close to impossible without a referendum. | uk-constitution
+F | The UK is a federal state. | Power is devolved, not shared by a constitution. Westminster remains sovereign. | uk-constitution
+F | The House of Lords can block any bill it dislikes. | It can delay most bills for about a year, and money bills for a month. | uk-parliament
+T | The Speaker of the Commons gives up party membership. | The Speaker has to be neutral, votes only to break ties and by custom isn't opposed by the main parties at elections. | uk-parliament
+F | Select committees can force the government to change policy. | They publish reports. Governments must reply, usually within two months, but don't have to agree. | uk-parliament
+F | Public bill committees and select committees do the same job. | Bill committees go through one bill and then end. Select committees watch departments over time. | uk-parliament
+T | The Salisbury Convention says that the Lords shouldn't block manifesto promises. | It dates from 1945. It's less clear when no party has a majority. | uk-parliament
+F | A prime minister must win a general election to take office. | They need the confidence of the Commons. May, Johnson, Truss, Sunak and Burnham all took over between elections. | uk-executive
+F | Collective responsibility means that every minister privately agrees. | They can argue inside cabinet. They must support the decision in public or resign. | uk-executive
+T | The prime minister's powers over war and treaties come mainly from the royal prerogative. | Parliament now has a role in both, by convention or by law. | uk-executive
+F | Ministers always resign when their department makes a serious mistake. | They rarely do. Personal conduct or losing the prime minister's support is far more likely to end a career. | uk-executive
+F | The UK Supreme Court can strike down an Act of Parliament. | It can issue a declaration of incompatibility, or rule that ministers acted unlawfully. | uk-relations
+F | Leaving the EU took the UK out of the European Convention on Human Rights. | The Convention belongs to the Council of Europe, a separate body. | uk-relations
+T | The European Court of Human Rights isn't an EU court. | The EU's own court sits in Luxembourg, and this one in Strasbourg. | uk-relations
+F | Parliamentary sovereignty and popular sovereignty are the same. | One places final authority in Parliament and the other in the people. The 2016 referendum showed the tension. | uk-relations
+F | First Past the Post means that the winner gets over half the votes. | They only need more than anyone else. In 2024 one MP won with under 27%. | uk-electoral
+T | The Additional Member System gives voters two votes. | One is for a local representative, and the other is for a party list. | uk-electoral
+F | STV is used for elections to the House of Commons in Northern Ireland. | STV is for the Assembly and councils there. The Commons uses First Past the Post everywhere. | uk-electoral
+F | UK referendums are always legally binding. | Usually they're advisory. The 2011 vote on AV was an exception, because the Act required the result to be carried out. | uk-electoral
+F | Turnout has fallen at every election since 1950. | It rose at several, including every election from 2005 to 2017. | uk-democracy
+F | An insider group is always more successful than an outsider group. | Insiders can be ignored, and outsiders such as the Snowdrop Campaign have won quickly. | uk-democracy
+T | E-petitions with 100,000 signatures are considered for debate. | They aren't guaranteed one, and a debate doesn't change the law. | uk-democracy
+F | Sectional groups only care about money. | They represent the interests of their members, which can include safety and standards. | uk-democracy
+F | Short money is given to every party. | It's for opposition parties in the Commons. The governing party has the civil service. | uk-parties
+F | The Conservatives have always been against the welfare state. | One-nation Conservatives accepted and expanded it after 1951. | uk-parties
+T | Labour removed its promise of common ownership from its constitution in 1995. | Tony Blair rewrote Clause IV before he became prime minister. | uk-parties
+F | Newspapers decide who wins elections. | Research finds that readers mostly choose papers they already agree with. Setting the agenda is the stronger effect. | uk-voting
+T | In 1951 the party with the most votes lost. | Labour won more votes, and the Conservatives won more seats. | uk-voting
+F | Class no longer matters at all in voting. | It has weakened as a guide to party choice, but still shapes turnout, education and housing. | uk-voting
+F | The president of the USA can pass laws. | Only Congress legislates. A president can sign, veto, persuade or issue executive orders. | us-presidency
+F | Executive orders are mentioned in the Constitution. | They've grown out of the president's duty to carry out the law. | us-presidency
+T | A president can pardon almost anyone for federal crimes. | The pardon doesn't cover state crimes or impeachment. | us-presidency
+F | Impeachment means removal from office. | It's the accusation, made by the House. Removal needs two-thirds of the Senate, and has never happened to a president. | us-congress
+F | The vice president normally votes in the Senate. | Only to break a tie. | us-congress
+T | Every state has two senators, whatever its population. | California and Wyoming count the same. The Constitution says that no state can lose this equality without its consent. | us-congress
+F | The filibuster is in the US Constitution. | It's a Senate rule, and the Senate can change it. | us-congress
+F | A declaration of war can be made by the president alone. | The Constitution gives that to Congress. Presidents use force without declaring war. | us-congress
+F | The Constitution gives the Supreme Court the power of judicial review. | The Court claimed it in *Marbury v Madison* in 1803. | us-court
+F | *Dobbs* made abortion illegal across the USA. | It returned the decision to the states. | us-court
+F | A conservative justice always votes for conservative results. | Gorsuch wrote *Bostock*, and Roberts saved the Affordable Care Act. | us-court
+T | Congress can overturn a Supreme Court ruling on what an ordinary law means. | It can rewrite the law. If the ruling is about the Constitution, it takes an amendment. | us-court
+F | The Electoral College always elects the winner of the popular vote. | It didn't in 2000 or 2016, or three times in the nineteenth century. | us-elections
+F | A Super PAC can give money straight to a candidate. | It can spend without limit, but not donate to candidates or coordinate its spending with them. | us-elections
+T | Caucuses are meetings and primaries are ballots. | Caucuses usually have much lower turnout. | us-elections
+F | The Bill of Rights is the whole Constitution. | It's the first ten amendments, added in 1791. | us-constitution
+F | States have no power in changing the Constitution. | Three-quarters of them must ratify an amendment. | us-constitution
+T | The USA has had only 27 amendments. | Ten of them arrived together in 1791. | us-constitution
+F | British and American cabinets do the same job. | The US cabinet has no collective responsibility and can't make decisions over the president's head. | comparative
+F | Rational theory means that politicians act sensibly. | It means that they act in their own interest, given the incentives they face. | comparative
+F | Classical liberals want no state at all. | They want a minimal one. Wanting none is anarchism. | idea-liberalism
+T | Mill's harm principle would allow someone to harm only themselves. | Others may argue with them, but not force them. | idea-liberalism
+F | Conservatives are against all change. | Burke supported change in order to conserve. Reactionaries want to go backwards. | idea-conservatism
+F | Neo-liberals and neo-conservatives agree about the size of the state. | One wants it smaller in the economy, and the other wants it stronger on order and morals. | idea-conservatism
+F | All socialists want to abolish capitalism. | Social democrats and the Third Way want to tame or manage it. | idea-socialism
+F | Anarchism means wanting chaos. | It means order without rulers. | idea-anarchism
+F | Radical feminists believe that women should have the same roles as men. | They want to end patriarchy itself. Equal opportunity within the system is a liberal aim. | idea-feminism
+F | All nationalism is right-wing. | Liberal and anti-colonial nationalism have often been on the left. | idea-nationalism
+F | Shallow greens want to end economic growth. | They believe that growth can be made sustainable. Deep greens usually don't. | idea-ecologism
+F | Multiculturalism and diversity mean the same. | Diversity is a fact about a society. Multiculturalism is a view about how to respond to it. | idea-multiculturalism

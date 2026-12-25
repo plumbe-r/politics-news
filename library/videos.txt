@@ -1,0 +1,158 @@
+# Videos for each topic:  id | title
+# A "+" at the start means the app also follows that channel and picks out its new politics videos.
+# Every link is checked each morning. Any that have been taken down are hidden by themselves.
+~follow UCI_4WZYDHY9Dvb_zUq1_4HQ House of Lords
+~follow UCSMqateX8OA2s1wsOR2EgJA TLDR News
+
+@@ skills
+lzBHkzx_nJc | 30-mark essays for Components 1 and 2
+G0EHD9ZEQ0A | How to answer a 30-mark essay question
+xmw5qsAsygM | How to write a 30-mark essay: tips for high marks
+r9Eh2pCpvDs | 30-mark source questions for Components 1 and 2
+6BjwPUv9mmw | How to answer a 30-mark source question
+4zqUX-1eMsQ | How should you write 30-mark essays?
+KaDNupYUeZs | 12-mark questions: Question 1
+x9vdJzU1d94 | 12-mark questions: Question 2 and theory
+Oo0gFwOTYTU | Using liberal thinkers in an essay
+JuiSn42EHoE | Using socialist thinkers in an essay
+
+@@ uk-democracy
+mzUiKcHNoc0 | UK politics: democracy
+IcY-VNSuh1g | UK democracy, participation and parties
+oKFxu6K3F38 | Revision blast: pressure groups
+9rBRJ1vlH4Y | Types of pressure groups
+OqJ4hT1ntQQ | Are pressure groups good for democracy?
+6eRP-XlHIVg | Pressure groups and other influences
+
+@@ uk-parties
+8dyXSTjl6rA | Political parties
+hFrSktJay4M | UK parties in context
+dFZ_HRsMxbM | UK politics: topic mix
+
+@@ uk-electoral
+s7tWHJfhiyo | The problems with First Past the Post
+BoKlE1_vrYU | AV and First Past the Post explained
+G2ljLsg9UFk | First Past the Post or proportional representation?
+WDRgZns6Vgc | Electoral systems and voting behaviour
+
+@@ uk-voting
+Z-vcHd8kHHQ | The 1997 general election
+14S9a-ty2UA | Tactical voting in 1997
+xpaemDnaLiE | The 2019 general election
+O1-dZYcIq0A | Gender and voting in 2024
+954fA27uEck | Why opinion polls matter
+
+@@ uk-constitution
+dQTc5MybJmk | Revision blast: the UK constitution
+bgib9vrTPTE | The nature of the constitution
+6XsoSG7lXbE | Nature and sources of the constitution
+CwYWIEJtFlY | Sources of the constitution
+o9B27cxRoKA | Sources of the British constitution (AQA)
+jqrSyjjZ7Ks | Statute law
+NRniOVvZ1XQ | Other sources of the constitution
+qBjo44YltpU | Should it be entrenched and codified?
+qZ6KXrei8KE | UK government: devolution
++bl_4OeO7M2Y | Does devolution require a reformed constitution?
+
+@@ uk-parliament
+yZXkhyybmdM | Revision blast: Parliament
+a_VupWz4GJE | How Parliament makes laws
+EMau3rnu7ig | How laws are made in the UK
+eao0CMk124Y | From debate to law
+HBbwhozS7bw | What is the House of Lords?
+-L5nSn_mbOs | How the Lords works with the Commons
+_WQqRQiOt2w | The role of the Lords in making laws
++la_v9tPA00Y | What are select committees?
+iLvNmMJmD0w | Select committees and how they work
+
+@@ uk-executive
+90FvF6_Wjxw | Revision blast: prime minister and executive
+qlffKChGYUM | The power of the prime minister and cabinet
+fvNyNLai2js | Powers of the prime minister
+4x_wPyYoHZU | The prime minister and the executive
+WtJ_-JxRBjk | Live revision session on the prime minister
+XWPDYT6SvoE | Prime minister and cabinet (AQA)
+fzX5mz9TJJ0 | Individual and collective responsibility
+T6Ul2SwH_Tc | Collective responsibility
+
+@@ uk-relations
+sv3wTOZERmY | Introduction to the judiciary
+vUQ1D4nZGf0 | Judicial independence in the UK
++Sw8dab9JOyQ | The Supreme Court rules prorogation unlawful
+rCxJhj7tMkc | The prorogation ruling
+FFJ7IEPUUAo | News report on the prorogation ruling
+
+@@ us-constitution
+lrk4oY7UxpQ | Introduction to US government
+0bf3CwYCxXw | Separation of powers and checks and balances
+J0gosGXSgsI | Federalism
+
+@@ us-congress
+evLR90Dx79M | Congressional committees
+66f4-NKEYz4 | How a bill becomes a law
+S9lu2ICMX8A | Why did the Framers make it hard to pass laws?
+UVboes68PkQ | How Congress delegates power
+
+@@ us-presidency
+5l02sK5LovI | Presidential power
+
+@@ us-court
+mWYFwl93uCM | Judicial review
+QjLcLguoKC4 | How the Court makes decisions
+M9QBUmBNWkA | US affirmative action explained
+jQVGA1pQ2RI | The Supreme Court ends affirmative action
+
+@@ us-elections
+OUS9mM8Xbbw | Why America uses the Electoral College
+MnhFm5QVVTo | Gerrymandering
+oJXxCfwkb-o | Is gerrymandering getting worse?
+PkltAl_cO5Y | Party systems
+bOvBA7oIIgc | Interest groups
+7NK5Ay-BWB8 | The Court lifts limits on party spending, 2026
+
+@@ comparative
+8D_Cw1PomiM | Comparative approaches
+hGGDcTWDH1c | The UK and US constitutions compared
+KW-OWSOXM-Y | Democracy and participation compared
+N9WzfZZ5zJk | US and UK politics compared
+
+@@ idea-liberalism
+MyQK6RSHK0E | Liberalism: the basics
+B1e4IQNYoQQ | Liberalism basics
+Emu9vg7Kvag | Liberalism lesson
+NgcfHfnQ084 | Liberal key thinkers
+bZiWZJgJT7I | John Locke
+5-JQ17X6VNg | John Rawls
+
+@@ idea-conservatism
+DrrVOoOzbRU | Revision blast: the core ideas
+nlKHnl0G3M4 | Conservative key thinkers
+
+@@ idea-socialism
+eo_91mSXZL4 | Socialism basics
+i_stFAC4AVo | Socialist key thinkers
+fSQgCy_iIcc | Karl Marx
+
+@@ idea-feminism
+qxWgFOQ-BG8 | Feminism lesson
+
+@@ idea-nationalism
+mKfZgevdrkM | Nationalism basics
+rxMSgZUOdE8 | Nationalism lesson
+1oiLoTlwNdg | Nationalist key thinkers
+i26hOrj2MWA | Johann Gottfried von Herder
+
+@@ idea-ecologism
+YjYk_HtL7tc | Ecologism for A level, part 3
+ExXijEcimoo | Arne Naess on shallow and deep ecology
+jtMJn8tgdDg | Ecologism explained
+
+@@ idea-multiculturalism
+BCMx-k9vO5U | Multiculturalism: meaning, dimensions and debates
+2W689QD849Y | Will Kymlicka on multiculturalism
+
+@@ idea-anarchism
+OJ_qg23orFM | The history of anarchism
+HehywYxuYZU | Kropotkin's Conquest of Bread
+DrXvsfLVWeE | Anarchism, part 2
+Ut4ZRVYde6g | An interview with Murray Bookchin
