@@ -1,13 +1,14 @@
 name: Morning update
 
 on:
+  # GitHub often starts timed jobs hours late or skips them, so this looks in every half hour.
+  # It only makes a new page once each morning. Every other time it stops after a few seconds.
   schedule:
-    # Every morning, UK time (clock changes are handled automatically).
-    - cron: "23 5 * * *"
-      timezone: "Europe/London"
-    # Backup, in case the first one is missed or fails. Skips itself if today's page is up.
-    - cron: "41 7 * * *"
-      timezone: "Europe/London"
+    - cron: "13,43 * * * *"
+  # Also runs by itself whenever you upload new files.
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]
   # Adds the "Run workflow" button.
   workflow_dispatch:
 
@@ -33,18 +34,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Check whether today is already done
+      - name: Check whether this morning's page is already up
         id: check
-        run: |
-          today="$(TZ=Europe/London date +%F)"
-          page="https://${GITHUB_REPOSITORY%/*}.github.io/${GITHUB_REPOSITORY#*/}/"
-          curl -fsSL "$page" -o /tmp/live.html || true
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"day\": *\"$today\", *\"stories\"" /tmp/live.html 2>/dev/null; then
-            echo "Today's page is already up."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
+        env:
+          EVENT: ${{ github.event_name }}
+        run: python3 build.py check >> "$GITHUB_OUTPUT"
 
       # If this fails, the page is still built, using the outlets' own words.
       - name: Start the free AI
