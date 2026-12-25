@@ -1,0 +1,411 @@
+@@ idea-liberalism
+
+# Core ideas of liberalism | Core ideas 1 | A 3.3
+
+Liberalism is the water that Western politics swims in. Because it's everywhere, people stop noticing it. So let's begin with the one idea that generates all the others: **the individual comes first**.
+
+**Individualism.** Society is made of individuals, not the other way round, and each has equal moral worth. But liberals differ over what individuals are like. *Egoistical individualism* sees people as self-interested and self-reliant. *Developmental individualism*, linked to John Stuart Mill, sees people as able to grow into something better, and asks society to help.
+
+**Freedom.** If individuals matter most, they must be free to choose their own lives. This is the supreme liberal value. Not unlimited, though: Mill's **harm principle** says that power should be used over someone against their will only to prevent harm to others.
+
+**Rationalism.** Liberals trust reason. People can work out what's good for them, settle disputes by argument and improve the world. It's why liberals are optimistic about progress and suspicious of custom for its own sake.
+
+**The state.** Liberals think that it's necessary, because without it there would be chaos, but dangerous, because power corrupts. So government must rest on **consent**, an idea expressed as the **social contract**, and must be **limited** by constitutions, separation of powers and rights.
+
+**Equality.** Everyone is born equal in worth. That's **foundational equality**. It leads to **formal equality**, the same legal and political rights for all, and to **equality of opportunity**, so that people can rise by talent and effort. The outcome should be a **meritocracy**. Liberals don't generally want equal outcomes, because people make different choices.
+
+**Liberal democracy.** This joins rule by the people to protection of the individual. Notice the tension. Democracy means majority rule, and liberals fear the "**tyranny of the majority**". Many early liberals were nervous about giving everybody the vote.
+
+Look at how it fits together. Belief in reason justifies freedom, freedom demands limits on the state, and equal worth demands that freedom be for all. If you can draw those arrows, you understand the ideology. You haven't merely memorised it.
+
+> In 24-mark essays, organise by human nature, state, society and economy. Each of the ideas above slots into one of those.
+? What is the harm principle? :: Power may be used over a person against their will only to prevent harm to others.
+? What is the difference between foundational and formal equality? :: Foundational means being born equal in worth. Formal means having the same legal and political rights.
+
+# Classical and modern liberalism | Core ideas 2 | A 3.3
+
+The great quarrel in the liberal family can be put in a single question. A starving man is legally free to dine at the Ritz. *Is he free?*
+
+**Classical liberals**, from the seventeenth to the nineteenth century, say yes, in the sense that matters. Freedom is **negative**: the absence of interference. The state should keep order, enforce contracts, defend the country and get out of the way. This is the **night-watchman state**. In economics they supported ***laissez-faire***, following Adam Smith's idea that an "invisible hand" turns self-interest into general prosperity. Some went as far as **social Darwinism**: Herbert Spencer coined "survival of the fittest" and thought that helping the poor would only do them harm.
+
+**Modern liberals** looked at the slums of industrial Britain and disagreed. A person crushed by poverty, sickness or ignorance isn't free in any meaningful way. Freedom must be **positive**: the real ability to develop and to choose. T. H. Green made the case in the late nineteenth century. This calls for an **enabling state**, which provides education, healthcare and support. The Liberal government of 1906 to 1914 introduced pensions and national insurance. Beveridge designed the welfare state, and Keynes showed how governments could manage the economy to prevent mass unemployment.
+
+Is it a betrayal or a development? *The case for a break*: one side wants a minimal state and the other an active one. They define freedom differently. *The case for continuity*: both put the individual first, both want consent and constitutional limits, both support private property and capitalism, and both reject equality of outcome. Modern liberals enlarge the state **in order to** make people independent, not to run their lives. Their **means** differ and their **end** is the same.
+
+Mill stands in the doorway between the two, which is why both sides claim him.
+
+Where do you see it now? The Orange Book and social liberal wings of the Liberal Democrats are this argument, still going. **Neo-liberalism** is classical liberalism revived, and in Britain it settled in the Conservative Party.
+
+> "Different means, same end" is a strong thesis if the question is whether they agree. If you're arguing they disagree, say that a different meaning of freedom is a different *end*.
+? What is the difference between negative and positive freedom? :: Negative freedom is the absence of interference. Positive freedom is having the real ability to develop and choose.
+? What is the enabling state? :: One that helps people become free and independent through education, health and welfare.
+
+# Liberal thinkers | Core ideas 3 | A 3.3
+
+You must be able to use these five as evidence, not to recite their lives.
+
+**John Locke** (1632 to 1704). The father of liberalism. People have **natural rights** to life, liberty and property which exist before any government. We set up a state by **social contract** and only by consent. If it breaks the contract, we may remove it. *Use him for*: limited government. The American Declaration of Independence is practically Locke with better rhythm.
+
+**Mary Wollstonecraft** (1759 to 1797). If reason is what makes us human, and women have reason, then women deserve the same rights. In *A Vindication of the Rights of Woman* (1792) she argued that women seem inferior only because they're denied education. *Use her for*: **formal equality** and rationalism. She took liberalism's own principle and exposed its hypocrisy.
+
+**John Stuart Mill** (1806 to 1873). *On Liberty* (1859) gave us the **harm principle** and a passionate defence of **tolerance**: even a false opinion is valuable, because arguing with it keeps the truth alive. He valued individuality and self-development, and backed votes for women in Parliament in 1867. He also suggested that educated people should have extra votes, a reminder that he feared the crowd. *Use him for*: freedom, and the bridge to modern liberalism.
+
+**John Rawls** (1921 to 2002). *A Theory of Justice* (1971) asks you to design a society from behind a **veil of ignorance**, not knowing if you'll be rich or poor, Black or white, talented or not. Rawls says that you'd choose equal basic liberties, and would allow inequality only if it helped the worst-off. *Use him for*: justice as fairness, and the enabling state.
+
+**Betty Friedan** (1921 to 2006). *The Feminine Mystique* (1963) described "the problem that has no name": educated women trapped in domestic life. She wanted **legal equality** and **equal opportunity**, and helped to found the National Organization for Women. *Use her for*: how social attitudes, not only laws, restrict freedom.
+
+Put them to work. *On the state*, Locke wants it limited and Rawls wants it to redistribute. *On human nature*, all five trust reason. *On equality*, Wollstonecraft and Friedan want equal rights, while Rawls goes further and asks whether the starting line is fair.
+
+> Lead with the strand and use the thinker to prove it: "Modern liberals justify redistribution, as Rawls argues through the veil of ignorance." Not the other way round.
+? What does the veil of ignorance show? :: That people who didn't know their own position would choose a society fair to the worst-off.
+? What is Wollstonecraft's key argument? :: Women are rational, so they deserve the same education and rights as men.
+
+@@ idea-conservatism
+
+# Core ideas of conservatism | Core ideas 1 | A 3.3
+
+The conservative philosopher Michael Oakeshott wrote that to be conservative is to prefer the familiar to the unknown, the tried to the untried, "present laughter to utopian bliss". Before you dismiss that as laziness, consider how many utopias have ended with a firing squad.
+
+**Human imperfection.** Everything starts here. People are flawed: *morally*, because we're selfish; *intellectually*, because the world is too complicated for our reason; and *psychologically*, because we crave security. No revolution will change that. So we need order, authority and law.
+
+**Tradition.** Institutions that have lasted have been tested by experience. Edmund Burke saw society as a partnership between "those who are living, those who are dead, and those who are to be born". Tradition also gives people identity and a sense of belonging. The monarchy, the Lords and the Church aren't merely old. They're accumulated wisdom.
+
+**Pragmatism.** Be guided by what works, not by theory. That doesn't mean refusing all change. Burke said that a state without the means of some change is without the means of its conservation. Conservatives **change in order to conserve**.
+
+**Organic society.** Society isn't a machine to be taken apart and redesigned. It's more like a living thing whose parts depend on one another. Hierarchy is natural, and with position come duties.
+
+**Paternalism.** Those at the top must look after those below, as a parent does. Known as ***noblesse oblige***, this is partly moral and partly a matter of prudence, because neglected people revolt.
+
+**Libertarianism**, or neo-liberalism, is the odd member of the family. It stresses individual freedom, a minimal state and free markets. It rests on trust in rational individuals, which sits awkwardly beside human imperfection.
+
+Can you feel the tension? The first five ideas hang together: flawed people need tradition, order and care. The sixth comes from somewhere else, nearer to classical liberalism. The story of modern conservatism is about what happened when they were put in the same party.
+
+> "Change in order to conserve" explains why conservatives accepted democracy, the NHS and same-sex marriage. It's their most useful idea for essays.
+? In what three ways are humans imperfect? :: Morally, intellectually and psychologically.
+? What is noblesse oblige? :: The duty of the privileged to care for the less fortunate.
+
+# Traditional, one-nation and new right | Core ideas 2 | A 3.3
+
+Conservatism has changed its clothes twice. Has it changed its body?
+
+**Traditional conservatism** was a reaction to the French Revolution of 1789. Burke watched people tear up a society in the name of abstract reason and predicted, correctly, that it would end in bloodshed and a military ruler. Traditional conservatives defended aristocracy, Church and gradual change, and saw society as a natural hierarchy.
+
+**One-nation conservatism** answered the industrial age. Disraeli saw that a Britain split between "the rich and the poor" was heading for trouble, and that the poor were getting the vote. He supported social reform to bind the nation together. In the twentieth century, Harold Macmillan's "middle way" accepted a welfare state, a mixed economy and Keynesian economics. **It's paternalism updated.** David Cameron's "compassionate conservatism" claimed the same inheritance.
+
+**The new right** arrived in the 1970s when post-war consensus seemed to be failing. It contains two parts. *Neo-liberals* wanted to roll back the state: privatise, cut taxes, control inflation, trust the individual. Thatcher's remark that "there is no such thing as society", which went on to speak of individuals and families, caught the mood. *Neo-conservatives* wanted order, authority, national pride and traditional morality.
+
+Do those two halves contradict each other? *Yes*: one wants a **small** state, the other a **strong** one. One celebrates choice, the other fears it. One sees society as a collection of individuals, the other as something organic. *No*: free markets need law and order. A smaller welfare state is meant to strengthen families and personal responsibility. Thatcher held both without discomfort.
+
+So is there one conservatism? Compare them on the **economy**. One-nation conservatives will intervene when it helps stability, and neo-liberals object in principle. On **society**, traditional and one-nation conservatives are organic, while neo-liberals are individualist. On the **state**, all agree that it must keep order, and disagree about everything else.
+
+Perhaps the best verdict is that the neo-liberal strand is the real outsider. Remove it, and the rest is a single conversation about imperfection, order and duty.
+
+> The question "Is conservatism more pragmatic than principled?" is nearly solved by this: one-nation is pragmatic, the neo-liberal new right is ideological.
+? What are the two parts of the new right? :: Neo-liberalism and neo-conservatism.
+? What did Disraeli fear? :: That a nation divided between rich and poor would lead to disorder or revolution.
+
+# Conservative thinkers | Core ideas 3 | A 3.3
+
+**Thomas Hobbes** (1588 to 1679). He lived through civil war and never forgot it. In *Leviathan* (1651) he imagines life without government as "solitary, poor, nasty, brutish, and short". People are driven by fear and desire for power. They would rationally give up freedom to an absolute ruler in exchange for **order**. *Use him for*: human nature, and why authority comes first.
+
+**Edmund Burke** (1729 to 1797). In *Reflections on the Revolution in France* (1790) he defended **tradition**, **gradual change** and **empiricism**, learning from experience rather than theory. Society is a contract between generations. He supported the American colonists, who were defending inherited rights, and condemned the French, who were inventing new ones. *Use him for*: change in order to conserve.
+
+**Michael Oakeshott** (1901 to 1990). Reason is overrated. Politics is like sailing "a boundless and bottomless sea", where there's no harbour and the aim is simply to stay afloat. He accepted human **imperfection** without gloom: we're fallible, not wicked. *Use him for*: **pragmatism**, and distrust of anyone with a plan for perfection.
+
+**Ayn Rand** (1905 to 1982). Her philosophy of **objectivism** holds that rational self-interest is a virtue and altruism a kind of weakness. In *Atlas Shrugged* (1957) the talented go on strike and the world collapses. She wanted a tiny state and pure capitalism. *Use her for*: freedom and the moral case for the free market. She rejected the label "conservative", which is itself worth saying.
+
+**Robert Nozick** (1938 to 2002). *Anarchy, State, and Utopia* (1974) argues from **self-ownership**. You own yourself, so you own what you make, so taxation for redistribution is "on a par with forced labor". Only a **minimal state** is justified. *Use him for*: libertarianism, and as a direct answer to Rawls.
+
+See the fault line. Hobbes, Burke and Oakeshott distrust human reason or human nature. Rand and Nozick trust the individual completely. *On human nature*: Hobbes is dark, Oakeshott is mild and Rand is admiring. *On the state*: Hobbes wants it strong, Nozick wants it minimal. *On society*: Burke sees an organism, Rand sees individuals.
+
+If somebody asked you whether these five belong to one ideology, a fair answer would be that the first three do and the last two are allies who came for the economics.
+
+> Nozick against Rawls is a wonderful pairing if you're comparing conservatism with liberalism.
+? Why did Burke support the American Revolution but not the French? :: The Americans defended traditional rights, while the French tore up tradition for abstract ideas.
+? What does Nozick say about taxation for redistribution? :: It's like forced labour, because people own themselves and what they earn.
+
+@@ idea-socialism
+
+# Core ideas of socialism | Core ideas 1 | A 3.3
+
+If liberalism begins with the individual, socialism begins with the group. Take a child out of society and you don't find a free individual. You find a dead child. We're made by each other.
+
+**Collectivism.** People achieve more together than alone. Resources should be used for everyone's good. This may mean public ownership, planning, or simply a universal health service.
+
+**Common humanity.** Human beings are naturally cooperative and generous. Greed isn't our nature but our training. Capitalism teaches selfishness and then points to selfish people as proof that it was right. If human nature is shaped by society, changing society will change people.
+
+**Equality.** This is the heart of it, and socialists mean more than liberals do. They want not merely equal opportunity but greater **equality of outcome**, because unfair starting points turn opportunity into a fiction. Inequality also damages community. How much equality? Marxists want distribution by need: "from each according to his ability, to each according to his needs". Social democrats want the gap reduced.
+
+**Social class.** Society is divided by economic position. For Marx there are two sides: the **bourgeoisie**, who own the means of production, and the **proletariat**, who own only their labour. For later socialists, class means a wider range of occupations and incomes. All agree that it shapes lives.
+
+**Workers' control.** Those who do the work should control it. That might mean state ownership in their name, cooperatives, or factory councils. It aims to end exploitation and **alienation**, the feeling of being a cog in somebody else's machine.
+
+Now apply the four themes. *Human nature*: social and flexible. *State*: a tool of oppression to some, and a tool of liberation to others. *Society*: divided by class, but it needn't be. *Economy*: capitalism must be abolished or tamed, depending on whom you ask.
+
+That last "or" is where the arguments begin. All socialists agree about the **illness**. They disagree about the **cure**, and it's a quarrel fierce enough to have cost lives.
+
+> Say "equality of outcome" with care. Few socialists want everybody to have exactly the same. They want need, not luck or birth, to matter most.
+? How do socialists see human nature? :: As cooperative and shaped by society, so it can be improved.
+? What is alienation? :: Workers feeling cut off from their work, its products and each other under capitalism.
+
+# Revolutionary socialism, social democracy and the Third Way | Core ideas 2 | A 3.3
+
+Three doctors examine capitalism. The first says that the patient must die. The second prescribes medicine for life. The third says that the patient is fairly healthy and needs more exercise.
+
+**Revolutionary socialism.** Capitalism can't be reformed, because the state belongs to the ruling class and will never allow itself to be voted away. A **revolution** is needed, followed by a **dictatorship of the proletariat** to defeat resistance, and eventually a classless, stateless **communism**. Russia in 1917 and China in 1949 tried it. Defenders say that these betrayed the idea. Critics say that they revealed it.
+
+**Social democracy.** Capitalism creates wealth but shares it badly, so *manage it*. Use democracy, progressive taxation, public services, some nationalisation and Keynesian policy to reduce inequality. Beatrice Webb's Fabians believed in the "**inevitability of gradualness**". Anthony Crosland argued in *The Future of Socialism* (1956) that capitalism had already changed so much that ownership was no longer the main issue. **Attlee's** and **Wilson's** governments are the practice.
+
+**The Third Way.** By the 1990s globalisation, the decline of heavy industry and the fall of communism had changed the world. Anthony Giddens proposed something "beyond left and right". Accept the free market. Swap *redistribution* for **social investment** in education and skills. Replace equality of outcome with inclusion and opportunity. Match rights with **responsibilities**. New Labour was its laboratory.
+
+Is the Third Way socialism at all? *Against*: it accepts capitalism and inequality, and distrusts nationalisation. Thatcher claimed it as her achievement. *For*: it kept the values of community and fairness while finding new tools, and it lifted hundreds of thousands of children out of poverty.
+
+Compare the three. On **means**: revolution, or the ballot box. On **ends**: abolition, humanising, or modernising of capitalism. On the **state**: smash it, use it, or slim it down and make it smarter. The first two disagree about *method*, but share a dream of a more equal society. The third has arguably changed the *destination*.
+
+> If the question is "do socialists disagree about means or ends?", argue that revolutionaries and social democrats differ mostly on means, while the Third Way differs on ends.
+? What is the "inevitability of gradualness"? :: The Fabian belief that socialism would come step by step through democratic reform.
+? What does the Third Way offer in place of redistribution? :: Social investment in education and skills, with opportunity matched by responsibility.
+
+# Socialist thinkers | Core ideas 3 | A 3.3
+
+**Karl Marx** (1818 to 1883) and **Friedrich Engels** (1820 to 1895). They claimed to have found the science of history. In **historical materialism** the economic base of a society shapes its laws, politics and ideas. History moves by **dialectic**: each system contains a contradiction that destroys it. Under capitalism, workers create **surplus value** which owners keep. As exploitation deepens, workers gain **class consciousness** and rise. "Let the ruling classes tremble." *Use them for*: class conflict and why reform can't succeed.
+
+**Beatrice Webb** (1858 to 1943). She investigated poverty at first hand and concluded that its causes were structural, not moral failure. She didn't trust workers to bring about change themselves. Trained experts would extend the state little by little: **gradualism**. *Use her for*: evolutionary socialism and faith in the expanding state. She helped found the London School of Economics, which must be the most successful Fabian project of all.
+
+**Rosa Luxemburg** (1871 to 1919). She rejected **revisionism**, the idea that socialism could come through parliament. In *Social Reform or Revolution?* she said that people who choose reform choose not a slower road to the same goal but a different goal. She believed that revolution would grow from the **spontaneous struggle** of the masses, not from Lenin's small elite. She was murdered in Berlin in 1919. *Use her for*: revolution with democracy.
+
+**Anthony Crosland** (1918 to 1977). Capitalism had been tamed by unions, democracy and professional managers. Public ownership was only a means. The end was **equality**, reached through **managed capitalism**, growth, welfare and comprehensive schools. *Use him for*: social democracy.
+
+**Anthony Giddens** (born 1938). The intellectual behind the **Third Way**. He rejected heavy state intervention in the economy, accepted globalisation, and wanted the state to be a **social investor**. *Use him for*: how far socialism can bend before it breaks.
+
+Set them talking. *Luxemburg to Webb*: "You are polishing the chains." *Webb to Luxemburg*: "You will get people killed." *Crosland to Marx*: "The world didn't turn out as you said." *Marx to Giddens*: "And you call yourself a socialist?" Invented lines, of course, but if you can explain why each would say it, you're ready for the exam.
+
+> Luxemburg's claim that reform leads to a *different goal* is the best quotation-idea for any means-versus-ends question.
+? What is historical materialism? :: The view that economic conditions drive history and shape politics and ideas.
+? Why did Crosland think nationalisation wasn't essential? :: Capitalism had changed, and equality could be reached by managing it.
+
+@@ idea-anarchism
+
+# Core ideas and types of anarchism | Non-core 1-2 | A 3.3
+
+"Anarchy" is used to mean chaos. Anarchists say that's a slander. The Greek means "without a ruler", and their claim is that it's **rulers** who cause the chaos.
+
+**Rejection of the state.** All anarchists agree on this. The state is **immoral**, because it forces people to obey; **unnecessary**, because people can cooperate without it; and **corrupting**, because power spoils whoever holds it. Even a democratic state is oppression by consent form.
+
+**Liberty.** Freedom can't be combined with being ruled. You're free only if you govern yourself. So liberty and the state are opposites, not partners as liberals think.
+
+**Anarchy is order.** The circled A symbol is often explained by Proudhon's idea that society seeks order in anarchy. Natural order comes from free agreement. Law creates the crime it claims to prevent.
+
+**Economic freedom.** People should control their own economic lives. Here the family splits.
+
+**Collectivist anarchists** believe that humans are naturally sociable, and that private property is as oppressive as government. *Anarcho-communism* (Kropotkin) wants common ownership, with goods shared by need in small communes. *Mutualism* (Proudhon) wants independent workers and cooperatives exchanging goods fairly, without profit. *Anarcho-syndicalism* wants trade unions to overthrow the state through a general strike and then run production.
+
+**Individualist anarchists** believe that the free individual comes before everything. *Egoism* (Stirner) says that each person should follow their own interests and recognise no authority, not even morality. *Anarcho-capitalism* (Murray Rothbard, David Friedman) wants everything, including police and courts, supplied by the free market.
+
+So how united are they? On the state, perfectly. On nearly everything else, hardly at all. A collectivist thinks that capitalism is a form of rule. An anarcho-capitalist thinks that abolishing capitalism would need a new ruler. The first is close to socialism and the second to extreme liberalism. Think of anarchism as the place where two ideologies cross before walking off in opposite directions.
+
+> "United only by what it rejects" is a classic line. Test it: do they reject the state for the *same reasons*? Largely yes, and that's a better point than most students make.
+? What unites all anarchists? :: Rejection of the state and of compulsory authority.
+? What divides collectivist and individualist anarchists most? :: Property and the economy, based on different views of human nature.
+
+# Anarchist thinkers | Non-core 3 | A 3.3
+
+**Max Stirner** (1806 to 1856). In *The Ego and Its Own* he says that the self-interested individual is the only reality. The state, religion, morality and "society" are ghosts in the mind that hold us down. He imagined a "**union of egoists**" who cooperate only while it suits them. *Use him for*: individualism at its most extreme.
+
+**Pierre-Joseph Proudhon** (1809 to 1865). The first person to call himself an anarchist. "**Property is theft!**", he announced, meaning property used to exploit others, not a peasant's cottage. His **mutualism** stands between socialism and individualism: people keep what they work with, and trade freely. *Use him for*: opposing both private exploitation and state socialism.
+
+**Mikhail Bakunin** (1814 to 1876). A Russian aristocrat who became a professional revolutionary. He believed in human sociability and in **collective** ownership, and that the state must be destroyed at once. He quarrelled bitterly with Marx, warning that a workers' state would become a new tyranny run by a "red bureaucracy". The twentieth century suggests he had a point. *Use him for*: anarchism versus Marxism.
+
+**Peter Kropotkin** (1842 to 1921). A prince, a geographer and a scientist. In *Mutual Aid* (1902) he answered the social Darwinists: the species that survive are often those that **cooperate**. Human solidarity is therefore natural. *Use him for*: anarcho-communism and an evidence-based case for optimism about human nature.
+
+**Emma Goldman** (1869 to 1940). Deported from America to Russia, where she was soon disillusioned by the Bolsheviks. She attacked the state, organised religion and property, and added women's freedom and free expression. She rejected reform and voting, because you can't vote your way out of a prison. *Use her for*: how anarchism applies to personal life.
+
+Compare them. *On human nature*: Kropotkin and Bakunin say it's sociable, Stirner says it's selfish. *On the economy*: Kropotkin says common ownership, Proudhon says fair exchange. *On method*: Bakunin and Goldman favour revolution, while Proudhon hoped that peaceful cooperatives would make the state fade.
+
+Is it all hopelessly **utopian**? Critics say that it relies on people being better than they are. Anarchists reply that we already live most of our lives by voluntary cooperation, with families, friends, clubs and queues, and hardly notice. Who, after all, made you wait your turn?
+
+> Edexcel's 2026 update removed the separate bullet on anarchism as utopian. Mention it as a criticism, but don't build your whole essay on it.
+? What did Kropotkin try to prove? :: That cooperation, or mutual aid, is natural and helps species survive.
+? Why did Bakunin oppose Marx? :: He thought a workers' state would become a new form of oppression.
+
+@@ idea-ecologism
+
+# Core ideas and types of ecologism | Non-core 1-2 | A 3.3
+
+Almost every ideology you've met shares one assumption it never mentions: that human beings are what matters. Ecologism challenges this.
+
+**Ecology.** Living things exist in webs of dependence. Disturb one part and you disturb the rest.
+
+**Holism.** The world must be understood as a whole. Western science since Descartes and Newton treated nature as a machine to be taken to pieces. Ecologists think that this **mechanistic** worldview caused the crisis.
+
+**Environmental ethics.** Do we owe duties to future generations, to animals, to rivers? *Anthropocentric* thinkers value nature for what it does for people. *Ecocentric* ones say that it has **intrinsic value**, for its own sake.
+
+**Environmental consciousness.** A change in how we think of ourselves: not masters of nature but part of it.
+
+**Post-materialism and anti-consumerism.** Economies that depend on endless growth make neither the planet nor people happy.
+
+**Sustainability.** Live within the Earth's limits, so that it can support life indefinitely. *Strong* sustainability means an end to growth. *Weak* sustainability means greener growth, relying on technology.
+
+**Types.** *Deep green* ecologists are ecocentric and radical. They want a much smaller economy, fewer people and a transformed consciousness. *Shallow green* ecologists are anthropocentric reformers who work with carbon taxes, renewables and international agreements such as Paris in 2015. *Social ecologists* say that environmental damage comes from human domination of humans, and disagree about which kind. **Eco-socialists** blame capitalism, **eco-anarchists** blame hierarchy and the state, and **eco-feminists** blame patriarchy.
+
+How deep do these divisions go? They all agree that humanity's present relationship with nature is unsustainable. After that, shallow greens would **reform** capitalism, eco-socialists would **replace** it, and deep greens would replace the *worldview* that produced it. Some deep greens accuse the shallow of rearranging deckchairs. The shallow reply that carbon in the atmosphere won't wait for a spiritual awakening.
+
+> Start with anthropocentric versus ecocentric. That one distinction organises any ecologism essay.
+? What is the difference between anthropocentrism and ecocentrism? :: Anthropocentrism puts human needs first. Ecocentrism gives nature value in itself.
+? What do social ecologists blame for environmental damage? :: Systems of human domination, such as capitalism, hierarchy or patriarchy.
+
+# Ecologist thinkers | Non-core 3 | A 3.3
+
+**Aldo Leopold** (1887 to 1948). A forester who changed his mind. As a young man he shot wolves to protect deer. Then he watched the deer multiply and strip the mountain bare. *A Sand County Almanac* (1949) sets out the **land ethic**: a thing is right when it tends to preserve the "integrity, stability, and beauty of the biotic community". We're plain members of the land community, not its conquerors. *Use him for*: ecocentrism and holism.
+
+**Rachel Carson** (1907 to 1964). In *Silent Spring* (1962) this marine biologist showed how pesticides such as DDT travelled through the food chain. The chemical industry attacked her, and she turned out to be right. The book helped to start modern environmental politics. *Use her for*: how both state and industry can fail nature, and how nature shouldn't be seen as existing for our convenience.
+
+**E. F. Schumacher** (1911 to 1977). An economist who argued against economics as he found it. *Small is Beautiful* (1973), subtitled "a study of economics as if people mattered", said that we treat natural **capital** as if it were income, like someone burning their furniture to keep warm. He promoted "**Buddhist economics**": the most well-being with the least consumption. *Use him for*: post-materialism and small-scale technology.
+
+**Murray Bookchin** (1921 to 2006). The founder of **social ecology**. The idea of dominating nature, he said, came from the domination of people by people. So the answer is to end hierarchy and build decentralised, self-governing communities. He was scathing about deep ecologists who blamed humanity as a whole. A sweatshop worker and an oil executive don't share equal guilt. *Use him for*: eco-anarchism.
+
+**Carolyn Merchant** (born 1936). In *The Death of Nature* (1980) this historian argued that before the scientific revolution nature was pictured as a nurturing mother. Afterwards it was a machine to be exploited. The control of nature and the control of women grew together. *Use her for*: eco-feminism.
+
+Compare them. *On the cause*: Leopold blames our ethics, Schumacher our economics, Bookchin hierarchy, Merchant patriarchy. *On the remedy*: Carson suits reformers best, because better knowledge and regulation really did change policy.
+
+> Carson and Bookchin make a good pair for "can capitalism be green?" She shows regulation working. He says that the system will always find something new to poison.
+? What is Leopold's land ethic? :: Extending moral concern to soil, water, plants and animals, judging actions by their effect on that community.
+? What did Schumacher mean by treating capital as income? :: Using up natural resources that can't be replaced as if they were yearly earnings.
+
+@@ idea-feminism
+
+# Core ideas and types of feminism | Non-core 1-2 | A 3.3
+
+Every other ideology asks who holds power in Parliament, in the market or in the factory. Feminism asked who holds it in the kitchen, and politics has never quite recovered.
+
+**Sex and gender.** *Sex* is biological. *Gender* is the set of roles and expectations that a society attaches to it. Most feminists say that gender is **socially constructed**, and so can be changed. If it's natural for women to stay at home, there's nothing to discuss. If it's learned, there's everything to discuss.
+
+**Patriarchy.** A system in which men as a group hold power over women. Sylvia Walby identified six structures: paid work, the household, the state, violence, sexuality and culture. Liberal feminists tend to avoid the word and speak of discrimination.
+
+**The personal is political.** Relationships, housework, sex and childcare involve power, so they belong in politics. Liberals, who guard the private sphere, are uneasy about it.
+
+**Equality and difference feminism.** *Equality* feminists want women to be treated as men are, because the differences don't matter. *Difference* feminists say that women really are different, and that values such as care should be honoured and not abandoned to fit a male world.
+
+**Intersectionality.** The term was coined by Kimberlé Crenshaw in 1989. A Black working-class woman doesn't face racism, sexism and class disadvantage one at a time. They combine.
+
+**Types.** *Liberal feminists* want legal and political equality through reform. *Socialist feminists* say that capitalism depends on women's unpaid labour, so economic change is needed too. *Radical feminists* say that patriarchy is the deepest oppression of all, older than capitalism and rooted in private life. *Post-modern feminists* question whether there's a single "woman's experience" to represent at all.
+
+How far do they agree? All want the end of women's subordination. But consider **the state**. A liberal sees it as a referee who can be made fair, a socialist as an agent of capitalism, and a radical as an instrument of men. If you think that a law will solve it, you're a liberal. If you think that the law is part of it, you aren't.
+
+> The *private sphere* is the best dividing line. Ask of each type: how far into the home should politics go?
+? What is the difference between sex and gender? :: Sex is biological. Gender is the roles and expectations society builds around it.
+? What is intersectionality? :: The way different kinds of disadvantage, such as race, class and sex, combine and overlap.
+
+# Feminist thinkers | Non-core 3 | A 3.3
+
+**Charlotte Perkins Gilman** (1860 to 1935). In *Women and Economics* (1898) she argued that women were taught to depend on men for a living, and paid with domestic service and looks. She imagined shared kitchens and nurseries, so that women could work. In her story *The Yellow Wallpaper* a woman ordered to rest is driven mad by it. *Use her for*: how economic dependence and early upbringing create gender.
+
+**Simone de Beauvoir** (1908 to 1986). *The Second Sex* (1949) contains the most famous sentence in feminism: "One is not born, but rather becomes, a woman." Man is treated as the standard human being and woman as the "**Other**". *Use her for*: gender as a social construction.
+
+**Kate Millett** (1934 to 2017). *Sexual Politics* (1970) said that the **family** is patriarchy's chief institution, where children learn who commands and who obeys. She showed how even great novels taught contempt for women. *Use her for*: radical feminism.
+
+**Sheila Rowbotham** (born 1943). A socialist feminist. In *Woman's Consciousness, Man's World* (1973) she argued that women are oppressed twice, at work and at home, where they reproduce the labour force for nothing. The family is also a refuge from capitalism, which is why it's so hard to criticise. *Use her for*: how capitalism and patriarchy support each other. For her, a revolution in only one would be half a revolution.
+
+**bell hooks** (1952 to 2021). She wrote her name in small letters to draw attention to her ideas and not herself. In *Ain't I a Woman* (1981) and later work she said that mainstream feminism spoke for white middle-class women who wanted to leave the home for a career. Black working women had never had the choice. She also saw feminism as good for men, who are damaged by patriarchy too. *Use her for*: intersectionality.
+
+Compare them. *On the cause*: Gilman says economic dependence, Millett says patriarchy through the family, Rowbotham says both. *On whom feminism speaks for*: hooks challenges all of the others.
+
+Notice the movement over time, from the law, to the home, to the question of who "we" are. It's also the story of the **waves** of feminism. Each wave arose because the last one's victory wasn't enough.
+
+> hooks works in almost every essay, because she tests whether any claim about "women" is true of *all* women.
+? What did de Beauvoir mean by "the Other"? :: Women are defined in relation to men, who are treated as the norm.
+? What was hooks's criticism of mainstream feminism? :: It centred white middle-class women and ignored race and class.
+
+@@ idea-multiculturalism
+
+# Core ideas and types of multiculturalism | Non-core 1-2 | A 3.3
+
+Suppose that a Sikh police officer asks to wear a turban in place of a helmet. A liberal who believes in treating everyone the same has a problem. Treat him exactly like everyone else and he can't do the job. Is equality *sameness*, or is it *respect for difference*? There you have the whole subject.
+
+**Politics of recognition.** Being ignored or looked down on is a real injury. Groups need public respect, not only legal rights.
+
+**Culture and identity.** Culture isn't decoration. It gives people their language, values and sense of self. This is a **communitarian** idea: we aren't free-floating individuals who happen to have a culture.
+
+**Minority rights.** Will Kymlicka distinguishes three types: *self-government rights* for national minorities such as indigenous peoples, *polyethnic rights* such as exemptions for religious dress, and *representation rights* such as reserved seats.
+
+**Diversity.** Many cultures in one society is a strength, bringing tolerance, energy and a wider sense of how life can be lived.
+
+**Types.** *Liberal multiculturalism* celebrates diversity within limits: cultures that respect freedom and individual choice are welcome, and those that crush them aren't. *Pluralist multiculturalism* goes further, saying that liberalism is itself only one culture and has no right to judge the rest. *Cosmopolitan multiculturalism* enjoys mixing: people pick and combine, heading for a shared global culture.
+
+**The conservative criticism.** Society needs shared values, and too much diversity weakens loyalty and trust. Conservatives usually prefer *assimilation*.
+
+**Models of integration.** *Assimilation*: minorities adopt the majority culture. France leans this way, and banned conspicuous religious symbols in state schools in 2004. *Individualist integration*: no legal discrimination, and culture is a private matter. *Multicultural integration*: a two-way process in which society also changes. *Segregation*: communities live apart.
+
+Critics on the left worry too. If you stress **culture** you may forget **class**. If you give power to "community leaders", you may strengthen old men over young women. Must a tolerant society tolerate the intolerant? Liberal multiculturalists say no. Pluralists say, "Who are you to decide?"
+
+> Use one modern case, such as religious dress or faith schools, and run each type of multiculturalist past it.
+? What is the politics of recognition? :: The idea that groups need public respect for their identity, not only equal rights.
+? What separates liberal from pluralist multiculturalists? :: Liberals set limits based on freedom and rights. Pluralists deny that liberal values should be the judge.
+
+# Multiculturalist thinkers | Non-core 3 | A 3.3
+
+**Isaiah Berlin** (1909 to 1997). He gave us **value pluralism**. Good things such as liberty, equality, justice and mercy can clash, and no formula tells us how to rank them. So there are many good ways to live. He still thought that people are most likely to live together peacefully in a liberal society that protects choice. *Use him for*: the philosophical foundation of diversity. He isn't quite a multiculturalist himself.
+
+**Charles Taylor** (born 1931). In "The Politics of Recognition" (1992) the Canadian philosopher argued that identity is formed in dialogue with others, so that refusing recognition does harm. He contrasts equal *dignity*, giving everyone the same rights, with *difference*, recognising what's unique. Quebec's defence of French was in his mind. *Use him for*: recognition.
+
+**Bhikhu Parekh** (born 1935). In *Rethinking Multiculturalism* (2000) he rejected universal liberalism. Human beings are culturally embedded, and no culture has a monopoly on truth. He chaired a major report on the future of multi-ethnic Britain, and wants cultures to learn from one another by **dialogue**. *Use him for*: pluralist multiculturalism.
+
+**Tariq Modood** (born 1952). A sociologist who studies British Muslims. He argues that strong cultural identities are *compatible* with a strong national identity, and even need one. People can be proudly British **and** Muslim. He also says that religion deserves the same respect as race or gender, instead of being pushed into private life. *Use him for*: integration without assimilation.
+
+**Will Kymlicka** (born 1962). In *Multicultural Citizenship* (1995) he argues from **liberal** principles: freedom requires choices, and culture is what makes choices meaningful. So minority rights *extend* liberalism. He accepts "external protections" for a group against the majority and rejects "internal restrictions" by a group on its own members. *Use him for*: liberal multiculturalism.
+
+Compare them. *Is liberalism the referee?* Kymlicka says yes, Parekh says no. *Is national identity a threat or a help?* Modood says that it's a help.
+
+Kymlicka's distinction between protection *from outside* and control *on the inside* is one of the most useful tools in the entire ideas course. A community may ask for its own schools. It may not forbid its daughters to go.
+
+> That distinction answers the claim that multiculturalism means "anything goes". For liberal multiculturalists, it doesn't.
+? What does Kymlicka allow and refuse? :: He allows protections for a group against outside pressure, and refuses restrictions on a group's own members' freedom.
+? What does Modood argue about national identity? :: It can include and support strong minority identities, not compete with them.
+
+@@ idea-nationalism
+
+# Core ideas and types of nationalism | Non-core 1-2 | A 3.3
+
+Nationalism built Italy and wrecked Yugoslavia. It freed India and marched into Poland. No other ideology has been used to liberate so many people and kill so many others. How can one idea do both? Because it answers *who* should govern and not *how*.
+
+**Nations.** A nation is a people who believe that they belong together. *Objective* features may include language, religion or history. The *subjective* feature, that people feel they're a nation, matters most. Benedict Anderson called nations "**imagined communities**": you'll never meet most of your fellow citizens, and yet you'd call them yours.
+
+**Self-determination.** The nation should govern itself.
+
+**The nation-state.** Every nation should have its own state, and each state should be a single nation. Tidy in theory. In practice, there are thousands of peoples and fewer than 200 states.
+
+**Culturalism.** Belonging rests on shared culture, language and tradition. It can be warm or exclusive.
+
+**Racialism.** The belief that humanity divides into races with inborn differences of character or worth. It's rejected by science and was the foundation of the worst crimes of the last century.
+
+**Internationalism.** The world would be better if nations cooperated. *Liberal* internationalism imagines free nations trading and settling disputes peacefully. *Socialist* internationalism says that class matters more than nation.
+
+**Types.** *Liberal nationalism* believes that all nations have an equal right to self-determination, and usually defines membership in **civic** terms: accept the laws and values and you belong. *Conservative nationalism* values unity, tradition and patriotism, and grows anxious about immigration and distant institutions. *Anti-colonial and post-colonial nationalism* fought empires and often drew on socialism, as in Ghana or Tanzania. *Expansionist nationalism* is chauvinist: our nation is superior and may take what it needs.
+
+The key distinction is between **civic** and **ethnic** nationalism. You can *join* the first. You have to be *born* into the second. The SNP insists that it's civic: anyone who lives in Scotland is a Scot if they wish. Compare that with movements that define a nation by blood.
+
+Is it progressive or regressive? Ask of any nationalism: who may join, and does it grant other nations the same rights that it claims?
+
+> Those two questions will sort any example you're given, from Brexit to Ukraine to Catalonia.
+? What is the difference between civic and ethnic nationalism? :: Civic nationalism is based on shared values and can be joined. Ethnic nationalism is based on ancestry.
+? What did Anderson mean by "imagined communities"? :: Members of a nation never meet most of the others, but still feel that they belong together.
+
+# Nationalist thinkers | Non-core 3 | A 3.3
+
+**Jean-Jacques Rousseau** (1712 to 1778). He never set out a full theory of nationalism, but he lit the fuse. Government should rest on the **general will**, the shared interest of the people. If the people are sovereign and not the king, who *are* "the people"? The French Revolution answered: the nation. *Use him for*: **civic** nationalism and self-government.
+
+**Johann Gottfried von Herder** (1744 to 1803). Each people, or *Volk*, has its own unique spirit, the ***Volksgeist***, expressed in language, songs and stories. He didn't rank nations. All were flowers in one garden. But his stress on culture was later used by people with much uglier aims. *Use him for*: **culturalism**.
+
+**Giuseppe Mazzini** (1805 to 1872). The prophet of Italian unity. People can be free only within their own nation-state, and patriotism is a duty, almost a religion. "Thought and action" must go together. A Europe of free nations would live in peace. *Use him for*: liberal nationalism and **self-determination**.
+
+**Charles Maurras** (1868 to 1952). A French writer who saw France being ruined by revolution, foreigners, Protestants and Jews. His **integral nationalism** demanded that individuals submerge themselves completely in the nation, under a strong monarchy. He supported the Vichy regime and was jailed after the war. *Use him for*: expansionist, **chauvinist** nationalism.
+
+**Marcus Garvey** (1887 to 1940). Born in Jamaica, he built the largest Black mass movement of his age. He urged **Black pride** and **pan-Africanism**: people of African descent everywhere were one people, who should unite, build their own businesses and be independent. "Africa for the Africans, at home and abroad." *Use him for*: anti-colonial and post-colonial nationalism.
+
+Compare them. *On membership*: Rousseau says participation, Herder says culture, Garvey says shared heritage, Maurras says blood and faith. *On other nations*: Mazzini and Herder see equals, Maurras sees rivals and inferiors.
+
+Does nationalism inevitably slide from Mazzini to Maurras? Liberals say no: a nationalism that respects others is stable. Critics say that telling people they're special is always a risk, because sooner or later somebody will ask, "special compared with whom?"
+
+> Mazzini against Maurras is the perfect pair for "is nationalism divisive?" Same word, opposite moral worlds.
+? What is the Volksgeist? :: The unique spirit of a people, shown in language and culture (Herder).
+? What is integral nationalism? :: Maurras's idea that individuals should give themselves completely to the nation.

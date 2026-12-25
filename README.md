@@ -10,7 +10,7 @@ UK and US politics every morning, matched to A-level Politics topics. It runs on
 
 The page appears at `https://YOUR-USERNAME.github.io/politics-news/`.
 
-After that it updates by itself at about 5:23am UK time, with a backup run at 7:41am. GitHub sometimes starts these late.
+After that it makes one new page each morning, UK time. GitHub often starts timed jobs late, so it checks every half hour until the page is done. It also updates whenever you upload files.
 
 ## Changing things
 
@@ -22,6 +22,12 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 | Essay plans, exam guide | `plans.py` and `deep.py` (same order as the debates in `topics.py`) |
 | Flashcard questions | `cards.py` |
 | Model answers, predictions, links | `guide.py` |
+| The lessons | `course/*.txt` (the format is explained at the top of `course.py`) |
+| Example questions | `questions.txt` |
+| The library (elections, leaders, cases, laws, groups, numbers, quotes) | `library/1-elections.txt` to `6-facts.txt` |
+| "Go deeper" parts of lessons, model essays, UK and USA table | `library/deeper-*.txt`, `essays.txt`, `compare.txt` |
+| Videos | `library/videos.txt` (one line each: video id, then title) |
+| News archive since 2022 | `archive.py` |
 | History timelines | `timelines.py` |
 | What counts as Big news | `big.py` |
 | People, and which jobs are looked up | `people.py` |
@@ -46,9 +52,12 @@ After that it updates by itself at about 5:23am UK time, with a backup run at 7:
 - Every AI line passes four checks (names and numbers, copying, and two more AI readings). Lines that fail are removed.
 - Predictions are guesses based on past topics. Update `PREDICT` in `guide.py` and the exam dates after each summer's exams.
 - Your folders, notes, essays and progress are stored in your browser, one set per device. Use **Send** and **Add** in **Folders** to move them.
+- Events from before the app started come from Wikipedia's year pages, which link to the original reports. Finished years are downloaded once and kept in `data/archive`.
+- If you change the update time in `update.yml`, change `NEXT` in `static/app.js` too, so the countdown stays right.
+- The lessons are original and were checked in December 2026. Recent facts will date, so update them each year.
 - Who holds each job is checked on Wikipedia every morning. If that fails, the last known names stay.
 - News timelines are matched automatically, so remove any story that doesn't belong.
-- AI summaries, topic matches and essay angles can be wrong. Read the linked article before using it in an essay.
+- AI write-ups and topic matches can be wrong. Read the linked article before using it in an essay.
 - The AI writes only from the text outlets put in their feeds, so some stories have more detail than others.
 - Background notes come from Wikipedia (CC BY-SA). Icons are from Lucide (ISC) and the headline font is Figtree (OFL).
 - Headlines and blurbs belong to the outlets and always link back to them.

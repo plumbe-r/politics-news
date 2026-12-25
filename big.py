@@ -48,7 +48,7 @@ _MAYBE = re.compile(r"\?|\bmay\b|\b(?i:could|might|would|should|if|will|can|why|
                     r"former|ex|quiz|analysis|opinion|explained|review:|refuses|won't|will not|denies|rules out)\b")
 _ABROAD = re.compile(r"\b(?:French|German|Israeli|Russian|Ukrainian|Chinese|Japanese|Korean|Indian|Canadian|Australian|Spanish|Italian|Polish|Hungarian|Turkish|Iranian|Brazilian|"
                      r"Argentine|Mexican|Irish|Dutch|Belgian|Swedish|Pakistani|Venezuelan|Syrian|Iraqi|Egyptian|Philippine|South African|Nigerian|EU|European|FIFA|UEFA|"
-                     r"university|college president|club|company|council leader|mayor)\b(?! referendum)", _I)
+                     r"university|Harvard|Yale|Columbia|Penn|college president|club|company|council leader|mayor)\b(?! referendum)", _I)
 _COLUMN = re.compile(r"\|\s*\S+ \S+")
 
 

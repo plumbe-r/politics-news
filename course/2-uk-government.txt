@@ -1,0 +1,571 @@
+@@ uk-constitution
+
+# What kind of constitution is it? | E 1.1 | A 3.1.1.1
+
+People say Britain has no written constitution. It is a neat phrase and it is wrong. Nearly all of it is written down. It simply isn't written down in *one place*, and nothing in it is specially protected. Get those two facts right and the rest follows.
+
+Three words describe it. It is **uncodified**: there is no single document. It is **unentrenched**: any part can be changed by an ordinary Act of Parliament, passed by a simple majority. And it is **unitary**: legal authority ultimately sits at the centre, in Westminster, even though power has been lent out to Edinburgh, Cardiff and Belfast.
+
+Compare the United States, which has a codified document, entrenched by a very demanding amendment process, in a federal system. Almost every contrast between the two countries' politics grows out of that difference.
+
+The Victorian lawyer **A. V. Dicey** named the **twin pillars** on which the British system rests. The first is **parliamentary sovereignty**: Parliament can make or unmake any law, nobody can override it, and no parliament can bind the next. The second is the **rule of law**: everyone is equal under the law, nobody is punished except through the courts, and rights come from judges' decisions as much as from grand declarations.
+
+Look closely and you will see tension between those pillars. If Parliament can pass any law, what stops it from passing an unjust one? Legally, nothing. In 2024 Parliament passed an Act declaring Rwanda to be a safe country, after the Supreme Court had found, on the evidence, that it wasn't. Lawyers asked whether a legislature can declare a fact. That one example puts both pillars under pressure at once.
+
+The system developed through struggle rather than design. **Magna Carta** (1215) said the king was subject to law. The **Bill of Rights** (1689) put Parliament above the Crown. The **Act of Settlement** (1701) secured the independence of judges and the Protestant succession. The **Acts of Union** (1707) joined England and Scotland. The **Parliament Acts** (1911 and 1949) put the elected Commons above the Lords. Each settled who was in charge, usually after a crisis.
+
+Admirers call the result flexible. Critics call it a gentleman's agreement that depends on there being gentlemen.
+
+> The historian Peter Hennessy calls it the "good chaps" theory of government. It's a memorable way to say the system relies on self-restraint.
+? What do uncodified and unentrenched mean? :: Not in one single document, and changeable by an ordinary Act.
+? What are Dicey's twin pillars? :: Parliamentary sovereignty and the rule of law.
+
+# The five sources | E 1.1 | A 3.1.1.1
+
+If a visitor asked to see the British constitution, you would have to take them on a tour. There would be five stops.
+
+**Statute law** comes first and outranks all the others. Not every Act is constitutional, only those that affect how the country is run or the rights of the citizen. The Parliament Acts, the Human Rights Act 1998, the Scotland Act 1998 and the European Union (Withdrawal) Act 2018 all qualify. Since devolution and human rights reform, statute has grown at the expense of the other sources.
+
+**Common law** is law made by judges, building on precedent. Many old freedoms began there. So did the **royal prerogative**, the ancient powers of the Crown now used by ministers: making treaties, deploying troops, granting honours, organising the civil service. Courts can decide the limits of a prerogative power, which mattered enormously in 2017 and 2019.
+
+**Conventions** are unwritten rules that people follow because it would cause trouble not to. The monarch gives royal assent. The prime minister sits in the Commons. Under the **Salisbury Convention** the Lords do not block manifesto promises at second reading. They have no legal force. Theresa May's government was reminded of that in the first *Miller* case, when the Supreme Court said the **Sewel Convention**, that Westminster does not normally legislate on devolved matters without consent, was a political rule that courts could not enforce.
+
+**Authoritative works** are books that experts treat as guides. Erskine May on parliamentary procedure, first published in 1844, is the most important. Bagehot and Dicey are the others to name. They persuade. They do not bind.
+
+**Treaties** are the fifth. From 1973 to 2020 EU law was a fundamental source, and it took priority over ordinary statutes. Today the withdrawal and trade agreements with the EU, and the European Convention on Human Rights, still shape what governments can do.
+
+Now rank them. Statute is supreme in law. But in daily life **conventions** may matter more, since they tell you who becomes prime minister, how cabinet works and when a government must resign. That is a sophisticated thing to say in an essay: legal importance and practical importance are different.
+
+> Give every source an example with a date. Then say which is most important and why. Listing five sources without ranking them caps your mark.
+? Why is statute the most important legal source? :: Parliament is sovereign, so an Act overrides common law, conventions and treaties in UK courts.
+? What did Miller 1 say about the Sewel Convention? :: It is a political convention that courts can't enforce.
+
+# New Labour rebuilds the constitution, 1997 to 2010 | E 1.2 | A 3.1.1.1
+
+Between 1997 and 2010 the British constitution changed more than in the previous century. Strangely, there was never a plan. Each reform had its own reasons, and nobody ever joined them up.
+
+**Devolution** came first. After referendums, the Scotland Act and Government of Wales Act of 1998 created new parliaments, and the Good Friday Agreement brought self-government back to Northern Ireland. London got a mayor and assembly in 2000.
+
+The **House of Lords Act 1999** removed all but 92 of the hereditary peers, taking out over 600 members. It was meant to be stage one. Stage two took twenty-seven years: the remaining hereditary peers left in April 2026 under the House of Lords (Hereditary Peers) Act 2026.
+
+The **Human Rights Act 1998** let people enforce Convention rights in UK courts. The **Freedom of Information Act 2000** opened government files. The **Constitutional Reform Act 2005** strengthened the separation of powers: it set up a separate **Supreme Court**, which opened in 2009, took away the Lord Chancellor's role as head of the judiciary and created an independent Judicial Appointments Commission.
+
+Why did Labour do it? Some of it was principle: a belief in modern, decentralised, rights-based government. Some was politics: devolution was supposed to "kill nationalism stone dead", as George Robertson put it. That didn't age well. By 2007 the SNP was in government.
+
+Did it go far enough? Test it against four aims. **Democratisation**: partial, because the Lords stayed unelected and the voting system for Westminster stayed the same, despite the Jenkins Commission of 1998 recommending change. **Decentralisation**: strong in Scotland, weak in England. **Stronger rights**: yes, but unentrenched. **Modernisation**: real, especially for the courts.
+
+The fairest verdict is that the reforms were important but **incomplete and lopsided**. They created a Scottish Parliament without answering who speaks for England, a Human Rights Act without protecting it from repeal, and a reformed House of Lords that was still nobody's idea of a finished product.
+
+> Judge the reforms by what they aimed at. "Successful at decentralising, unsuccessful at democratising" is an argument. "Quite successful" is not.
+? What did the Constitutional Reform Act 2005 do? :: Created the UK Supreme Court and an independent appointments commission, and changed the Lord Chancellor's role.
+? Why are the 1997 to 2010 reforms called incomplete? :: No elected Lords, no voting reform for Westminster, little for England and no entrenchment.
+
+# Reform since 2010 | E 1.2 | A 3.1.1.1
+
+The story since 2010 is messier and, for an examiner, more interesting, because some of the reforms were undone. Nothing shows better what "unentrenched" means.
+
+The **coalition** (2010 to 2015) needed rules to hold two parties together. The **Fixed-term Parliaments Act 2011** took away the prime minister's power to choose election dates, setting them every five years unless two thirds of MPs voted otherwise. It failed its first big tests. Theresa May got her two thirds in 2017, and in 2019 Parliament simply passed a separate Act to hold an election. It was repealed by the **Dissolution and Calling of Parliament Act 2022**, which gave the power back to the prime minister. A constitutional change that lasted eleven years.
+
+The coalition also held the AV referendum in 2011, gave voters the power to **recall** MPs in 2015, and tried to create a mostly elected Lords in 2012. That bill was abandoned after 91 Conservative MPs rebelled.
+
+**Devolution deepened.** The Scotland Acts of 2012 and 2016 gave Holyrood control over income tax rates and bands and some welfare. The Wales Act 2017 moved Wales to a similar "reserved powers" model. English city regions got elected mayors. **English Votes for English Laws**, brought in by a change to Commons rules in 2015, gave MPs from England a veto over England-only bills. It was abolished in 2021, and hardly anybody noticed.
+
+**Brexit** was the biggest change of all. It removed EU law as a higher source and returned powers to Westminster. But it also set off fierce battles between the executive, Parliament, the courts and the devolved governments.
+
+**Labour since 2024** has removed the hereditary peers, passed further English devolution, and brought in a bill to lower the voting age and reform political finance. In December 2026 Andy Burnham committed the government to replacing the Lords with a "senate of the nations and regions", linked to votes cast at the general election. That is a promise, not yet a law, and you should say so.
+
+What pattern do you see? Reforms that suited those in power survived. Reforms that limited them, like fixed terms, did not. That's the best argument for entrenchment you will find, and also proof of the system's flexibility. Both sides can claim the same evidence, which is why it's such a good example.
+
+> The Fixed-term Parliaments Act is worth learning in detail. It works for questions on the constitution, the prime minister and parliamentary sovereignty.
+? What happened to the Fixed-term Parliaments Act? :: It was repealed in 2022, and the PM regained the power to choose election dates.
+? Is Lords abolition law yet? :: No. It is a commitment made in December 2026.
+
+# Devolution: Scotland, Wales and Northern Ireland | E 1.3 | A 3.1.1.5
+
+**Devolution** means transferring power from the centre while keeping, in theory, the right to take it back. That distinguishes it from **federalism**, where the constitution guarantees each level its own powers. The UK has three devolved nations, and no two are alike. We call that **asymmetric** devolution.
+
+**Scotland** has the strongest arrangement. Its Parliament of 129 members makes primary law on health, education, justice, housing and much of transport. It sets income tax rates and bands on earnings, and Scotland now has more tax bands than the rest of the UK, with higher earners paying more. Defence, foreign affairs, most welfare, immigration and the constitution are **reserved** to Westminster.
+
+**Wales** started with much less. In 1999 its Assembly could make only secondary legislation. After a second referendum in 2011 it gained full law-making powers in devolved areas. It became the **Senedd** in 2020, and grew from 60 to 96 members in May 2026. It still lacks control of policing and justice.
+
+**Northern Ireland** is different in kind. Devolution there is part of a peace settlement. The **Assembly** of 90 members is elected by STV, and the First Minister and deputy First Minister hold a joint office, one from each community. If either walks out, the government falls. It has been suspended for long periods, from 2002 to 2007, 2017 to 2020 and 2022 to 2024. Michelle O'Neill became the first nationalist First Minister in February 2024.
+
+Has devolution worked? **For**: policies fit local needs. Scotland has no tuition fees for its own students and brought in minimum pricing for alcohol. Wales charged for carrier bags first. Support for the institutions is solid, and turnout for the Scottish Parliament in 2021 was a record 63%. **Against**: outcomes are not obviously better, and in Welsh schools or Scottish drug deaths they are worse. It hasn't ended demands for independence. And there are clashes with London: in January 2023 the UK government used a **Section 35 order** for the first time to block Scotland's Gender Recognition Reform Bill.
+
+Is the UK still unitary, then? In law, yes. Westminster could abolish Holyrood tomorrow. In politics it would be unthinkable without a referendum, which the Scotland Act 2016 actually states. The term **quasi-federal** captures it: unitary on paper, close to federal in practice.
+
+> Compare powers precisely. "Scotland can vary income tax rates and bands but not the personal allowance" shows real command.
+? What does asymmetric devolution mean? :: Different nations have different powers and arrangements.
+? What was Section 35 used for in 2023? :: To block the Scottish Gender Recognition Reform Bill from becoming law.
+
+# England: the missing piece | E 1.3 | A 3.1.1.5
+
+England has 84% of the UK's people and no parliament of its own. In 1977 the Labour MP for West Lothian, Tam Dalyell, asked why, after devolution, Scottish MPs should vote on English schools when English MPs could not vote on Scottish ones. The **West Lothian question** has never been answered.
+
+What England has is a patchwork. **London** has had a mayor and assembly since 2000, with control over transport, planning and policing priorities. **Combined authorities** group councils together under a **metro mayor**. Greater Manchester led the way: its mayor runs buses, some housing and skills money, policing, and shares in health decisions. Andy Burnham held that post from 2017 until 2026, and bringing buses back under public control there is the best example of English devolution making a difference people can see. He then took that record to Downing Street.
+
+The government has been extending this model, with more mayors, more powers and plans to merge two-tier county and district councils. Supporters say decisions made locally are better decisions, and that England is among the most centralised countries in the developed world. Councils depend heavily on money from the centre, and several, including Birmingham in 2023, have issued notices that they were effectively bankrupt.
+
+But is there demand? When the North East was offered an elected assembly in 2004, 78% said no. Turnout for mayoral elections is often around 30%. Many voters couldn't name their mayor. And there is a real worry about accountability, since one person gains great power with little local scrutiny.
+
+What about an **English parliament**? It would answer Dalyell's question neatly. But a body speaking for 84% of the population would dwarf the UK government, and a First Minister of England would rival the prime minister. No successful federation has one member that dominant. The other attempt, English Votes for English Laws, was tried and dropped.
+
+So the likely future is more mayors rather than a parliament. Whether that is devolution or just **decentralisation**, handing out jobs while keeping the money, is a fair question. Until mayors can raise serious revenue of their own, they are partly managers of somebody else's budget.
+
+> Use Burnham in both directions: as proof that mayors can matter, and as proof that ambitious mayors still need Westminster for real power.
+? What is the West Lothian question? :: Why should MPs from devolved nations vote on England-only matters when English MPs can't vote on theirs?
+? What is the main objection to an English parliament? :: England is so large, about 84% of the population, that it would overshadow the UK government.
+
+# Should the UK codify its constitution? | E 1.4 | A 3.1.1.1
+
+This is the classic essay in the topic, so let me show you how to think about it, not just what to write.
+
+First, be clear about the proposal. A **codified** constitution would be one authoritative document, **entrenched** so that it was harder to change than ordinary law, and **judiciable**, meaning that judges could strike down laws which broke it. Those three things come as a package. If you leave out the last, you have only a tidy booklet.
+
+**The case for.** *Clarity*: citizens could read their rights. *Protection*: no government with a passing majority could rewrite the rules, as happened with fixed-term parliaments. *Limits on power*: in 1976 Lord Hailsham warned that a government with a Commons majority was an **elective dictatorship**. The prorogation of 2019 and the Rwanda Act of 2024 showed how far ministers can push when the rules rest on convention. *Normality*: nearly every democracy has one. Only New Zealand, Israel and a few others do not.
+
+**The case against.** *Flexibility*: the UK created devolution, a Supreme Court and human rights law with ordinary Acts. The United States has not managed to ratify an amendment proposed in modern times since 1971. *Democracy*: codification moves power from elected MPs to unelected judges, and drags judges into politics, as in Washington. *Practicality*: who would write it? A country that cannot agree on the Lords would have to agree on the monarchy, the electoral system, the Union and the ECHR all at once. *It works*: when Boris Johnson suspended Parliament unlawfully, the courts reversed it in weeks.
+
+Now weigh them. Notice that both sides use **2019**. For supporters, it shows that the old system nearly broke. For opponents, it shows that it held. The way to decide is to ask what *type* of danger worries you more. If you fear a reckless executive, you want entrenchment. If you fear paralysis and judicial power, you don't.
+
+There is a middle route which strong candidates mention. The UK could codify parts: write down the prerogative powers, protect the devolved parliaments, and require a larger majority to change a short list of constitutional laws. That gives much of the protection and avoids the need for a grand convention.
+
+> Decide early whether "protection from government" or "democratic flexibility" is your test. Judge each paragraph by that, and your conclusion writes itself.
+? What three features normally come with codification? :: A single authoritative document, entrenchment and enforcement by judges.
+? What did Lord Hailsham mean by "elective dictatorship"? :: A government with a Commons majority can pass almost anything between elections.
+
+@@ uk-parliament
+
+# The Commons and the Lords: who they are and what they do | E 2.1 | A 3.1.1.2
+
+Let me take you into the building. On the green side sit 650 **MPs**, each elected for a constituency. On the red side sit over 700 **peers**, none of them elected. That a modern democracy should have a chamber chosen like that strikes most of my students as absurd, so let's see what each does before we judge.
+
+The Commons is made up of **frontbenchers**, who are ministers and their shadows, and **backbenchers**, who are everybody else. The **Speaker**, currently Sir Lindsay Hoyle, keeps order and gives up party loyalty. **Whips** organise the parties, telling MPs how to vote and telling leaders what MPs will tolerate.
+
+The Lords has three kinds of member in its recent history. **Life peers**, created under the Life Peerages Act 1958, are now nearly all of it. They are appointed by the King on the prime minister's advice, with an independent commission vetting names and proposing some non-party members. **Bishops** of the Church of England hold 26 seats. **Hereditary peers** inherited theirs, and the last of them left in April 2026. About a fifth of peers are **crossbenchers** who belong to no party.
+
+Parliament has four main functions. **Legislation**: examining and passing laws. **Scrutiny**: holding the government to account. **Representation**: speaking for constituencies, parties, causes and groups. **Providing a government**: ministers are drawn from Parliament, and the government needs the confidence of the Commons.
+
+How representative is it? The Commons elected in 2024 was the most diverse ever: about 40% women and 14% from ethnic minority backgrounds, close to the national figure. By class and education it is much less like the country. A far higher share went to university and to private school, and few have done manual work. The Lords is older, more male and more southern, but it contains surgeons, judges, scientists and former police chiefs who would never stand for election.
+
+So the two chambers rest on different claims. The Commons has **legitimacy**. The Lords has **expertise**. Keep those words in your head, because almost every debate about Parliament is an argument about how much of one you would trade for the other.
+
+> "Representative" has two meanings: looking like the people, and speaking for them. Say which one you mean.
+? How do life peers get their seats? :: The King appoints them on the prime minister's advice, after vetting by an independent commission.
+? What are Parliament's four main functions? :: Legislation, scrutiny, representation and providing a government.
+
+# Three theories of representation | E 2.1 | A 3.1.1.2
+
+What is an MP for? When you see one vote against what their constituents want, are you watching courage or betrayal? Your answer depends on which theory you hold. AQA names these explicitly, and they lift any Edexcel essay on Parliament too.
+
+The **trustee**, or Burkean, model. In 1774 Edmund Burke told the electors of Bristol: "Your representative owes you, not his industry only, but his judgement". An MP is chosen for their wisdom and should use it. **Free votes** on matters of conscience are the clearest modern example. MPs voted to abolish the death penalty in the 1960s when most of the public supported it. On assisted dying in 2024 to 2026, they followed their own consciences, and the second attempt at a bill was defeated by 286 to 270 in September 2026. Voters rejected Burke at the next opportunity, by the way.
+
+The **delegate** model. An MP is a messenger, bound by voters' wishes. It sounds democratic, and it is hard to make work. Which voters? Those who won, or everyone? After the 2016 referendum many MPs who had backed Remain voted to trigger Article 50, because their constituents, or the country, had chosen Leave. That is delegate behaviour, even if it was reluctant.
+
+The **mandate** model. People vote for a party and its manifesto, so an MP's duty is to support that programme. It describes ordinary parliamentary life best, since most MPs follow the whip in the great majority of votes. It gives voters a clear choice and governments a stable majority. The weakness is that no voter agrees with everything in a manifesto, and events throw up problems that no manifesto mentioned. Nobody voted for lockdown.
+
+There is a fourth idea, **descriptive** representation: Parliament should resemble society, because experience shapes judgement. Supporters point to childcare, menopause and racism getting more attention as the Commons has changed.
+
+In practice an MP moves between these roles, sometimes within one afternoon: a mandate MP on the budget, a delegate when a local hospital is threatened, a trustee on a vote of conscience. When loyalties clash, **party usually wins**, because the party controls promotion and selection. In July 2024 seven Labour MPs lost the whip for voting against their own government on the two-child benefit cap. That tells you which model has the sanctions behind it.
+
+> Use the theories to judge, not to decorate. "On the mandate view, whipping is democratic. On the trustee view, it is a scandal."
+? Which model best describes routine voting in the Commons? :: The mandate model, because MPs usually follow the party's programme.
+? What kind of vote best shows the trustee model? :: A free vote on a matter of conscience.
+
+# How powerful is each House? | E 2.2 | A 3.1.1.2
+
+On paper this is a very unequal contest. The interesting part is how the weaker side manages to win so often.
+
+The **Commons** has powers which the Lords lacks. It can dismiss a government through a vote of **no confidence**. It controls money: under the Parliament Act 1911 the Lords can delay a money bill by only one month. And it can overrule the Lords completely. Under the **Parliament Acts 1911 and 1949**, if the Commons passes a bill in two successive sessions, it can become law without the Lords' agreement after about a year. This has been used only a handful of times, including for the Hunting Act 2004. The threat is usually enough.
+
+The Lords is held back by **convention** as well. Under the **Salisbury Convention**, dating from 1945, peers do not vote down at second reading a bill that carries out a manifesto promise. They also tend not to reject secondary legislation, though they did vote to delay cuts to tax credits in 2015, and the Chancellor backed down.
+
+So what can the Lords do? It can **revise**. Governments often accept amendments there, and many are drafted by the government itself to repair its own bills. It can **delay**, which is a real weapon near the end of a session, when time runs out. It can **embarrass**: peers inflicted repeated defeats on the Rwanda bill in 2024. And it can **investigate** through respected committees.
+
+There is a paradox here. After 1999 the Lords, with most hereditary peers gone, felt more legitimate and grew bolder. It defeated the Labour governments of 1997 to 2010 over 500 times, and the Conservative government more than 120 times in the 2021 to 2022 session alone. With no party holding a majority there, it cannot be whipped into line as the Commons can.
+
+Which House scrutinises better? The Commons has authority but is dominated by the government's majority. The Lords has time, expertise and independence but no mandate. So the Commons can *stop* a government but rarely does, while the Lords cannot stop one but often makes it think again.
+
+If the Lords became an elected senate, this balance would shift. An elected chamber would have a claim to use its powers fully. That is why ministers promise reform while insisting on "the primacy of the Commons".
+
+> The best line of argument: the Lords' weakness (no mandate) is also the source of its strength (independence).
+? How long can the Lords delay most bills? :: About a year, under the Parliament Acts.
+? What does the Salisbury Convention say? :: The Lords won't block manifesto bills at second reading.
+
+# How a bill becomes law | E 2.3 | A 3.1.1.2
+
+Every law starts as somebody's idea and ends with a monarch's assent, last refused in 1708. In between is a process that looks tedious, and it's exactly where power is won and lost.
+
+Most successful bills are **government bills**. **Private members' bills** come from backbenchers. A ballot at the start of each session gives a few MPs priority, but most run out of time unless the government helps. The Abortion Act 1967 began that way, and so did the Terminally Ill Adults (End of Life) Bill, which passed the Commons in 2025 by 23 votes, then ran out of time in the Lords in April 2026.
+
+The stages: **First reading** is a formality. **Second reading** is the main debate on the principle, and defeat here is rare. The last government bill to fall at this stage in the Commons was on Sunday trading in 1986. **Committee stage** goes through the bill line by line in a **public bill committee**, whose membership reflects party strength, so the government nearly always wins. **Report stage** lets all MPs consider amendments. **Third reading** is a final debate. Then the bill goes through the same stages in the Lords, where the committee stage is usually open to all peers and amendments are not limited in the same way.
+
+If the Houses disagree, the bill goes back and forth in **parliamentary ping-pong** until one gives way. Usually it is the Lords. Finally comes **royal assent**.
+
+How good is it? **Strengths**: many stages, two chambers, evidence from experts, and room for second thoughts. **Weaknesses**: governments use **programme motions** to limit debate, committees are whipped, and few MPs are specialists. In an emergency it can be astonishingly quick. The Coronavirus Act 2020, over 300 pages of extraordinary powers, passed in four sitting days.
+
+Then there's the part students overlook. Much law never goes through this process at all. **Secondary legislation**, or statutory instruments, lets ministers fill in the detail under powers granted by an Act. There are often well over a thousand a year. MPs can only accept or reject them, and the Commons has not rejected one since 1979. "**Henry VIII powers**" even let ministers amend Acts this way.
+
+If you want to argue that the executive dominates Parliament, don't start with Prime Minister's Questions. Start with statutory instruments, where nobody is watching.
+
+> Secondary legislation is the examiner's delight because so few students mention it. Learn the 1979 fact.
+? What happens at committee stage? :: The bill is examined line by line and amended, usually in a public bill committee.
+? What are Henry VIII powers? :: Powers for ministers to amend Acts of Parliament through secondary legislation.
+
+# Do backbenchers matter? | E 2.4 | A 3.1.1.2
+
+The usual view is that backbench MPs are "lobby fodder": they turn up, vote as told and go home. There's truth in it. But ask any recent prime minister, and they will tell you that the people behind them were more dangerous than the people in front.
+
+Start with the constraints. The **whips** offer promotion and threaten exile. Around 100 MPs hold government posts, the **payroll vote**, and must support the government or resign. A large majority makes rebels easy to ignore. Time for backbench business is controlled by the government.
+
+Now the powers. **Rebellion.** In January 2019 Theresa May's Brexit deal lost by 230 votes, the heaviest government defeat in modern history, with 118 of her own MPs against her. In July 2025, with a majority of over 160, Keir Starmer was forced to strip the main cuts out of his own welfare bill when more than 120 Labour MPs threatened to vote it down. A big majority is no longer a guarantee.
+
+**Removing leaders.** Conservative backbenchers forced out Thatcher in 1990, and effectively May, Johnson and Truss between 2019 and 2022. Labour's pushed Starmer to resign in June 2026. No opposition has brought a prime minister down in a Commons confidence vote since 1979.
+
+**Agenda.** The **Backbench Business Committee**, set up in 2010 after the Wright reforms, gives them some debating time. Its debate on Hillsborough in 2011 helped to get documents released. **Urgent questions**, granted by the Speaker, can drag a minister to the Commons at an hour's notice. They became much more common under John Bercow.
+
+**Causes and constituents.** They sit on select committees, bring in private members' bills, raise cases in adjournment debates, and enjoy **parliamentary privilege**: nobody can sue them for what they say in the chamber. That freedom has been used to name powerful people whom newspapers could not.
+
+So how much influence do they have? It varies with the **size of the majority**, the **unity of the party** and the **popularity of the leader**. The last matters most. MPs follow a leader who can save their seats. When the polls say otherwise, loyalty disappears very fast.
+
+> Counting rebellions misses half the story. Governments drop plans they expect to lose. Influence that prevents a vote leaves no trace in the statistics.
+? What is the payroll vote? :: MPs with government jobs, who must support the government or resign.
+? What did the July 2025 welfare rebellion show? :: Even a majority of over 160 can't protect a government from its own backbenchers.
+
+# Select committees | E 2.4 | A 3.1.1.2
+
+If you ever want to see Parliament at its best, skip Prime Minister's Questions and watch a select committee. Eleven or so MPs sit in a horseshoe. A minister sits alone facing them. There's no cheering, and there are follow-up questions.
+
+**Departmental select committees** were set up in 1979, one to shadow each main department. They look at spending, policy and administration. Others cut across departments: the **Public Accounts Committee**, which dates from 1861 and is always chaired by an opposition MP, follows the money. The **Liaison Committee**, made up of the chairs, questions the prime minister about three times a year.
+
+They became stronger in 2010, when the **Wright reforms** meant that chairs were elected by all MPs and members by their own parties, instead of being picked by the whips. That gave them independence and gave able MPs a career outside government. Some chairs are better known than most ministers.
+
+They have real achievements. The Home Affairs Committee helped to bring about the resignation of Amber Rudd in 2018, after she told it, wrongly, that there were no targets for removing migrants. The Privileges Committee found in 2023 that Boris Johnson had misled the Commons over Partygate. He resigned as an MP before it was published. Committees have also reached beyond government, questioning Rupert Murdoch, Sports Direct and the Post Office.
+
+Their limits are just as real. The government doesn't have to accept their recommendations. Studies suggest it takes up about 40%, often the smaller ones. They have few staff. They can call for "persons, papers and records", but ministers may refuse to let particular civil servants attend, and when Dominic Cummings refused to appear in 2018 he was found in contempt, with little consequence. The government side usually holds a majority of seats.
+
+What about **public bill committees**? They are temporary, whipped and focused on a single bill. They are far weaker. Don't mix them up.
+
+Overall, select committees are the most effective scrutiny in the Commons because they are **expert, evidence-based and less partisan**. But they expose more than they compel. Their power is publicity, and publicity works only on a government that can be shamed.
+
+> Compare like with like: PMQs has the audience, select committees have the evidence, the Lords has the time. No single one is enough.
+? How did the Wright reforms change select committees? :: Chairs are elected by all MPs and members by their parties, not chosen by whips.
+? Roughly how many recommendations does government accept? :: About 40%, often the less significant ones.
+
+# The Opposition and question time | E 2.4 | A 3.1.1.2
+
+"The duty of an Opposition is to oppose", runs an old saying. That's only a third of it. **His Majesty's Loyal Opposition** has three duties: to oppose where the government is wrong, to support it where the nation needs unity, and to be ready to replace it.
+
+The second largest party is the **Official Opposition**. Its leader gets a salary, a car and a place at national ceremonies. It receives **Short money**. It has 17 of the 20 **opposition days** in each session, when it chooses the subject. Its shadow cabinet matches the real one. It takes a leading part at question time.
+
+**Prime Minister's Questions** happens every Wednesday at noon for about half an hour. The Leader of the Opposition gets six questions. Is it useful? The case against is easy: it's noisy, planted questions waste time, and few answers actually answer. The case for is better than it looks. No other major democracy makes its leader face the opposition every week without knowing the questions in advance. It forces prime ministers to know what is going on in every department, and it exposes weakness. William Hague was brilliant at it and lost the 2001 election heavily, which tells you how much it matters to voters.
+
+**Ministerial questions** rotate by department. They are less dramatic and more informative. **Written questions**, tens of thousands a year, are the quiet workhorse, extracting facts the government would rather not publish.
+
+When is an opposition effective? When the government's majority is **small**, when its own party is **united**, when it has a **credible** leader, and when it can win allies on the government's side. In the hung parliament of 2017 to 2019, opposition parties worked with rebels to take control of the Commons agenda and pass the Benn Act, which forced Boris Johnson to ask for a Brexit delay. That's as powerful as an opposition can be. Contrast the years after 1997 or 2024, when the numbers made defeat nearly impossible.
+
+Since 2024 there has been a new complication. The Conservatives are the Official Opposition with 121 seats at the election, but Reform UK has often led in the polls. So who *is* the opposition? Parliament's rules follow seats, while the public's attention follows votes.
+
+> That last point is original and current. It links Parliament to the party system, which is precisely the kind of connection that top-level answers make.
+? How many opposition days are there per session? :: Twenty, of which seventeen go to the Official Opposition.
+? What did the Benn Act (2019) show? :: In a hung parliament, opposition MPs and rebels can take control of business and direct the PM.
+
+# Should the Lords go? | E 2.2 | A 3.1.1.2
+
+For over a century governments have promised to reform the Lords. The preamble to the Parliament Act **1911** said the chamber would be replaced by one "constituted on a popular instead of hereditary basis". Today that is live politics again. In December 2026 the government committed itself to replacing the Lords with a senate, so you may well see it in your exam.
+
+**The case for abolition or election.** Lawmakers should be chosen by those who live under the laws. The House has been over 800 strong, second in size only to China's National People's Congress. Appointment gives prime ministers patronage: Boris Johnson and Liz Truss both faced criticism for their resignation honours. In 2026 the scandal over Peter Mandelson, who left the House, raised new questions about how members are chosen and removed. And no other European democracy gives bishops of one church automatic seats, in a country where most people no longer belong to it.
+
+**The case for keeping an appointed House.** It works. It contains expertise that elections would never provide. The crossbenchers are independent. It knows its place: an elected chamber would claim a mandate of its own and might block the Commons, producing the gridlock seen in Washington. And "elected" would really mean chosen by party managers through lists, with fewer surgeons and more politicians.
+
+**The middle options.** Appoint, but better: limit the size, set fixed terms, and give the independent commission the power to refuse. Or elect indirectly, representing nations, regions and cities, as Gordon Brown's commission suggested in 2022. The Burnham plan points this way, with a "senate of the nations and regions" whose make-up would come from votes cast at the general election, and with the Commons still supreme. At the time of writing we don't know its size, its powers or exactly how members would be chosen.
+
+How should you decide? Begin with **what a second chamber is for**. If its purpose is to represent, it must be elected. If its purpose is to revise, expertise matters more than votes. If its purpose is to hold the Union together, then it should represent the nations and regions, and neither the present House nor a copy of the Commons will do.
+
+And remember why reform keeps failing. The Commons agrees that the Lords should change and never agrees on how, because every alternative would make the second chamber stronger.
+
+> Be exact about dates. The hereditary peers have gone (law, 2026). Replacement by a senate is a government commitment, not law.
+? What is the strongest argument against an elected second chamber? :: It would gain a mandate and could challenge the Commons, causing gridlock.
+? What did the 1911 Parliament Act promise? :: To replace the Lords eventually with a chamber chosen on a popular basis.
+
+@@ uk-executive
+
+# The executive: who is in it and what powers it has | E 3.1 | A 3.1.1.3
+
+When people say "the government", they usually mean three different things. The **prime minister** and **cabinet** set direction. **Junior ministers** help to run departments. **Civil servants**, about half a million of them, carry it out. Together these make up the executive, and political scientists use the term **core executive** for the network at the centre: Number 10, the Cabinet Office, the Treasury, the main cabinet committees and the officials who serve them.
+
+Ministers come and go. Civil servants stay, and are supposed to be permanent, neutral and anonymous. **Special advisers**, around a hundred or more, are different. They are political appointees who advise ministers and leave with them. Alastair Campbell under Blair and Dominic Cummings under Johnson became more powerful than most of the cabinet, and nobody elected them.
+
+What does the executive do? It **proposes legislation**, it **proposes the budget** and it **makes policy decisions** within existing law. Its powers come from three places.
+
+The **royal prerogative**. These are ancient Crown powers now used by ministers without needing Parliament's permission: deploying the armed forces, making treaties, appointing ministers, granting honours and, since 2022 again, asking the King to dissolve Parliament. A convention grew up after Iraq that the Commons should vote before military action. In 2013 MPs refused to back strikes on Syria, and Cameron accepted it. But May ordered strikes in 2018 without a vote, and Sunak did the same against the Houthis in Yemen in 2024. The convention bends when a prime minister wants it to.
+
+**Statute.** Acts give ministers specific powers. **Secondary legislation** then lets them fill in the details. During Covid, whole areas of daily life were governed this way.
+
+**Parliamentary control.** Thanks to party discipline, a majority government controls the timetable and usually gets its bills. That's not a legal power but it is the most useful one.
+
+Do you see how different this is from the United States? There the executive and legislature are elected separately. Here the executive sits *inside* the legislature and leads it. Walter Bagehot called this the "efficient secret" of the English constitution: the near complete fusion of executive and legislative power.
+
+> Quote Bagehot's "fusion" whenever you compare with the USA's separation of powers. It explains the difference in one word.
+? What is the royal prerogative? :: Powers of the Crown used by ministers without needing an Act, such as deploying troops.
+? What is a special adviser? :: A political appointee who advises a minister and leaves office with them.
+
+# Individual ministerial responsibility | E 3.2 | A 3.1.1.3
+
+A minister is responsible to Parliament for everything their department does and for their own behaviour. If something goes badly wrong, they should explain it, put it right, and, in serious cases, go. That is **individual ministerial responsibility**, a convention set out in the **Ministerial Code**. The question is whether anybody still believes in it.
+
+The textbook case is **Crichel Down** in 1954. Sir Thomas Dugdale, the agriculture minister, resigned over officials' mishandling of a piece of land, although he had known little about it. In 1982 Lord Carrington resigned as Foreign Secretary after Argentina invaded the Falklands. He took responsibility for a failure of judgement across his department.
+
+Compare those with modern behaviour. **Policy or departmental failure** rarely ends a career now. Ministers argue that departments are too big for one person to know everything, and that blame lies with agencies or officials. In 2020, after the exam grades fiasco, two senior officials lost their jobs and the Education Secretary Gavin Williamson stayed for another year. When a minister does go, it is often because they misled Parliament. Amber Rudd resigned in 2018 over removal targets, not over the Windrush scandal itself.
+
+**Personal conduct** is more dangerous. Matt Hancock went in 2021 after breaking distancing rules with an aide. Angela Rayner resigned as deputy prime minister in September 2025 after underpaying stamp duty on a flat. She had referred herself to the ethics adviser, who found that she had acted with integrity but had not met the highest standards of the code.
+
+What decides whether a minister survives? In theory, the seriousness of the fault. In reality it's **the prime minister's support**, **the media's interest** and **whether colleagues will miss them**. Boris Johnson kept Priti Patel in 2020 even though his own adviser found that she had broken the code by bullying. It was the adviser who resigned. And the prime minister is the final judge of the Ministerial Code, including on his or her own behaviour, though since 2024 the independent adviser has been able to begin inquiries without permission.
+
+So the convention isn't dead. It has shrunk. Ministers still answer to Parliament, which is valuable. They seldom resign for mistakes in policy, and often for scandal. You might say that **accountability has survived but responsibility has faded**.
+
+> Separate *explaining* from *resigning*. Weak essays treat the convention as only being about resignations.
+? What happened at Crichel Down? :: Sir Thomas Dugdale resigned in 1954 over his officials' errors.
+? Who decides if a minister has broken the code? :: The prime minister, advised by the independent adviser on ministerial standards.
+
+# Collective ministerial responsibility | E 3.2 | A 3.1.1.3
+
+"I don't mind how much my ministers talk, as long as they do what I say", Margaret Thatcher is supposed to have remarked. The convention of **collective responsibility** is subtler than that, but not by much.
+
+It has three parts. **Confidentiality**: what is said in cabinet stays there. **Unanimity**: once a decision is made, every minister must defend it in public or resign. **Confidence**: if the government loses a vote of confidence in the Commons, it all goes together.
+
+The purpose is to let ministers argue honestly in private and then present a united front. It strengthens a government, and it strengthens the prime minister most of all, since dissenters must choose between silence and their job.
+
+Resignations show that it still has force. Robin Cook left in 2003 over Iraq, and his speech to the Commons is one of the finest of modern times. **Iain Duncan Smith** resigned in 2016 over cuts to disability benefits, an example AQA itself suggests. David Davis and Boris Johnson went in July 2018 over May's Chequers plan for Brexit. In July 2022 Sajid Javid and Rishi Sunak resigned within minutes of each other, and dozens followed until Johnson had to go. In June 2026 John Healey left as Defence Secretary because he thought defence spending was too low. A month later the next prime minister made him Chancellor.
+
+It can also be **suspended**. Harold Wilson let ministers campaign on both sides of the European referendum in 1975, and Cameron did it in 2016. During the coalition, the two parties agreed to differ on several matters, including AV and tuition fees.
+
+Is it weakening? Under May, ministers briefed against each other almost daily. Leaks have become a normal way to do business. Johnson defied her openly for months before he resigned. On the other side, a confident prime minister can still enforce it without mercy.
+
+So here's the thread to pull on. Collective responsibility reflects the prime minister's **authority** rather than creating it. Strong leaders find that it silences critics. Weak leaders find that it doesn't. When you see ministers openly disagreeing, you are not watching a rule being broken. You are watching power drain away.
+
+> That closing idea turns a description into an argument. Try writing it in your own words now, while it is fresh.
+? What are the three elements of collective responsibility? :: Confidentiality, unanimity in public and resigning together if confidence is lost.
+? When has it been formally suspended? :: For the 1975 and 2016 referendums, and on some issues during the 2010 to 2015 coalition.
+
+# Prime minister and cabinet: who runs whom? | E 3.3.1 | A 3.1.1.3
+
+The old description of the prime minister is **primus inter pares**, first among equals. Is that true today, or a polite fiction?
+
+Look at the powers over cabinet. The prime minister **hires and fires**. They decide who sits on **cabinet committees**, where most real work happens. They chair the meetings, set the agenda and sum up the discussion, and the summing-up becomes the decision. They control the government machine through Number 10 and the Cabinet Office.
+
+When picking a cabinet, a prime minister balances **loyalty**, **ability**, **party unity** and **representation**. You reward friends, find room for big beasts who would be more dangerous outside, include different wings of the party, and pay attention to gender, region and background. Lyndon Johnson's rule about rivals, put politely, was that it's better to have them inside the tent. In July 2026 Andy Burnham gave the Treasury to John Healey and the Foreign Office to Ed Miliband, a former leader. That's balance in action.
+
+There are three theories. **Cabinet government** says decisions are truly collective. It fits moments such as Major's cabinets or the coalition, when ministers had to agree. **Prime ministerial government** says the leader dominates and cabinet rubber-stamps. Thatcher at her height and Blair's "**sofa government**", with key decisions taken in small informal groups, are the usual evidence. The **core executive** model says that both are too simple. Power is shared among people who depend on each other. The prime minister needs the Chancellor's money, the departments' knowledge and the party's votes, and each of them needs the prime minister.
+
+I find the third most convincing. Consider the Chancellor. Gordon Brown controlled domestic policy so tightly under Blair that he had something close to a veto. When Liz Truss sacked Kwasi Kwarteng in October 2022 she did not save herself. She destroyed the last of her authority.
+
+Cabinet itself still matters in three situations: when the government faces a **crisis**, when the prime minister is **weak**, and at the **end**. On the night of 21 November 1990, Thatcher saw her cabinet ministers one by one, and most of them told her that she couldn't win. She resigned the next morning.
+
+> "Cabinet doesn't usually make the decisions, but it decides who gets to make them" would be a fine sentence for a conclusion.
+? What is sofa government? :: Making decisions in small informal groups instead of full cabinet, associated with Blair.
+? What does the core executive model argue? :: Power is shared between people who depend on each other, and the PM's position varies.
+
+# What makes a prime minister powerful? | E 3.3.1 | A 3.1.1.3
+
+Every prime minister inherits the same office. Yet Blair in 1998 could do almost anything, and Truss in October 2022 could do nothing. So the office can't be the explanation. What is?
+
+Think of five **sources of strength** that rise and fall. **A Commons majority**: Blair had 179, and May after 2017 had none. **Party unity**: a majority of 80 did not save Johnson, because it stopped being *his* majority. **Popularity**: MPs will forgive nearly anything in a leader who wins them votes. **The economy**: Black Wednesday broke Major. **Events**: Harold Macmillan is said to have feared them most of all, and the Falklands made Thatcher while Covid, in the end, unmade Johnson.
+
+Now apply it to 2024 to 2026. Keir Starmer had a majority of 174 and the full powers of the office. On paper he was as strong as Blair. But his popularity collapsed in months. He reversed several policies under pressure, including cuts to winter fuel payments and to disability benefits. In May 2026 Labour lost over 1,400 council seats in England and lost power in Wales for the first time since devolution. Ministers began to resign. He announced his departure in June. He was never defeated at a general election and never lost a confidence vote. He had simply run out of authority.
+
+Contrast the formal and the informal. **Formal powers**, such as patronage, control of the agenda and prerogative, hardly change. **Informal power**, such as reputation, momentum and the belief that you will win, changes weekly. The political scientist Richard Neustadt said that presidential power was "the power to persuade". It's truer still of prime ministers, because a president can't be sacked by colleagues on a Tuesday afternoon.
+
+Two trends are worth noting. The office has *gained* resources: more staff, more advisers, a bigger media presence. But prime ministers have become *less secure*: the UK had seven between June 2016 and July 2026, compared with three between 1979 and 2007. MPs rebel more, parties can remove leaders quickly, social media shortens patience and voters are less loyal.
+
+So the modern prime minister is **more powerful and more fragile** at the same time. They dominate when things go well, and because they dominate, they get the blame when things go badly.
+
+> That paradox, stronger office but weaker tenure, is the best single argument on this topic. It explains Johnson, Truss and Starmer in one stroke.
+? Why was Starmer weak despite a majority of 174? :: His popularity and party support collapsed, so his formal powers were worth little.
+? Name five sources of prime ministerial strength. :: Majority, party unity, popularity, the economy and events.
+
+# Case study: Margaret Thatcher | E 3.3.2 | A 3.1.1.3
+
+You need one prime minister from 1945 to 1997 and one since, and for each you need examples of controlling events *and* of losing control. Thatcher is the richest choice from the first period.
+
+**Control.** She arrived in 1979 with a cabinet full of doubters, whom she called "wets". Over four years she removed them one by one. The **Falklands War** of 1982 turned an unpopular leader into a national figure. She sent a task force 8,000 miles against the advice of many, and won. The Conservatives took a majority of 144 the next year, helped by a divided opposition.
+
+She set the agenda. Council house sales, privatisation of British Telecom and British Gas, the defeat of the miners' strike in 1984 to 1985 and new laws on trade unions reshaped the country. Labour later accepted much of it. When a journalist asked her in later life what her greatest achievement was, she is reported to have replied: "Tony Blair and New Labour". Changing your opponents is the highest form of power.
+
+**Loss of control.** In 1986 **Michael Heseltine** walked out of cabinet over the Westland helicopter affair, complaining about how decisions were made. In 1989 her Chancellor, **Nigel Lawson**, resigned over her reliance on an economic adviser.
+
+Then came the **poll tax**, or Community Charge. It replaced property rates with a flat charge on nearly every adult, so a duke and a dustman in the same area might pay the same. It was tried first in Scotland in 1989, then in England and Wales in 1990. Millions refused to pay, and a riot broke out in Trafalgar Square. AQA uses it as a model example of prime ministerial power going wrong: she had the strength to push it through and nobody left around her with the strength to stop her.
+
+The end came through Europe. **Geoffrey Howe**, her longest-serving minister, resigned in November 1990 and made a quiet, deadly speech in the Commons. Heseltine challenged her for the leadership. She won the first ballot but fell four votes short of the margin she needed under the rules. Her cabinet told her it was over.
+
+**What it teaches.** She was never beaten by the voters. She won three elections. She was removed by her own party, once she looked like a liability. Dominance had cut her off from warnings, so the same qualities explain her rise and her fall.
+
+> For each example say *why* she had control: public support, a weak opposition, a loyal cabinet. When those went, so did she.
+? Why is the poll tax a key example? :: It shows a dominant PM forcing through a policy that destroyed her support.
+? Who removed Thatcher from power? :: Her own party's MPs and cabinet, not the voters.
+
+# Case study: Tony Blair | E 3.3.2 | A 3.1.1.3
+
+For the period since 1997, Blair is the natural partner to Thatcher. Boris Johnson works too, and I'll give you a paragraph on him at the end.
+
+**Control.** Blair won a majority of 179 and then another of 167. The economy grew in every quarter of his time in office. His party, after eighteen years out of power, was desperate not to rock the boat, and he didn't lose a single vote in the Commons until November 2005. He used this strength on constitutional reform, the minimum wage and huge investment in health and schools. The **Good Friday Agreement** of April 1998 may be his finest achievement. It took patience, risk and personal persuasion.
+
+He built up the centre. Number 10 grew, special advisers multiplied, and two of them were even given the power to instruct civil servants. Cabinet meetings became short. This was **sofa government**, and in 2004 the Butler Review of intelligence on Iraq criticised its informality.
+
+**Loss of control.** One word: **Iraq**. In March 2003 Blair took Britain to war alongside the United States. He won the vote in the Commons, but 139 Labour MPs backed a motion saying the case was unproven. Robin Cook resigned. A million or more people marched through London. The weapons of mass destruction were never found. In 2016 the Chilcot Report concluded that peaceful options had not been exhausted.
+
+Iraq is a double-edged example. It shows immense prime ministerial power, since he led a reluctant party and a divided country into war. It also shows the cost, because he never got public trust back. He won in 2005 with only 35% of the vote.
+
+There was also a limit from the start: **Gordon Brown**. The Chancellor controlled the money and blocked British entry to the euro through his "five tests". A so-called coup by junior ministers in September 2006 forced Blair to say he would leave within a year.
+
+**Johnson for comparison.** He won a majority of 80 in December 2019 and used it to pass his Brexit deal, a clear case of control. Then Covid, Partygate and the Chris Pincher affair led to over 50 resignations in two days in July 2022. From landslide to exit in under three years.
+
+Put Blair and Thatcher side by side. Both dominated because of big majorities, weak oppositions and clear ideas. Both lost their party over one great misjudgement. It is a pattern, not a coincidence.
+
+> Iraq can be used for *or* against prime ministerial power. Say which, and explain why the other reading is weaker.
+? How long did Blair go before losing a Commons vote? :: Until November 2005, over detention without charge for up to 90 days.
+? Why did Iraq weaken Blair? :: It cost him public trust and split his party, especially once no weapons were found.
+
+# Has the prime minister become a president? | E 3.3.1 | A 3.1.1.3
+
+Michael Foley called it the "British presidency". It is a tempting idea. Party leaders dominate campaigns, meet world leaders, run their own expanding office and appeal to the nation over the heads of colleagues. Television debates, first held in 2010, make elections look like a personal contest.
+
+The evidence that the job has **become presidential** has three parts. *Spatial leadership*: prime ministers distance themselves from their own government, as if they were commentators on it. *Personalisation*: we say "Blair's government" and "Johnson's deal". *Resources*: a larger Number 10 staff looks a little like a miniature White House.
+
+Now think about it as a constitutional lawyer. A US president is elected separately from Congress, serves a fixed term and can be removed early only by impeachment and conviction or under the 25th Amendment. A prime minister has no personal mandate, no fixed term and can be removed by colleagues in days. Truss lasted 49 days. No US president has ever been convicted by the Senate.
+
+And here's the twist: in domestic policy a prime minister with a majority is often **more powerful** than a president. Blair could pass almost any law he wanted. Presidents routinely see their plans die in Congress. So calling a prime minister "presidential" as a synonym for "powerful" gets it backwards. A prime minister who became *more* like a president would lose control over legislation.
+
+It's better to say that prime ministers have become more presidential in **style** but not in **structure**. They campaign and communicate like presidents, while remaining, underneath, the leader of a parliamentary party who depends on that party's confidence.
+
+How do you explain Starmer, or Truss, in presidential terms? You can't. They fell because British leaders depend on their MPs. That dependence is the essence of a parliamentary system, and no number of lecterns in Downing Street will change it.
+
+> Define "presidential" first. If it means "dominant", argue one way. If it means "like the US system", argue the other. Saying that openly is what top answers do.
+? What is spatial leadership? :: Leaders placing themselves at a distance from their own party and government.
+? How can a PM be more powerful than a president at home? :: With a majority they control the legislature. Presidents often face a hostile Congress.
+
+@@ uk-relations
+
+# The UK Supreme Court | E 4.1 | A 3.1.1.4
+
+Until 2009 Britain's highest court was a committee of the House of Lords. The most senior judges were members of the legislature. For a country that lectured others about the rule of law, it was an odd arrangement. The **Constitutional Reform Act 2005** ended it, and the **Supreme Court** opened in October 2009 across the square from Parliament, a short walk and a large symbol.
+
+It has **twelve justices**, usually sitting in odd-numbered panels of five or more. Its president has been **Lord Reed**, who announced that he would retire in January 2027, so check who holds the post when you revise. It is the final court of appeal for the whole UK in civil cases, and for England, Wales and Northern Ireland in criminal ones. It takes cases of general public importance and rules on disputes over devolved powers.
+
+How are justices chosen? An independent **selection commission** picks one name and recommends it to the Lord Chancellor, who can reject it only once and with reasons. The candidate is then appointed by the King. Compare that with the televised battles in the US Senate. Few British people could name a single justice, which most lawyers regard as a sign of health.
+
+Now two terms which students confuse. **Independence** means freedom from pressure. It is protected by security of tenure until the age of 75, salaries paid automatically from the Consolidated Fund, the separate building and appointments process, and the *sub judice* rule, which stops MPs from commenting on live cases. **Neutrality** means deciding without bias. It is protected by legal training, giving full written reasons, and staying out of public politics.
+
+Is it neutral in fact? The critic J. A. G. Griffith argued in 1977 that judges came from such a narrow background that they naturally favoured the establishment. The Court has remained mostly white, male and privately educated. In its first decade only one woman sat on it until 2017, and Lady Hale became its first female president that year. But where someone comes from doesn't tell you how they will decide. This same narrow group has ruled against governments of both parties.
+
+> Independence is about *pressure*. Neutrality is about *bias*. A judge could be perfectly independent and still biased. Say so.
+? How is a Supreme Court justice chosen? :: An independent commission recommends one candidate to the Lord Chancellor, and the King appoints.
+? What's the difference between judicial independence and neutrality? :: Independence is freedom from outside pressure. Neutrality is absence of bias.
+
+# How judges limit governments | E 4.1 | A 3.1.1.4
+
+British judges can't strike down an Act of Parliament. That's the first thing to know. The second is that they can still ruin a minister's week.
+
+Their main tool is **judicial review**. A court asks whether a public body has acted lawfully. It doesn't ask whether the policy is wise. If a minister goes beyond the powers Parliament gave, the action is **ultra vires**, "beyond the powers", and can be quashed. There are other grounds: unfair procedure, irrationality, and breaching human rights.
+
+Learn four great cases.
+
+***Miller 1* (January 2017).** Could the government trigger Brexit using prerogative powers alone? The Court said no, by eight to three. Leaving would change domestic law, and only Parliament can do that.
+
+***Miller 2* (September 2019).** Boris Johnson advised the Queen to **prorogue** Parliament for five weeks in the run-up to Brexit. All eleven justices ruled it unlawful, because it stopped Parliament from doing its job without reasonable justification. In law, the suspension had never happened. Parliament returned the next day.
+
+**The Rwanda case (November 2023).** The Court unanimously held that the plan to send asylum seekers to Rwanda was unlawful, because there was a real risk they would be returned to danger. The government's response was to pass an Act declaring that Rwanda was safe.
+
+**The Scottish referendum case (November 2022).** It ruled unanimously that Holyrood could not legislate for an independence vote. This time the Court's decision suited the UK government.
+
+What do they show? The judges defended **Parliament** against the **executive** in both *Miller* cases. They weren't putting themselves above politicians. They were insisting that ministers respect the body they answer to. That is a very different thing from what a US court does when it strikes down a law made by Congress.
+
+But look at the end of the Rwanda story. Parliament could, and did, overturn the effect of the judgment. In 2024 Labour cancelled the scheme for political reasons, and repealed the Act later. So courts can **delay, embarrass and correct**. A government with a majority and enough determination has the final word.
+
+> Miller 2 is often described as judges attacking Parliament. It's the opposite. They ruled that Parliament had never been lawfully suspended.
+? What does ultra vires mean? :: Acting beyond legal powers.
+? Why did Miller 2 go against the government? :: Prorogation stopped Parliament from carrying out its functions without a reasonable justification.
+
+# Are the judges too political? | E 4.1 | A 3.1.1.4
+
+"Enemies of the People", ran the *Daily Mail* headline in November 2016, over photographs of three High Court judges. Their offence was to say that Parliament should have a vote on Article 50. Few front pages have been more useful to politics teachers.
+
+Are judges overreaching? **Those who say yes** make three points. The number of judicial review cases grew enormously from the 1970s. The Human Rights Act asks judges to decide whether limits on rights are "proportionate", which is close to a political judgement. And by entering the arguments over Brexit and prorogation, the Court decided matters that had always been left to politics. Lord Sumption, himself a former justice, has warned about law expanding into the space that belongs to democratic debate.
+
+**Those who say no** answer that judges don't choose their cases, that they apply the laws Parliament has made, and that Parliament passed the Human Rights Act and can repeal it. More review reflects more government, not more ambitious judges. Success rates for claimants are low. And the Court often decides in the government's favour, as it did on the Scottish referendum, or when it upheld the refusal to let Shamima Begum return to Britain in 2021.
+
+Governments have pushed back. The **Judicial Review and Courts Act 2022** made modest changes, much milder than some had feared. The 2024 Rwanda Act tried to limit what courts could consider. Senior Conservatives and Reform UK want to leave the European Convention, which would remove an important basis for challenges.
+
+Look for the principle. A strong court makes a country less democratic only if you think that democracy means rule by whoever won last time. If democracy also needs rules that winners must obey, then a court enforcing them is part of democracy, not a rival to it.
+
+At the same time, be honest about the danger. Judges get their authority from being seen as outside politics. Every high-profile case spends a little of it. The more that politicians leave hard questions to courts, the more judges will look like politicians. The solution may lie less with judges than with Parliament doing its own job.
+
+> Ask "political in what sense?" Decisions can have political *effects* without having political *motives*.
+? What does Lord Sumption warn about? :: That law is expanding into matters that should be decided by democratic politics.
+? Why isn't the UK Supreme Court as powerful as the US one? :: It can't strike down Acts, because Parliament is sovereign.
+
+# Who dominates: government or Parliament? | E 4.2 | A 3.1.1.2
+
+Lord Hailsham's phrase "**elective dictatorship**" was used in 1976, and it's still the best starting point. His argument was simple. A government with a Commons majority controls the timetable, commands the votes, can overrule the Lords, and faces no court that can cancel its laws. What, between elections, can stop it?
+
+The evidence for **executive dominance** is strong. Governments get nearly all their bills. The payroll vote and whips keep order. Secondary legislation avoids proper scrutiny. First Past the Post usually manufactures majorities out of a minority of votes: Labour in 2024 took 63% of the seats with a third of the vote. During Covid, some rules were published hours before they came into force.
+
+But look at the exceptions, because there are now so many of them. From **2017 to 2019**, with no majority, the government lost control of the Commons agenda, suffered record defeats and was found in **contempt of Parliament**, a historic first, for refusing to publish legal advice. In **2022** Conservative MPs removed two prime ministers in four months. In **2025** Labour rebels gutted a flagship welfare bill, although the government had one of the largest majorities ever. In **2026** they forced a change of prime minister.
+
+What decides the balance at any moment? **The size of the majority**, clearly. But 2025 shows it isn't enough. **Party unity** and **the leader's standing** matter as much. So do **the Lords**, where no government has a majority, **select committees** since 2010, and **the media**.
+
+Over the long run has Parliament become stronger or weaker? I would say stronger. MPs rebel more than they did in the 1950s, when some whole sessions passed without one government MP voting the wrong way. Select committees barely existed before 1979. The Lords is more assertive. Yet government has also grown, with thousands of pages of delegated law each year. Both have increased, and scrutiny has not kept pace with what needs scrutinising.
+
+So the fairest conclusion is that the executive **normally leads but doesn't always control**. Parliament rarely governs, and it isn't supposed to. What it can do is set the limits of what a government will dare to try.
+
+> Distinguish *control of legislation* (executive strong) from *control of the executive's survival* (Parliament strong). It resolves the contradiction.
+? Give two reasons a large majority isn't enough. :: Backbench rebellions, as in July 2025, and loss of the leader's authority, as in 2026.
+? What happened in December 2018 for the first time? :: The government was found in contempt of Parliament.
+
+# The European Union: aims, impact and leaving | E 4.3 | A 3.1.2.5
+
+You are studying an organisation the UK has left, and you may wonder why. The answer is that you can't understand modern British sovereignty without it.
+
+The European project began after 1945 with a simple purpose: to make another war between France and Germany impossible. It started with coal and steel in 1951 and became the European Economic Community in 1957. The UK joined in 1973, confirmed it by referendum in 1975 with 67% in favour, and left on 31 January 2020.
+
+Its **aims** include peace, prosperity, shared values and closer union. At its heart is the **single market** and its **four freedoms**: the free movement of goods, services, capital and people. Later came shared policies on the environment, workers' rights and agriculture, and a single currency which the UK stayed out of.
+
+Its main **institutions**: the **Commission** proposes laws. The **Council of the EU**, made up of national ministers, and the directly elected **Parliament** pass them. The **European Council** of heads of government sets direction. The **Court of Justice** makes sure that EU law is applied.
+
+How far has it achieved its aims? On peace among members, completely. On the single market, very largely in goods and less so in services. On closer union it's contested, as the arguments over the euro, migration and the rule of law in Hungary have shown.
+
+What did membership do to British politics? EU law took **priority** over UK law. In ***Factortame*** (1990 to 1991) judges set aside an Act of Parliament, the Merchant Shipping Act 1988, because it conflicted with EU law. That had never happened before. Supporters of Leave called it proof that sovereignty had been lost. Supporters of Remain answered that Parliament had chosen it, through the European Communities Act 1972, and could un-choose it. In the end that's exactly what it did.
+
+And since leaving? Parliament can legislate freely in areas such as trade and farming. The court in Luxembourg no longer rules here in the same way. But the **Windsor Framework** of 2023 keeps Northern Ireland following some EU goods rules. British exporters still meet EU standards in order to sell there, without a vote on them. The Labour government has been negotiating closer ties since 2025, including on food standards and youth exchange.
+
+The UK regained legal sovereignty. Whether it gained **power**, meaning the ability to get what it wants, is a separate question, and a better one.
+
+> Legal sovereignty is the right to decide. Political power is the ability to shape results. Brexit increased the first and, many argue, reduced the second.
+? What are the four freedoms? :: Free movement of goods, services, capital and people.
+? Why does Factortame matter? :: UK courts set aside an Act of Parliament because it broke EU law.
+
+# Where does sovereignty lie now? | E 4.4 | A 3.1.1.1
+
+We end this paper where Dicey began, with the question of who has the last word.
+
+**Legal sovereignty** is the ultimate right to make law. In the UK it belongs to Parliament, or more exactly to the King-in-Parliament. **Political sovereignty** is where real power lies, whatever the law says. Dicey accepted that it belongs to the voters.
+
+Several forces are said to have moved sovereignty away from Westminster. Test each by asking "could Parliament take it back?"
+
+**Devolution.** Parliament has given away control of Scottish schools and Welsh hospitals. Legally it can reclaim them. Politically it would cause a crisis. In 1886 Dicey opposed Irish Home Rule partly because he saw this coming.
+
+**Referendums.** The 2016 vote had no legal force. Yet a Parliament with a clear majority for Remain passed laws to leave. For three years the question "what does the referendum require?" outranked the question "what do MPs think?" Popular sovereignty had arrived without anybody writing it down.
+
+**The Human Rights Act.** Judges can declare a law incompatible, and Parliament usually obliges. But it doesn't have to.
+
+**The executive.** Perhaps the most important movement is the least discussed: from Parliament to ministers. Delegated powers and party discipline mean that "parliamentary sovereignty" is often **government sovereignty** wearing Parliament's clothes.
+
+**Global forces.** In September 2022 it was not MPs, judges or voters who ended Liz Truss's economic plans but the bond markets. No Act can make investors lend.
+
+So where does sovereignty lie? *In law*, still with Parliament, and Brexit has made that clearer than at any time since 1973. *In practice*, it's shared: with devolved bodies that can't in reality be abolished, with voters in referendums, with courts that can insist on legality and, most of the time, with the executive.
+
+The most elegant way to put it, I think, is this. Parliament has never lost the *right* to decide everything. It has often lost the *ability* to choose anything it likes without consequences. The gap between those two is what this entire paper has been about.
+
+> For any "where does sovereignty lie" essay, use the same test in every paragraph: could Parliament legally reverse it, and could it politically afford to?
+? What's the difference between legal and political sovereignty? :: Legal sovereignty is the ultimate right to make law. Political sovereignty is where power really lies.
+? Which non-political force ended Truss's plans in 2022? :: The financial markets.

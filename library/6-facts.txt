@@ -1,0 +1,111 @@
+@@ stats | Statistics to quote | uk-voting
+Short, strong numbers. Learn three for each topic.
+
+# 59.4% | Turnout in 2001, the lowest since 1918 | uk-democracy
+# 84.6% | Turnout in the Scottish independence referendum, 2014 | uk-democracy
+# 6.1 million | Signatures on the 2019 petition to cancel Brexit | uk-democracy
+# About 16,000 | Voters turned away for lack of ID in 2024 who didn't return, according to the Electoral Commission | uk-democracy
+# 172,000 | Conservative members entitled to vote in the 2022 leadership contest | uk-parties
+# 97% to 57% | The two main parties' combined vote share, 1951 and 2024 | uk-parties
+# 43 of 96 | Seats won by Plaid Cymru in the 2026 Senedd election, making it the largest party | uk-parties
+# £34 million | Roughly the most a party contesting every seat could spend nationally in 2024 | uk-parties
+# 33.7% and 63% | Labour's share of votes and of seats in 2024 | uk-electoral
+# 23,600 and 823,500 | Approximate votes for each Labour and each Reform UK MP elected in 2024 | uk-electoral
+# 26.7% | The winning share in South West Norfolk in 2024, the lowest in the country | uk-electoral
+# 25.4% and 23 | The Alliance's vote share and number of seats in 1983 | uk-electoral
+# 68% to 32% | The Alternative Vote rejected, 2011 | uk-electoral
+# 51.9% to 48.1% | Leave beats Remain, 2016 | uk-electoral
+# 63 | The age at which a voter became more likely to vote Conservative than Labour in 2024, from YouGov | uk-voting
+# 39 | The same crossover age in 2019 | uk-voting
+# About 24% | Average inflation in 1975, part of the background to 1979 | uk-voting
+# 3 points | The usual margin of error in a poll of 1,000 people | uk-voting
+# 84% | England's share of the UK population | uk-constitution
+# 50.3% | The Yes vote for Welsh devolution in 1997 | uk-constitution
+# 78% | The No vote on a North East assembly in 2004 | uk-constitution
+# 92 | Hereditary peers who kept their seats in 1999. The last left in April 2026 | uk-constitution
+# 230 votes | The defeat of Theresa May's Brexit deal in January 2019, the largest ever | uk-parliament
+# Over 120 | Labour MPs who threatened to vote down the welfare bill in July 2025 | uk-parliament
+# About 40% | Select committee recommendations accepted by government, according to research at University College London | uk-parliament
+# 1979 | The last time the Commons rejected a statutory instrument, and the last time a confidence vote brought down a government | uk-parliament
+# 49 days | Liz Truss's time as prime minister | uk-executive
+# Seven | Prime ministers in office between June 2016 and July 2026 | uk-executive
+# 139 | Labour MPs who voted that the case for war in Iraq was unproven, March 2003 | uk-executive
+# 11 to 0 | The Supreme Court on prorogation, 2019 | uk-relations
+# 8 to 3 | The Supreme Court on triggering Article 50, 2017 | uk-relations
+# 67% | The vote to stay in the European Community in 1975 | uk-relations
+# 27 | Amendments to the US Constitution, from more than 11,000 proposals | us-constitution
+# 38 of 50 | States needed to ratify an amendment | us-constitution
+# 43 days | The federal shutdown of 2025, the longest ever | us-constitution
+# 39 million and 0.6 million | People in California and in Wyoming, which each have two senators | us-constitution
+# Over 90% | House members seeking re-election who usually win | us-congress
+# Under 3% | Bills that typically become law in a Congress | us-congress
+# 60 | Senators needed to end a filibuster | us-congress
+# 260 to 175 | Democrats and Republicans elected to the House in November 2026 | us-congress
+# 57 to 43 | The vote to convict Trump in February 2021, ten short of the number needed | us-congress
+# More than 200 | Executive orders signed by Trump in 2025 | us-presidency
+# 3,700 | Executive orders signed by Franklin Roosevelt, the most by any president | us-presidency
+# 1942 | The last time Congress formally declared war | us-presidency
+# 90% | George W. Bush's approval rating after 9/11. It later fell to about 25% | us-presidency
+# 98 to 0 and 52 to 48 | Senate votes to confirm Antonin Scalia, 1986, and Amy Coney Barrett, 2020 | us-court
+# 6 to 3 | Justices appointed by Republican and Democratic presidents | us-court
+# About 60 | Cases the Supreme Court hears each year, out of several thousand requests | us-court
+# Under 7% to about 60% | Black voter registration in Mississippi before and soon after the Voting Rights Act | us-court
+# 2.9 million | Clinton's lead in the popular vote in 2016, when she lost | us-elections
+# About $15 billion | The cost of the 2024 federal elections | us-elections
+# 537 | George W. Bush's winning margin in Florida, 2000 | us-elections
+# 48.8% | Turnout in the 2026 midterms | us-elections
+# 54 and 3 | Electoral College votes for California and Wyoming | us-elections
+# About $4 billion | Spent on federal lobbying in a year | us-elections
+# 760,000 and 100,000 | Approximate people for each member of the House and for each MP | comparative
+# 2013 and 2015 | Same-sex marriage by Act of Parliament in England and Wales, and by court ruling in the USA | comparative
+# 75 | The retirement age for UK Supreme Court justices. US justices serve for life | comparative
+
+@@ quotes | Quotations to use | uk-parliament
+Short enough to remember. One good quotation, explained, beats three dropped in.
+
+# "Elective dictatorship" | Lord Hailsham, 1976 | uk-parliament
+Governments with a majority face few limits between elections.
+# "Your representative owes you, not his industry only, but his judgement" | Edmund Burke, 1774 | uk-parliament
+The trustee theory of representation.
+# "Good chaps" theory of government | Popularised by Peter Hennessy | uk-constitution
+The British system depends on self-restraint.
+# "The efficient secret" | Walter Bagehot, 1867 | uk-executive
+The fusion of executive and legislative power.
+# "The free economy and the strong state" | Andrew Gamble | idea-conservatism
+The two halves of Thatcherism.
+# "Class is the basis of British party politics; all else is embellishment and detail" | Peter Pulzer, 1967 | uk-voting
+A claim to demolish with modern evidence.
+# "A week is a long time in politics" | Attributed to Harold Wilson | uk-executive
+Events can overturn anything.
+# "Devolution is a process, not an event" | Attributed to Ron Davies | uk-constitution
+Why the powers of the nations keep growing.
+# "Ambition must be made to counteract ambition" | James Madison, Federalist 51 | us-constitution
+The logic of checks and balances.
+# "Separated institutions sharing powers" | Richard Neustadt | us-constitution
+Better than "separation of powers".
+# "Presidential power is the power to persuade" | Richard Neustadt, 1960 | us-presidency
+The case for informal power.
+# "Imperilled, not imperial" | Gerald Ford's view of the presidency | us-presidency
+The answer to Schlesinger.
+# "Congress in its committee rooms is Congress at work" | Woodrow Wilson, 1885 | us-congress
+Where laws really live and die.
+# "All politics is local" | Associated with Tip O'Neill | us-congress
+Less true with every year of polarisation.
+# "The least dangerous branch" | Alexander Hamilton, Federalist 78 | us-court
+A description of the judiciary to challenge.
+# "The Constitution is what the judges say it is" | Charles Evans Hughes, 1907 | us-court
+The power of interpretation in nine words.
+# "The heavenly chorus sings with a strong upper-class accent" | E. E. Schattschneider, 1960 | us-elections
+The elitist reply to pluralism.
+# "Solitary, poor, nasty, brutish, and short" | Thomas Hobbes, 1651 | idea-conservatism
+Life without a state.
+# "Property is theft" | Pierre-Joseph Proudhon, 1840 | idea-anarchism
+The collectivist case against ownership.
+# "From each according to his ability, to each according to his needs" | Karl Marx, 1875 | idea-socialism
+Distribution in a communist society.
+# "One is not born, but rather becomes, a woman" | Simone de Beauvoir, 1949 | idea-feminism
+Gender as something society makes.
+# "Imagined communities" | Benedict Anderson, 1983 | idea-nationalism
+Nations as shared belief.
+# "Small is beautiful" | E. F. Schumacher, 1973 | idea-ecologism
+The case against endless growth.

@@ -1,0 +1,455 @@
+@@ uk-democracy
+
+# Direct and representative democracy | E 1.1 | A 3.1.2.1
+
+Start with the word itself. Democracy comes from the Greek for "rule by the people", and every argument in this topic comes down to one question: how much ruling should the people actually do? Two answers have dominated. In a **direct democracy** citizens make the decisions themselves. In a **representative democracy** they choose others to make decisions for them, then hold those people to account at the next election.
+
+The UK is overwhelmingly a representative democracy. We elect 650 MPs, each speaking for one constituency, and Parliament then decides. But what does "representing" someone mean? Edmund Burke told the voters of Bristol in 1774 that an MP owes them his judgement, not just his obedience. That is the **trustee** model. The **delegate** model says the opposite: the MP is there to carry out the voters' instructions. In modern Britain a third idea, the **mandate** model, usually wins. People vote mainly for a party and its manifesto, so MPs are expected to support that programme.
+
+Direct democracy survives in patches. Referendums are the obvious case: 2011 on the Alternative Vote, 2014 on Scottish independence, 2016 on EU membership. The Recall of MPs Act 2015 is a smaller one. If an MP is jailed, or suspended from the Commons for ten sitting days or more, 10% of local voters can force a by-election. E-petitions also borrow from the direct tradition, since 100,000 signatures means a petition is considered for debate, though not that anything will change.
+
+The case for direct democracy is legitimacy and education. Nobody can say the 2016 result did not come from the people, and turnout of 72% was higher than at any general election since 1992. The case against is that it squeezes complicated questions into yes or no, can let a majority override a minority, and asks busy people to become experts. Representative democracy allows compromise, protects minorities better and gives you somebody to blame. Its weakness is distance: voters may feel ignored for five years at a time.
+
+The mistake I see most often is treating these as rivals. In the UK, direct democracy is a supplement that Parliament switches on when it chooses. Referendums here are legally advisory unless the Act says otherwise. So the interesting question is not "which is better?" but "who decides when the people are asked, and why then?" David Cameron promised the EU vote largely to manage divisions in his own party.
+
+> Don't write a paragraph on each system and stop. Take one test, such as legitimacy or protection of minorities, and judge both systems against it.
+? What is the difference between a trustee and a delegate? :: A trustee uses their own judgement for voters' benefit (Burke). A delegate follows voters' instructions.
+? What triggers a recall petition, and what share of voters must sign? :: Usually a jail sentence or a Commons suspension of at least ten sitting days, then 10% of registered voters.
+
+# Is there a participation crisis? | E 1.1 | A 3.1.2.1
+
+Politicians have worried about a "participation crisis" since 2001, when turnout fell to 59.4%, then the lowest since 1918. Before you agree with them, do what a good political scientist does and ask what is being measured.
+
+The evidence for a crisis is serious. Turnout averaged above 75% from 1945 to 1997. It recovered to 68.8% in 2017 and then dropped to about 60% in 2024, one of the lowest figures of the democratic era. Labour won 411 seats that year on 33.7% of the vote. Put those together and only about one in five registered voters chose the party that got a huge majority. Party membership has also shrunk from millions in the 1950s to a small fraction of voters. When fewer people take part, governments claim mandates that rest on thin ground, and parties listen to the groups who do vote, who tend to be older and better off.
+
+Now the other side. Participation has changed shape rather than disappeared. More than 6 million people signed the 2019 petition to cancel Brexit. The Scottish referendum of 2014 reached a turnout of 84.6%, the highest for any UK-wide or national vote since universal suffrage. Huge marches, online campaigns, boycotts and local activism all count as political acts. Turnout also rises when voters think the result is close and matters: 2024 was widely seen as decided in advance, and people stayed at home.
+
+So is it apathy or alienation? Apathy means people don't care. Alienation means they care but think voting changes nothing. The remedies differ. If it is apathy, make voting easier: automatic registration, weekend voting, or compulsory voting as in Australia, where turnout is about 90%. If it is alienation, easier voting won't help. You would need a fairer electoral system, cleaner politics and more local power.
+
+Reform is now happening in Parliament. The Representation of the People Bill, in the Lords in autumn 2026, proposes votes at 16 for UK elections, more automatic registration, and bank cards as accepted voter ID. Supporters say it will bring millions into the system. Critics, including the Conservatives and Reform UK, oppose votes at 16, and some experts worry about the security of using bank cards.
+
+My own reading of the evidence is that "crisis" fits formal participation, especially among the young and poor, but not political interest as a whole. That distinction will carry a whole essay.
+
+> Define "participation" in your introduction. An examiner can tell within two lines whether you are about to count only votes or think properly.
+? Why does low turnout weaken a mandate? :: The government's support is a smaller share of all voters, so its claim to speak for the country is weaker.
+? What is the difference between apathy and alienation? :: Apathy is not caring. Alienation is caring but believing that voting won't change anything.
+
+# How the vote was won | E 1.2 | A 3.1.2.1
+
+In 1832 a cotton worker in Manchester had no vote, and his city had no MP of its own, while Old Sarum, an almost empty hill in Wiltshire, sent two. The story of the franchise is how Britain moved from that to one person, one vote. It took about 137 years and it was never simply handed over.
+
+The **Great Reform Act 1832** abolished rotten boroughs, gave seats to the new industrial cities and extended the vote to some middle-class men. The electorate was still tiny, perhaps one adult man in five. Its real importance was the principle that the system could be changed. The **Second Reform Act 1867** brought in many urban working men, and the **Third Reform Act 1884** did the same in the countryside. The secret ballot arrived in 1872 and made it much harder for landlords and employers to bully voters.
+
+Pressure from outside drove much of this. The **Chartists** of the 1830s and 1840s collected millions of signatures for six demands, including votes for all men, secret ballots and payment for MPs. Parliament rejected them, yet five of the six are now normal. Only annual parliaments never came. For women, the **suffragists** of Millicent Fawcett's NUWSS used lawful persuasion, while Emmeline Pankhurst's WSPU, the **suffragettes**, turned to militancy from 1903. Historians still argue over which mattered more, and how far women's work in the First World War tipped the balance.
+
+The **Representation of the People Act 1918** gave the vote to almost all men over 21 and to women over 30 who met a property qualification. The **1928 Act** made it equal at 21. The **1948 Act** ended extra votes for university graduates and business owners, which finally meant one person, one vote. The **1969 Act** lowered the age to 18.
+
+Notice the themes, because they are what you will be asked about: class, gender, ethnicity and age. Class dominated the nineteenth century, gender the early twentieth, and age is the live question now. Ethnicity was never a formal bar in the same way, but registration and representation have been unequal. The first MPs of Black and Asian heritage of the modern era were elected only in 1987.
+
+What should you conclude? Reform came when three things met: organised pressure, a government that saw advantage in giving way, and fear of what would happen if it didn't. That pattern is still useful for judging campaigns today.
+
+> Use milestones as evidence, not as a list. "The 1918 Act shows..." earns more than "In 1918..."
+? What did the 1928 Act do? :: Gave women the vote on the same terms as men, at 21.
+? Which Chartist demand was never met? :: Annual parliaments.
+
+# Who should vote next? | E 1.2 | A 3.1.2.1
+
+The franchise is not finished. Three arguments are alive today, and Edexcel expects you to know the work of a current movement to extend it, so choose one and learn it properly. **Votes at 16** is the best documented.
+
+Sixteen and seventeen-year-olds have voted in Scotland since the 2014 referendum, and for the Scottish Parliament since 2016. Wales followed for Senedd elections in 2021. That creates an odd picture: the same teenager can choose a First Minister but not an MP. The Votes at 16 Coalition, backed by groups such as the Electoral Reform Society and the British Youth Council, has pressed the case for years. Labour promised the change in its 2024 manifesto, and it is part of the Representation of the People Bill, which reached the Lords in September 2026.
+
+The arguments for are principle and habit. At 16 you can work, pay tax and leave school for training. In Scotland, about three quarters of 16 and 17-year-olds said they voted in 2014, and there is some evidence that people who start voting young, while still at home and in school, keep the habit. The arguments against are maturity and consistency. Most legal lines, from buying alcohol to serving on a jury, are drawn at 18. Opponents also suspect party advantage, since young voters have tended to lean left. Polls have usually found more adults against the idea than for it.
+
+**Prisoner voting** is the second argument. Convicted prisoners in the UK cannot vote. In *Hirst v UK* (2005) the European Court of Human Rights held that a blanket ban breached the Convention. Parliament resisted for over a decade, and the government eventually made minor changes for some prisoners on temporary release, which the Council of Europe accepted. It is a superb example for the rights and sovereignty topics too.
+
+The third is **who loses the vote in practice**. The Elections Act 2022 required photo ID at polling stations. The Electoral Commission found that about 14,000 people were turned away and did not return at the May 2023 local elections, and around 16,000 at the 2024 general election. Supporters say it protects confidence in the result. Critics answer that proven impersonation was vanishingly rare, so it solved a small problem by creating a bigger one.
+
+Residents who are foreign citizens are a fourth group worth a sentence: qualifying Commonwealth and Irish citizens can vote in general elections, while most others cannot, although Scotland and Wales let lawful foreign residents vote in devolved elections.
+
+> The best answers link this to democratic theory. Is the vote a right that needs a reason to be denied, or a responsibility that needs a reason to be given?
+? Where can 16-year-olds already vote in the UK? :: Scottish and Welsh devolved and local elections.
+? What did the Elections Act 2022 introduce for voters? :: Photo ID at polling stations in Great Britain for general elections, and for English local elections.
+
+# Pressure groups: types, methods and power | E 1.3 | A 3.1.2.4
+
+A party wants to govern. A pressure group wants to influence whoever governs. That single difference explains almost everything about how groups behave.
+
+We sort them in two ways. By **aim**: *sectional* or interest groups, such as the British Medical Association, look after their own members, while *promotional* or cause groups, such as Shelter, campaign for others. By **status**: *insider* groups are consulted regularly by government, and *outsider* groups are not, either because ministers keep them out or because they prefer independence. The political scientist Wyn Grant developed that second distinction, and it is the more useful one, because it is about access to power.
+
+Methods follow from status. An insider such as the National Farmers' Union gives expert advice, sits on consultations and drafts technical amendments, and may lose influence if it embarrasses ministers. An outsider has to make noise. That can mean petitions and marches, court action, or civil disobedience. Just Stop Oil's road and sporting protests won enormous publicity from 2022 but led to long prison sentences, helped the government justify the Public Order Act 2023, and seem to have annoyed much of the public. The group announced in 2025 that it was ending its disruptive action.
+
+What makes a group succeed? Work through this list with evidence. *Wealth* pays for research and staff. *Size* matters because members are voters. *Expertise* makes government depend on you, which is the BMA's great strength. *Public support* helped Marcus Rashford's campaign on free school meals force two government U-turns in 2020. *Timing* and government sympathy matter most of all: the same demand can fail under one party and pass under another. The Howard League or the RSPB cannot change who is in Downing Street.
+
+Then comes the democratic question. **Pluralists** argue that power is spread among many competing groups, so pressure groups fill the gap between elections, educate the public and protect minorities a majority would forget. **Elitists** answer that the contest is fixed: well-funded, well-connected interests win, leaders are rarely elected by members, and governments can be held to ransom.
+
+Both have a point, and it depends on the group. The strongest judgement says pressure groups make democracy richer but not fairer. They multiply voices without making them equal.
+
+> Learn two groups in real depth, one insider and one outsider, with a success and a failure for each. Six groups in one line each will not reach the top level.
+? What is the difference between insider and outsider groups? :: Insiders are regularly consulted by government. Outsiders are not, and rely on public pressure.
+? What do pluralists believe about power? :: That it is spread among many competing groups, so no single one dominates.
+
+# Think tanks, lobbyists and corporations | E 1.3 | A 3.1.2.4
+
+Pressure groups are the visible part of the influence business. Beneath the surface are three other players, and examiners increasingly want to see them.
+
+**Think tanks** produce ideas. They publish research and policy proposals that parties can pick up ready-made. The Centre for Policy Studies, co-founded in 1974 by Keith Joseph and Margaret Thatcher, helped to shape Thatcherism. The Institute for Public Policy Research was close to New Labour. The Institute of Economic Affairs influenced the thinking behind Liz Truss's 2022 mini-budget, which shows that influence is not the same as wisdom: the markets rejected it and she was gone within weeks. Some, such as the Institute for Government, are respected for being non-partisan. The common criticism is transparency, because several do not say fully who funds them.
+
+**Lobbyists** sell access and expertise. They know which official is drafting a rule and when to call. It is legal and often useful, since ministers need to know how a law will work in practice. The trouble is privilege. In 2021 it emerged that the former prime minister David Cameron had privately messaged ministers, including the Chancellor, on behalf of Greensill Capital, a finance firm that employed him. He broke no rules, which many people thought was exactly the problem. The Transparency of Lobbying Act 2014 created a register, but it covers only consultant lobbyists, not those employed in-house, who are the great majority.
+
+**Corporations** may be the most powerful of all, because governments need their jobs, taxes and investment. Technology firms have pushed hard over online safety and the use of copyrighted work by AI. A threat to move abroad can weigh more than any march.
+
+There is a flow of people between these worlds too, known as the **revolving door**. Ministers become advisers to companies, and lobbyists become special advisers. The body that used to vet such moves, ACOBA, was widely called toothless and was abolished in 2025, with its work passed to other bodies.
+
+How should you judge all this? Set openness against expertise. A government that listened to no outside voices would make terrible law. A government that listens mostly to those who can afford to be heard makes unequal law. The sensible position is that influence is legitimate when it is public, and becomes a democratic problem when it is private.
+
+> Greensill and the 2022 mini-budget are two excellent modern examples. Use them to show how influence without elections works.
+? Why is the 2014 lobbying register criticised? :: It covers only consultant lobbyists, not the majority who work in-house.
+? Give one example of a think tank shaping policy. :: The Centre for Policy Studies and Thatcherism, or the IEA's influence on the Truss mini-budget.
+
+# How rights developed in the UK | E 1.4 | A 3.1.1.1
+
+Britain has no single document that lists your rights. They were built up, argument by argument, over eight hundred years, and that is both the charm and the danger of the system.
+
+Begin with **Magna Carta** in 1215. It was a deal between a bad king and angry barons, and most of it is obsolete. But one clause survives in law: no free man may be imprisoned except by lawful judgement. The idea that even the ruler is under the law starts there. The **Bill of Rights 1689** limited the Crown, protected free speech in Parliament and required regular parliaments.
+
+For centuries after that, British rights were mostly **negative** or residual: you could do anything the law did not forbid. **Common law** judges protected them case by case. In *Entick v Carrington* (1765) the court ruled that government agents could not search a man's home without legal authority.
+
+The great change came with the **Human Rights Act 1998**, in force from 2000. It brought the European Convention on Human Rights into UK law, so you can rely on Convention rights in a British court and no longer need to spend years going to Strasbourg. Public bodies must act compatibly with it. If an Act of Parliament cannot be read that way, senior judges may issue a **declaration of incompatibility**. Note carefully that this does not strike the law down. Parliament can ignore it, though it nearly always changes the law.
+
+Around it sit other Acts. The **Freedom of Information Act 2000** gives a right to ask public bodies for information. It helped to expose the MPs' expenses scandal in 2009. Tony Blair later wrote that he regretted passing it, which is perhaps the best advertisement it could have. The **Equality Act 2010** pulled together earlier laws and protects nine characteristics, including race, sex, disability, age and sexual orientation. In April 2025 the Supreme Court ruled in *For Women Scotland* that "sex" in that Act means biological sex, a reminder of how much depends on interpretation.
+
+Here is the point that holds this together. All of these are ordinary statutes. No special majority is needed to amend or repeal them. So the UK protects rights through **political culture and Parliament's restraint**, not through entrenchment. Whether you find that reassuring depends on how much you trust the next government.
+
+> Always distinguish what the Human Rights Act does (allows a declaration) from what people think it does (lets judges cancel laws).
+? What does a declaration of incompatibility do? :: It states that an Act breaches Convention rights. The Act stays in force and Parliament decides what to do.
+? Which Act combined earlier discrimination laws? :: The Equality Act 2010.
+
+# When rights collide | E 1.4 | A 3.1.1.1
+
+Rights sound harmless until two of them meet. Then somebody has to lose, and politics begins.
+
+**Individual rights** belong to each person: free expression, privacy, a fair trial. **Collective rights** belong to groups or to society as a whole: the right of workers to strike, of a faith community to run a school, or of the public to be kept safe. Often they agree. The right to join a union is both individual and collective. The interesting cases are where they don't.
+
+Take **protest and order**. The Police, Crime, Sentencing and Courts Act 2022 let police restrict protests for being too noisy, and the Public Order Act 2023 created offences such as locking on. Supporters say commuters and patients have a right to travel. Critics, including Liberty, say protest that disturbs nobody is not really protest.
+
+Take **security and liberty**. After 9/11 the government held foreign terror suspects without trial at Belmarsh prison. In 2004 the Law Lords ruled eight to one that this breached human rights. Parliament then replaced detention with control orders. Courts, government and Parliament each played a part, which makes it a perfect example. In 2025 the group Palestine Action was banned under terrorism law after activists damaged aircraft at RAF Brize Norton. Thousands of supporters were arrested for holding signs, and the ban has been fought all the way up the courts.
+
+Take **health**. The lockdowns of 2020 were the greatest peacetime restriction of individual liberty in modern British history, imposed largely through secondary legislation with limited debate, in the name of everybody's safety.
+
+Two civil liberties organisations are worth knowing. **Liberty**, founded in 1934, uses court cases and lobbying. It won a case in 2024 against regulations that had lowered the threshold for "serious disruption" at protests, on the ground that ministers had acted beyond the powers Parliament gave them. **Amnesty International** relies more on publicity and international pressure. Their record shows that the courts can stop ministers who exceed their powers, but not a Parliament determined to change the law.
+
+So are rights well protected in the UK? Yes, in the sense that independent judges, a free press and active groups make abuse difficult. No, in the sense that nothing is entrenched, unpopular minorities get the least political protection, and successive governments have been willing to trade liberty for order when it suited them.
+
+> A brilliant answer notices who is asking. Rights that protect popular people need no protection. Test the system on unpopular ones.
+? Why is Belmarsh (2004) a strong example? :: It shows judges finding against the government on rights, and Parliament then changing the law.
+? Give one collective right that can clash with an individual right. :: Public safety against free movement or protest, for example during lockdown.
+
+@@ uk-parties
+
+# What parties do, and who pays for them | E 2.1 | A 3.1.2.3
+
+Everyone complains about political parties, and no large democracy has ever worked without them. Ask why and you have the first half of this topic.
+
+Parties do five jobs. They **represent** broad groups of voters. They **recruit** candidates and train future leaders. They **develop policy** and put it to the country in a manifesto. They **mobilise** voters at elections. And they **form governments**, giving a prime minister the disciplined majority needed to pass laws. Without parties, 650 MPs would be 650 separate negotiations.
+
+They do these jobs imperfectly. A party must win over many different people, so its message gets blurred. Members have some say, for example in choosing leaders, but that can cause trouble of its own: around 81,000 Conservative members effectively chose the prime minister when Liz Truss beat Rishi Sunak in 2022, although MPs had preferred him. In July 2026 Andy Burnham became Labour leader and prime minister with no members' ballot at all, because no other candidate was nominated.
+
+Now to money. British parties are funded by members, by donations and by some public money. Labour has traditionally relied on trade unions, the Conservatives on wealthy individuals and business. Public funding is limited: **Short money** supports opposition parties in the Commons, **Cranborne money** does the same in the Lords, and Policy Development Grants share about £2 million. The Political Parties, Elections and Referendums Act 2000 created the Electoral Commission, requires donations to be declared and caps campaign spending.
+
+Does money buy influence? In 1997 Labour accepted £1 million from Bernie Ecclestone, and Formula One was then exempted for a time from a ban on tobacco advertising. The "cash for honours" affair of 2006 led to police interviewing Tony Blair, though nobody was charged. More recently, worries have moved to very large single donations, foreign money and cryptocurrency. In March 2026 the government announced a ban on crypto donations, and the Representation of the People Bill tightens the rules on overseas donors.
+
+Should the state pay instead? **For**: it would end the suspicion that policy is for sale and level the field for smaller parties. **Against**: taxpayers would be forced to fund views they detest, parties might lose touch with members, and if funding followed votes it would lock in the big two. Germany mixes public money with private donations, which suggests a middle way of strict donation caps with modest state support.
+
+> The better question than "should the state fund parties?" is "what problem would it solve, and would a donation cap solve it more cheaply?"
+? What is Short money? :: Public funding for opposition parties' work in the Commons.
+? What did PPERA 2000 create? :: The Electoral Commission, with rules on declaring donations and limiting spending.
+
+# The Conservative Party | E 2.2 | A 3.1.2.3
+
+The Conservatives are often called the most successful party in democratic history. They governed alone or in coalition for about two thirds of the twentieth century. Their secret has been a willingness to change almost anything in order to keep power, and their present crisis comes from finding that this no longer works.
+
+The party grew out of the Tories, who defended Crown, Church and land. **Robert Peel's** Tamworth Manifesto of 1834 accepted moderate reform in order to preserve what mattered. **Benjamin Disraeli** gave the party its great theme. In his novel *Sybil* he described rich and poor as "two nations", and **One Nation conservatism** holds that the privileged have a duty to look after the rest, partly from decency and partly from self-interest. After 1945 that tradition accepted the welfare state and a mixed economy, and governed well under Macmillan.
+
+**Margaret Thatcher** broke with it. Her **New Right** politics joined two ideas that pull in different directions. *Neo-liberalism* wanted a smaller state, lower taxes, privatisation and weaker unions. *Neo-conservatism* wanted a strong state on law, order, defence and traditional morality. Andrew Gamble summed it up as "the free economy and the strong state".
+
+After three defeats, **David Cameron** softened the image. He backed same-sex marriage, which passed in 2013 with more Labour than Conservative votes. But his government also cut spending hard in the name of austerity. **Boris Johnson** won in 2019 by joining Brexit to promises of "levelling up" for poorer regions, and took seats that had been Labour for generations. Liz Truss's tax-cutting mini-budget in 2022 destroyed the party's reputation for economic competence in a few days.
+
+In 2024 it fell to 121 seats on 23.7% of the vote, the worst result in its history. **Kemi Badenoch**, leader since November 2024, has argued for a smaller state, tighter immigration control and leaving the European Convention on Human Rights. The party's deepest problem is that Reform UK now competes for many of the same voters, and a string of Conservative politicians have moved across.
+
+So what does the party believe now? Its members are closer to Thatcher than to Macmillan. On the economy it wants lower taxes and less regulation, on welfare more conditions, on law and order tougher sentences. One Nation Conservatives still exist, but they are fewer and quieter.
+
+> Tie each leader to a strand. Examiners reward "Cameron shows the One Nation strand on marriage but the neo-liberal strand on spending" far more than a biography.
+? What are the two halves of the New Right? :: Neo-liberalism (free markets, small state) and neo-conservatism (strong state, order and tradition).
+? What was the Conservative result in 2024? :: 121 seats on 23.7% of the vote, its worst ever.
+
+# The Labour Party | E 2.2 | A 3.1.2.3
+
+Labour was not founded by thinkers but by trade unions who wanted working people in Parliament. It began in 1900 as the Labour Representation Committee and took its name in 1906. Understand that origin, and its arguments with itself make sense: it has always been part movement, part party of government.
+
+Its 1918 constitution contained **Clause IV**, committing it to "common ownership of the means of production". That never meant revolution. Labour's socialism was **Fabian** and gradual, won through Parliament. **Clement Attlee's** government of 1945 to 1951 remains the high point: the NHS in 1948, nationalisation of coal and railways, and the welfare state designed by the Liberal William Beveridge.
+
+From the 1950s **revisionists** such as Anthony Crosland argued that the goal was equality, and that public ownership was only one means of reaching it. The left disagreed, and the struggle between **Old Labour** and modernisers has never quite ended. In 1983 a very left-wing manifesto, nicknamed "the longest suicide note in history", won just 27.6% of the vote.
+
+**Tony Blair** settled it for a time. In 1995 he rewrote Clause IV, and **New Labour** embraced the **Third Way**: market economics combined with investment in public services, a minimum wage and constitutional reform. It won three elections in a row. Critics said it had made peace with inequality, and the Iraq war of 2003 broke many members' trust.
+
+**Jeremy Corbyn** swung the party left from 2015. He gained 40% of the vote in 2017 and then lost badly in 2019, with 202 seats, the fewest since 1935. **Keir Starmer** moved it back towards the centre, and won 411 seats in 2024 on only 33.7% of the vote. That was a wide victory without deep support. By 2026 Labour had lost heavily in local elections and in Wales. Starmer announced his resignation in June, and **Andy Burnham**, who had just returned to Parliament through the Makerfield by-election, took over in July.
+
+Burnham describes himself as a socialist and is linked to the party's soft left. He talks about moving power out of London, more public control of services such as buses, and replacing the House of Lords with a senate of the nations and regions. That gives you something precious for an essay: a live test of whether Labour is still a party of redistribution and public ownership, or one that manages capitalism more kindly.
+
+> Avoid saying "Labour is socialist" or "Labour is not socialist". Say which kind of socialism, and show it with a policy.
+? What did the original Clause IV call for? :: Common ownership of the means of production.
+? How did Andy Burnham become prime minister? :: He won the Makerfield by-election in June 2026, then the Labour leadership unopposed after Starmer resigned.
+
+# The Liberal Democrats | E 2.2 | A 3.1.2.3
+
+The Liberal Democrats teach a harsh lesson about British politics: being the nation's second choice almost everywhere can leave you with almost nothing.
+
+The party was formed in 1988 from two streams. The **Liberals**, heirs of Gladstone and Lloyd George, had governed Britain before collapsing in the 1920s. The **Social Democrats** broke away from Labour in 1981, led by the "Gang of Four", because they thought it had gone too far left. In 1983 their alliance won 25.4% of the vote and only 23 seats out of 650. No figure in this whole course makes the case against First Past the Post more sharply.
+
+Those two streams still flow. **Orange Book** liberals, named after a 2004 collection of essays, lean towards markets, choice and personal freedom. **Social liberals** want an active state that gives everybody a real chance, in the tradition of Beveridge and Keynes. Most members today are closer to the second. All agree on civil liberties, devolution, electoral reform and close ties with Europe.
+
+In 2010 the party got what it had always wanted and suffered terribly for it. The **coalition** with the Conservatives gave it five cabinet posts, a deputy prime minister in Nick Clegg, a rise in the income tax allowance and same-sex marriage. But it had pledged to oppose any increase in tuition fees, and ministers then voted to raise the cap to £9,000. The referendum on the Alternative Vote was lost by 68% to 32%. In 2015 the party fell from 57 seats to 8.
+
+Recovery came through discipline. Under **Ed Davey** the party stopped chasing votes everywhere and concentrated on seats it could win, mostly in southern England where Conservatives were vulnerable. In 2024 it won 72 seats on 12.2% of the vote. Compare that with 2010, when 23% brought 57. The electoral system had not become fair. The party had learned how to use it.
+
+Its current policies include reform of social care, action on sewage, proportional representation and rejoining a customs union with the EU. Its problem is identity. With Labour, the Conservatives, Reform UK and the Greens all fighting for attention, what is the one thing only the Liberal Democrats offer?
+
+> The 1983 and 2024 results are a perfect pair for an electoral systems essay: same system, same party tradition, wildly different rewards for votes.
+? What happened to the party's seats in 2015? :: They fell from 57 to 8 after the coalition.
+? What is the difference between Orange Book and social liberals? :: Orange Book liberals favour markets and choice. Social liberals want a more active state.
+
+# Minor parties and why they matter | E 2.3 | A 3.1.2.3
+
+"Minor" is becoming a strange word. In 2024 parties other than Labour and the Conservatives won over 42% of the vote, the highest share since the modern party system settled down. The question is no longer whether smaller parties matter, but how.
+
+There are three routes to influence. The first is **winning power** somewhere. The SNP has governed Scotland since 2007 and won most seats again in May 2026. Plaid Cymru became the largest party in the Senedd in the same month, with 43 of 96 seats, and Rhun ap Iorwerth became the first First Minister of Wales from outside Labour. Sinn Féin has led the Northern Ireland Executive since 2024. Devolution, and fairer voting systems, made all of this possible.
+
+The second is **changing what bigger parties do**. UKIP won 12.6% of the vote in 2015 and a single seat, yet fear of losing votes to it helped persuade David Cameron to promise the EU referendum. It may be the most influential party never to have had more than two MPs. Its successor story is **Reform UK**, led by Nigel Farage. In 2024 it won 14.3% and five seats, came second in 98 more, and has since led many polls, gained control of councils, won 34 seats in the Senedd and pulled the debate on immigration towards its position.
+
+The third is **holding the balance**. In 2017 the DUP's ten MPs kept Theresa May in office in return for an extra £1 billion for Northern Ireland.
+
+You must know the ideas of two of these parties. Reform UK wants sharply lower immigration, lower taxes, withdrawal from the European Convention on Human Rights and an end to net zero targets, but also some state help for industry and for certain benefits, which makes it populist rather than simply right-wing. The **Greens** in England and Wales, led since September 2025 by Zack Polanski, combine climate action with wealth taxes and public ownership. They won four seats in 2024 and gained Gorton and Denton at a by-election in February 2026, their first ever Westminster by-election win.
+
+What holds them back? First Past the Post punishes evenly spread support, money is short, and the media spotlight is still rationed. What helps is disillusion with the big two, devolved elections, and social media.
+
+> For "minor parties have a significant impact", separate impact on *seats*, on *policy* and on *the nations*. The answer is different for each.
+? How did UKIP influence policy with one MP? :: Fear of losing votes to it pushed Cameron to promise the 2016 EU referendum.
+? Which party won most seats in the 2026 Senedd election? :: Plaid Cymru, with 43 of 96.
+
+# Two-party, multi-party or something new? | E 2.4 | A 3.1.2.3
+
+A **party system** is the pattern made by the parties that have a real chance of power. Describing the UK's used to be easy. In 1951 Labour and the Conservatives shared 97% of the vote. In 2024 they shared about 57%. What do you call the thing in between?
+
+You could still call it a **two-party system**. Every prime minister since 1922 has been Labour or Conservative. In 2024 those two won 532 of 650 seats. The voting system, the design of the Commons, with its government and opposition benches, and the Short money rules all assume two sides.
+
+You could call it a **two-and-a-half party system**, which fitted 1997 to 2010, when the Liberal Democrats regularly had around fifty or sixty seats. Or a **dominant-party system** for periods such as 1979 to 1997 and 1997 to 2010, when one party kept winning.
+
+But look at votes and at the nations, and the UK is plainly **multi-party**. The SNP, Plaid Cymru and Northern Ireland's parties lead their own contests. Opinion polls in 2025 and 2026 regularly showed three, four or five parties in double figures. At Gorton and Denton in February 2026 the top three were the Greens, Reform UK and Labour, in that order, in what had been a safe Labour area.
+
+So the answer is a mismatch. Britain has **multi-party voting squeezed through a two-party machine**. That matters because it produces results which look unfair and are hard to predict. When five parties share the vote, a seat can be won with less than 30%, and small swings bring landslides.
+
+What decides whether an individual party succeeds? Edexcel now names two factors in particular. **Leadership**: a trusted leader gives voters a shortcut, as Blair did in 1997 and as Farage does for Reform. **The media**: coverage makes parties seem possible or impossible. Add to those the state of the economy, unity, money, policy on the issues of the moment, the electoral system and plain time for a change. In 2024 Labour's policies mattered less than fourteen years of Conservative government, the parties in Downing Street and Truss's mini-budget.
+
+A final thought. Party systems look permanent until they aren't. The Liberals went from government in 1916 to third place within a decade.
+
+> Say which measure you're using: votes, seats, government or nations. Most weak answers slide between them without noticing.
+? What share of the vote did the two main parties take in 1951 and 2024? :: About 97% and about 57%.
+? Why does multi-party voting under FPTP give unpredictable results? :: Seats can be won on a small share, so small shifts in votes change many seats.
+
+@@ uk-electoral
+
+# First Past the Post | E 3.1 | A 3.1.2.2
+
+First Past the Post is brutally simple. The country is divided into 650 constituencies, you put one cross on the paper, and the candidate with the most votes wins. Not a majority, just the most. Nothing else counts. In 2024 the winner in South West Norfolk took the seat with 26.7% of the vote, so almost three quarters of those voters wanted somebody else.
+
+The defence of the system is about **government**. It usually delivers a single party with a clear majority, able to carry out its manifesto and be thrown out if it fails. It keeps a direct **link** between an MP and a place. It is easy to understand and quick to count. And by making it hard for small parties to win seats, it has kept extreme parties at the edges.
+
+The attack is about **fairness**. In 2024 Labour won 63% of the seats with 33.7% of the vote. Reform UK's 4.1 million votes brought five MPs, while the Liberal Democrats' 3.5 million brought 72. Put another way, it took about 24,000 votes to elect a Labour MP and over 800,000 to elect a Reform one. It rewards concentrated support, punishes spread-out support and leaves millions of **wasted votes** in **safe seats**. In 1951 and February 1974 the party with the most votes did not even win the most seats.
+
+Now test the defence, because it is weaker than it used to be. Strong government? 2010 gave a hung parliament, 2015 a majority of 12, 2017 a hung parliament again. Stability? The UK had seven different prime ministers between June 2016 and July 2026. Keeping out smaller parties? In the multi-party politics of the 2020s the system may start handing large majorities to whichever of five parties edges ahead.
+
+You should also know the **majority bonus** or winner's bonus: the way FPTP exaggerates the lead of the winning party. It is why Thatcher, Blair and Starmer all won big majorities without ever reaching 44% of the vote.
+
+So is it fit for purpose? If the purpose is to choose a government, it can be defended. If the purpose is a parliament that mirrors the country, it cannot. The argument is not about arithmetic but about what elections are *for*, and once you see that, you control the essay.
+
+> Open with that question: is an election meant to pick a government or reflect a nation? Then judge every point by it.
+? What share of votes and seats did Labour win in 2024? :: 33.7% of votes and about 63% of seats (411).
+? What is the winner's bonus? :: FPTP gives the leading party a bigger share of seats than of votes.
+
+# AMS, STV and the closed list | E 3.1 | A 3.1.2.2
+
+You already live among other voting systems. Britain uses them in every part of the UK except for Westminster, which is one of the odder facts about our politics.
+
+The **Additional Member System** is used for the Scottish Parliament and the London Assembly. You get two votes. The first elects a constituency member by FPTP. The second goes to a party list in your region, and those seats are shared out to correct the unfairness of the first. Scotland has 73 constituency seats and 56 regional ones. The result is fairly proportional. It was designed to make single-party majorities unlikely, though the SNP managed one in 2011. **Strengths**: it keeps the local link and gives voters two choices. **Weaknesses**: it creates two kinds of member, and parties control the list order.
+
+The **Single Transferable Vote** is used for the Northern Ireland Assembly and for Scottish councils. Areas elect several members, voters rank candidates in order, and a candidate needs a quota to be elected. Spare votes are transferred according to second preferences. It gives voters the most choice of all, even between candidates of the same party, and very few votes are wasted. In Northern Ireland it helps make sure that both communities are represented, which was the whole point. Its price is complexity, slow counting, large constituencies and coalition government.
+
+The **Closed Proportional List System** is new to the Edexcel specification from May 2026, so expect questions. Voters choose a party, not a person, and seats are shared in proportion to votes, with members taken in the order the party has set. The UK used it for European Parliament elections in Great Britain until 2019. **Wales** adopted it for the Senedd in May 2026: 16 constituencies each elect six members. The outcome was 43 seats for Plaid Cymru, 34 for Reform UK and 9 for Labour, out of 96. It is simple and proportional. But voters cannot choose or reject an individual, which hands great power to party officials.
+
+The **Supplementary Vote**, where you marked a first and second choice, used to elect mayors in England and has dropped off the Edexcel list. The Elections Act 2022 replaced it with FPTP, though Labour ministers have moved to bring it back for mayors.
+
+Compare them on four tests: proportionality, voter choice, local link and type of government. No system wins on all four. Choosing one means deciding which matters most.
+
+> Learn one devolved system in depth with real results, because Edexcel asks you to compare FPTP with a system used in a devolved assembly.
+? Which body uses STV and why? :: The Northern Ireland Assembly, to make sure both main communities are represented.
+? What changed in the 2026 Senedd election? :: It used a closed proportional list to elect 96 members from 16 constituencies.
+
+# What electoral systems do to politics | E 3.3 | A 3.1.2.2
+
+A voting system isn't a neutral measuring device, like a thermometer. It changes the thing it measures. The French scholar **Maurice Duverger** noticed that single-member plurality systems tend to produce two large parties, while proportional ones allow many. Voters learn not to waste their votes, and politicians learn not to split them.
+
+Consider **government**. Westminster usually has one-party rule. Scotland, Wales and Northern Ireland usually have minority governments, agreements or coalitions. The SNP governed as a minority from 2007 to 2011, had a formal agreement with the Greens from 2021 until it collapsed in April 2024, and then relied on deals. Northern Ireland's Executive must, by law, share power between unionists and nationalists. Is that weaker government? It is slower. But budgets still pass, and more than half the voters are usually represented by the parties in charge, which has not been true at Westminster since the coalition.
+
+Consider **representation**. Proportional and mixed systems have generally brought in more women. The first Welsh Assembly to be exactly half women was elected in 2003, a world first at the time. Systems with lists let parties balance their candidates, although parties must want to do it.
+
+Consider **voter behaviour**. Under FPTP people vote tactically. In 2024 many voters in southern England backed whichever party was best placed to beat the Conservatives, which helps explain the Liberal Democrats' 72 seats. Under STV you can vote honestly and rank the rest.
+
+Why, then, are different systems used in the same country? Because each was picked to solve a **problem**. STV protects peace in Northern Ireland. AMS was a compromise in Scotland between Labour and the Liberal Democrats, and reassured people that no one party would dominate. FPTP survives at Westminster because the people who would have to change it are the people it elected.
+
+That last point is the most important in the topic. Reform happens when it suits a government, or when a government is forced to bargain. The Liberal Democrats got a referendum in 2011 only as the price of coalition, and even then on the Alternative Vote, which is not proportional and which hardly anyone loved. It lost by 68% to 32% on a turnout of 42%. Opponents of change say that settled the matter. Supporters say the public was never asked about proportional representation at all.
+
+> Link this to Paper 2. If the UK adopted PR for Westminster, a prime minister's control of Parliament would shrink overnight.
+? What is Duverger's insight? :: Plurality systems tend towards two parties, proportional ones towards several.
+? Why does Northern Ireland use power-sharing with STV? :: So unionists and nationalists are both represented and must govern together.
+
+# Referendums | E 3.2 | A 3.1.2.2
+
+Clement Attlee once dismissed referendums as a device of "dictators and demagogues". Thirty years later Britain held its first nationwide one, and today most politicians accept that certain questions belong to the people directly. How did that happen, and has it been wise?
+
+Know the main cases. In **1997** Scotland voted 74% for a parliament and Wales just 50.3% for an assembly. In **1998** Northern Ireland backed the Good Friday Agreement by 71%. In **2004** the North East rejected an elected assembly by 78%, which stopped English regional devolution for years. In **2011** the UK rejected the Alternative Vote. In **2014** Scotland voted 55% to 45% to stay in the UK. In **2016** the UK voted 52% to 48% to leave the EU.
+
+Why do governments call them? Officially, to give consent to a major constitutional change. Unofficially, to settle a party quarrel, as Harold Wilson did over Europe in 1975 and Cameron tried to do in 2016, or to pass responsibility for a hard choice, or because a coalition partner insisted.
+
+The case **for**: they give clear legitimacy, educate the public and get people involved. Scotland's turnout was 84.6%, and the debate reached people whom general elections never touch. They also settle questions which cut across party lines. Few people now argue about whether Wales should have a parliament.
+
+The case **against**: they oversimplify, they can be driven by money and misleading claims, and voters may use them to punish the government of the day. The "£350 million a week for the NHS" claim was criticised by the UK Statistics Authority, yet it was hard to dislodge. They can also deepen division rather than heal it. "Leave" and "Remain" became identities. And they clash with parliamentary sovereignty: most MPs had backed Remain, but almost none felt free to ignore the result.
+
+Do they settle anything? 1998 did. 2014 was meant to last "a generation", but the SNP wants another, and in May 2026 MSPs again backed one. The Supreme Court ruled in 2022 that Holyrood cannot hold a referendum on independence without Westminster's agreement, and Andy Burnham has called a second vote off limits.
+
+My judgement would be this. Referendums work when the proposal is detailed and agreed *before* the vote, as in 1997 and 1998. They cause trouble when people are asked to approve an idea whose details come later, as in 2016.
+
+> That last distinction, between voting on a plan and voting on a principle, is a line of argument most students never find. Use it.
+? What did the Supreme Court decide about Scottish independence referendums in 2022? :: The Scottish Parliament can't legislate for one without Westminster's consent.
+? Which referendum had the highest turnout? :: Scotland 2014, at 84.6%.
+
+@@ uk-voting
+
+# Why people vote as they do | E 4.1 | A 3.1.2.2
+
+In 1967 Peter Pulzer wrote that class was the basis of British party politics and "all else is embellishment and detail". He was right then. Read on to see why he would be laughed out of the room now.
+
+Voting theories come in two families. **Social factors** say your vote reflects who you are. **Short-term factors** say it reflects what is happening. Every election is a mixture, and your task is to weigh them.
+
+**Class** was once decisive. In the 1960s about two thirds of manual workers voted Labour and a larger share of the middle class voted Conservative. **Class dealignment** set in from the 1970s as heavy industry shrank and home ownership spread. In 2019 the Conservatives led among working-class voters, and in 2024 class differences between Labour and the Conservatives had almost vanished.
+
+**Partisanship**, a lifelong loyalty to one party, has weakened as well. This **partisan dealignment** means voters switch more, decide later and are more easily lost.
+
+**Age** is now the great divider. In 2019, YouGov found the Conservatives far ahead among over-70s and Labour far ahead among under-25s, with a crossover at 39. In 2024 the crossover rose to 63. Older voters also turn out more, which is why pensions are protected.
+
+**Education** has become just as important. Graduates lean towards Labour, the Liberal Democrats and the Greens, while Reform UK does best among people with fewer qualifications. **Ethnicity** matters: Labour has long led among ethnic minority voters, though its share fell sharply among Muslim voters in 2024, partly over Gaza, and it lost several seats to independents. **Region** still counts: London leans Labour, rural England has leaned Conservative, and Scotland and Wales have their own contests. **Gender** makes less difference overall than people expect, although young women have moved left of young men.
+
+Then the short-term factors. **Issue voting** and **valence**: which party would run things best? The economy usually dominates. **Leaders**: do you trust them? **Events and campaigns**: scandals, wars and gaffes.
+
+How do they fit together? Social background gives you a leaning. Short-term factors decide whether you act on it. When loyalties were strong, short-term factors moved few people. Now they can move millions, which is why results have swung so wildly since 2015.
+
+> Say what a factor *explains*. Age explains who votes for whom. It doesn't explain why the whole country swung in 2024. For that you need valence.
+? What is the difference between class and partisan dealignment? :: Class dealignment is the weakening link between class and party. Partisan dealignment is fewer people having a strong, lasting party loyalty.
+? What is valence? :: Judging parties by how competent they seem on issues most people agree about, such as a strong economy.
+
+# Election case study: 1979 | E 4.1 | A 3.1.2.2
+
+Edexcel and AQA both want one election from before 1997. I recommend 1979, because it ended one era and started another.
+
+**The result.** The Conservatives won 339 seats and a majority of 43 on 43.9% of the vote. Labour fell to 269 on 36.9%. Turnout was 76%. The Liberals took 13.8% and 11 seats. Margaret Thatcher became the first woman to be prime minister of the United Kingdom.
+
+**The context.** James Callaghan's Labour government had no majority and depended for a while on a pact with the Liberals. The economy had suffered high inflation, which had passed 24% in 1975, and a humiliating loan from the International Monetary Fund in 1976. Callaghan could have called an election in the autumn of 1978, when polls were close. He waited. Then came the **Winter of Discontent**: strikes by lorry drivers, refuse collectors, hospital staff and, in Liverpool, gravediggers. In March 1979 his government lost a vote of no confidence by a single vote, 311 to 310. It is still the last time a government has fallen that way.
+
+**The campaign and media.** The Conservative poster "Labour Isn't Working", by Saatchi & Saatchi, showed a long queue outside an unemployment office. *The Sun*, once a Labour paper, switched sides. When Callaghan returned from a summit and played down the troubles, the paper summed it up as "Crisis? What Crisis?" He never said those words, which tells you something about media power.
+
+**Leadership.** Here is the subtle bit. Callaghan was more popular than Thatcher throughout. Asked who would make the better prime minister, voters chose him. Yet Labour lost. So 1979 is strong evidence that leaders do *not* always decide elections: governing competence and policy counted for more.
+
+**Social factors.** The Conservatives gained most among skilled workers, the "C2s", attracted by lower taxes, the promise to let council tenants buy their homes, and curbs on union power. Class dealignment is visible here in real time.
+
+**Why it matters.** It broke the post-war consensus on full employment, nationalised industry and partnership with the unions. Eighteen years of Conservative government followed. It is also a warning for prime ministers about timing, which Gordon Brown ignored in 2007 and Rishi Sunak perhaps misjudged in 2024.
+
+> Use Callaghan's popularity whenever a question claims leaders are what matters most. It is the best counter-example in the course.
+? Why does 1979 weaken the case for leadership as the key factor? :: Callaghan was more popular than Thatcher, but Labour still lost.
+? What was the Winter of Discontent? :: Widespread strikes in 1978 to 1979 that destroyed Labour's reputation for economic management.
+
+# Election case study: 1997 | E 4.1 | A 3.1.2.2
+
+Both exam boards require this one, so know it cold.
+
+**The result.** Labour won 418 seats, its largest number ever, and a majority of 179. Its vote share was 43.2%. The Conservatives crashed to 165 seats on 30.7%, with none at all in Scotland or Wales. The Liberal Democrats more than doubled to 46 seats even though their vote slipped slightly, thanks to tactical voting. Turnout was 71.4%, then the lowest since 1935. The number of women MPs doubled to 120.
+
+**The context.** On 16 September 1992, **Black Wednesday**, the pound was forced out of the European Exchange Rate Mechanism. The Conservatives lost their reputation for economic competence in an afternoon and never recovered it under John Major. The odd thing is that by 1997 the economy was growing well. Voters gave no credit. Add years of division over Europe and a run of **sleaze** stories, including "cash for questions", and you have a government that looked exhausted.
+
+**New Labour.** Tony Blair had rewritten Clause IV and dropped policies which frightened middle England. The manifesto promised no rise in income tax rates, smaller class sizes, a minimum wage and devolution. The five **pledge card** promises were small enough to believe. This was a party aiming at voters who had never supported it.
+
+**The campaign and media.** Labour ran a tightly controlled operation from Millbank, with rapid rebuttal of attacks and strict message discipline. *The Sun* came out for Blair on the first day of the campaign. Did it win the election? No. Labour had led by twenty points for years. The newspaper followed its readers as much as it led them.
+
+**Leadership.** Blair was 43, fluent and popular. Major was liked but seen as weak. Leadership mattered more here than in 1979.
+
+**Social factors.** Labour won in almost every group. It gained strongly among skilled workers and the lower middle class and came close among professionals. The swing of about 10% was the biggest since 1945.
+
+**Why it matters.** It brought devolution, the Human Rights Act, Lords reform and a minimum wage. It also shows what a landslide needs: a government that has lost trust *and* an opposition that seems safe. One without the other isn't enough, as Labour learned in 1992.
+
+> Contrast 1997 with 2024. Both were landslides, but Blair won 43% and Starmer 34%. One was a vote for Labour. The other was mostly a vote against the Conservatives.
+? What was Labour's majority in 1997? :: 179, with 418 seats.
+? Why is Black Wednesday so important? :: It destroyed the Conservatives' reputation for economic competence.
+
+# Election case study: 2024 | E 4.1 | A 3.1.2.2
+
+For your third election take the most recent. It breaks so many records that it will feed almost any question.
+
+**The result.** Labour won 411 seats and a majority of 174 on 33.7% of the vote, the lowest share ever for a majority government. The Conservatives fell to 121 seats on 23.7%. The Liberal Democrats won 72, the SNP dropped from 48 to 9, Reform UK took five seats on 14.3% and the Greens four on 6.7%. Turnout was about 60%. It was the most disproportional result in modern British history.
+
+**The context.** The Conservatives had been in power for fourteen years under five prime ministers. **Partygate**, for which Boris Johnson was fined in office, damaged trust. Liz Truss's mini-budget in September 2022 pushed up mortgage costs. NHS waiting lists stood above seven million and living standards had stagnated. In valence terms, it was a collapse on every measure at once.
+
+**The campaign.** Rishi Sunak called the election early, in the pouring rain, with a protester's music drowning him out. He then left the D-Day commemorations early and had to apologise. Some Conservatives were investigated for betting on the date. Labour's campaign was cautious. Critics called it the "Ming vase strategy": carry your lead very carefully and don't drop it. When Nigel Farage took over Reform UK in early June, he split the right-wing vote.
+
+**Leadership and media.** Starmer was more popular than Sunak but not much loved. *The Sun* endorsed Labour only on the eve of the poll, once the outcome was obvious. TikTok and other social media mattered more than before, though television debates still reached many more people at once.
+
+**Social factors.** Age was the strongest divider. Class hardly separated Labour from the Conservatives at all. Labour lost votes to the Greens and to independents over Gaza, and lost safe seats such as Leicester South.
+
+**Why it matters.** It is a "loveless landslide": wide but shallow. The warnings were in the figures, and they came true. By May 2026 Labour had lost over 1,400 council seats in England in one night and power in Wales, and Starmer resigned the following month. An enormous Commons majority did not protect him, because it rested on so little real support.
+
+> One sentence to memorise: "In 2024 Labour gained 209 seats while its vote share rose by less than two points." It proves the point about FPTP and about valence in one go.
+? What was Labour's vote share and majority in 2024? :: 33.7% and a majority of 174.
+? Why is 2024 called a "loveless landslide"? :: A huge majority was built on a small share of the vote and little enthusiasm.
+
+# The media, bias and persuasion | E 4.2 | A 3.1.2.2
+
+"It's The Sun Wot Won It", boasted the paper after the Conservatives' surprise victory in 1992. Rupert Murdoch later called the headline tasteless and wrong. He was at least half right, and working out which half is the point of this lesson.
+
+Start with the law. **Broadcasters** must be impartial. Ofcom enforces "due impartiality", with special rules during election periods, and the BBC has duties under its Charter. **Newspapers** may be as biased as they like, and most of the national press by circulation has leaned Conservative. **Social media** has very few political rules. The Online Safety Act 2023 deals mainly with illegal content and protecting children, not with ordinary political falsehood.
+
+Does it change votes? There are three schools of thought. The **direct effect** theory says the media tells people what to think. Evidence is thin. The **reinforcement** theory says people choose outlets that already agree with them, so the press strengthens views more than it changes them. **Agenda setting** is the most convincing: the media may not tell us what to think, but it is very good at telling us what to think *about*. If every bulletin leads on small boats rather than hospitals, parties trusted on borders benefit.
+
+Between elections the media also acts as a check on power. *The Daily Telegraph* exposed MPs' expenses in 2009. ITV and the *Daily Mirror* broke Partygate. In both cases reporters did what Parliament had not. But the same industry can trivialise, turning politics into personalities and "who's up, who's down".
+
+Newspapers matter less with each year. Print sales have fallen by well over half since 2000, and many young people get news mainly from social media. This has brought new voices, cheap campaigning and direct contact with voters. It has also brought **echo chambers**, targeted adverts few others see, and convincing fakes made with AI. When information is personal to each user, nobody can check what a party is promising to whom.
+
+Media influence is greatest when the race is close, loyalties are weak and the story is simple. With partisan dealignment there are more people to persuade than ever, just as newspapers lose the power to do it. The influence has not vanished. It has moved, broken up and become harder to see.
+
+> Beware "The Sun has backed every winner since 1979, so it decides elections." Correlation isn't cause: papers like to be on the winning side.
+? What is agenda setting? :: The media's power to decide which issues people think about, rather than what they think.
+? How are broadcasters and newspapers regulated differently? :: Broadcasters must be duly impartial under Ofcom. Newspapers can be openly partisan.
+
+# Opinion polls | E 4.2 | A 3.1.2.2
+
+Opinion polls are the weather forecasts of politics: useful, often right, and blamed for the rain.
+
+A good poll asks a **representative sample**, usually 1,000 to 2,000 people, weighted to match the population. With that size the **margin of error** is about three points either way. So a lead of two points is not really a lead. Bigger **MRP** models use tens of thousands of responses to estimate the result in every seat.
+
+They have failed in memorable ways. In **1992** most polls pointed to a hung parliament or a narrow Labour lead, and John Major won with a lead of over seven points. Researchers talked of "shy Tories" who would not admit their choice. In **2015** the final polls showed a dead heat, and the Conservatives won outright. An inquiry blamed unrepresentative samples. In **2024** they had the winner right but overstated Labour's lead by a wide margin, which few people noticed because the outcome was the same. The best-known **exit poll**, which asks people as they leave the polling station, has been much more accurate, usually within a few seats.
+
+Do polls *change* politics as well as measure it? There are several possible effects. The **bandwagon effect**: voters join the winner. The **boomerang effect**: supporters of the leading party stay at home, or voters rally to stop it. In 2015 polls that suggested the SNP might prop up a minority Labour government gave the Conservatives their best campaign message. The polls were wrong, and yet they helped to shape the result. That's a lovely irony, and a gift to an essay.
+
+Politicians steer by them too. Gordon Brown cancelled a planned election in 2007 when polls turned. Conservative MPs who removed Johnson and Truss were reading polls about their own seats. In June 2026, polls that showed Labour in deep trouble were part of the pressure on Keir Starmer. That makes governments responsive, or it makes them timid, depending on your view of leadership.
+
+Should they be banned before election day, as some countries do for a short period? For a ban: people should vote on issues, not on a horse race. Against it: polls would still leak abroad and online, parties would have private ones, and only the public would be kept in the dark.
+
+> If the question is whether polls "do more harm than good", argue that bad reporting of polls does the harm. That puts you above the simple for-and-against answers.
+? What is the usual margin of error for a poll of about 1,000 people? :: Around three percentage points either way.
+? How may wrong polls have shaped 2015? :: They suggested a hung parliament with SNP influence, which helped the Conservatives' warnings.

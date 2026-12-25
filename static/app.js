@@ -1,5 +1,5 @@
 "use strict";
-const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines, always} = window.DATA;
+const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines, always, years, questions, course, shelves, videoCount} = window.DATA;
 const byId = Object.fromEntries(topics.map(t => [t.id, t]));
 const $ = id => document.getElementById(id);
 const main = $("main");
@@ -68,7 +68,7 @@ const tidy = list => Array.isArray(list) ? list.filter(f => f && typeof f.name =
     Array.isArray(s.topics) && Array.isArray(s.ideas)))})) : null;
 let folders = tidy(load("folders", null)) || [{name: "Elections", items: {}}];
 let notes = load("notes", {}), boxes = load("cards", {}), essays = load("essays", {}), read = load("read", []);
-let stats = load("stats", {}), hidden = load("hidden", []), bigPicks = load("big", {});     // answers per topic; stories removed from timelines
+let stats = load("stats", {}), hidden = load("hidden", []), bigPicks = load("big", {}), lessonsDone = load("lessons", []);     // answers per topic; stories removed from timelines
 const factText = f => Array.isArray(f) ? f[0] : f, factFrom = f => Array.isArray(f) ? f[1] : [];
 const saveFolders = () => store("folders", folders);
 
@@ -85,6 +85,21 @@ async function getDay(day) {
   if (days[day]) return days[day];
   try { const r = await fetch("days/" + day + ".json"); if (!r.ok) throw 0; return days[day] = await r.json(); } catch { return []; }
 }
+
+const saved = {};     // files that are only needed on some pages, fetched once
+async function getFile(name, empty) {
+  if (saved[name]) return saved[name];
+  try { const r = await fetch(name); if (!r.ok) throw 0; return saved[name] = await r.json(); } catch { return empty; }
+}
+const getLessons = () => getFile("course.json", null);
+const getYear = year => getFile("archive/" + year + ".json", []);
+// The app's own stories plus the archive for the chosen years, newest first
+async function withArchive(wanted) {
+  const list = await getBank(), old = (await Promise.all(wanted.map(getYear))).flat(), seen = new Set(list.map(key));
+  return list.concat(old.filter(s => !seen.has(key(s)))).sort((a, b) => a.day < b.day ? 1 : a.day > b.day ? -1 : 0);
+}
+// Lesson text with **bold** and *italic* marks
+const rich = text => text.split(/(\*{1,3}[^*]+\*{1,3})/g).filter(Boolean).map(p => { const m = p.match(/^(\*{1,3})([^*]+)\*{1,3}$/); return m ? el(m[1].length === 1 ? "i" : "b", {}, m[2]) : p; });
 
 /* --------------------------------------------------------------- folders */
 const findFolder = name => folders.find(f => f.name.toLowerCase() === name.trim().toLowerCase());
@@ -117,7 +132,6 @@ function chooseFolders(s, after) {
 }
 function noteText(s) {
   const lines = [s.title + " (" + niceDate(s.day) + ")", s.summary, ...(s.facts || []).map(f => "- " + factText(f) + (factFrom(f).length ? " (" + factFrom(f).join(", ") + ")" : ""))];
-  if (s.essay) lines.push("Essay: \"" + byId[s.essay.topic].debates[s.essay.debate] + "\" - " + s.essay.side + " this. " + s.essay.reason);
   if (s.topics.length) lines.push("Topics: " + s.topics.concat(s.ideas).filter(t => byId[t]).map(t => byId[t].name).join(", "));
   if (notes[key(s)]) lines.push("My note: " + notes[key(s)]);
   lines.push("Source: " + s.links[0].outlet + ", " + key(s));
@@ -236,6 +250,8 @@ async function viewToday(live) {
       rest.length ? el("div", {class: "grid two"}, rest.map(s => tile(s)))
         : el("p", {class: "soft"}, lead && lead.region === id ? "Just the one big story today." : "No stories could be loaded for this section today.")));
   }
+  const bit = region === "all" && await todaysBit(); if (!live()) return;
+  if (bit) main.append(bit);
   const checked = (today.checks || []).filter(x => region === "all" || x.region === region);
   if (checked.length) main.append(el("section", {class: "region"}, el("h2", {}, "Fact checks"),
     el("p", {class: "lede"}, "Claims going round, tested by professional fact checkers."),
@@ -248,12 +264,19 @@ async function viewToday(live) {
 }
 
 /* ---------------------------------------------------------------- story */
-let speaking = null;
-function stopSpeaking() { if (speaking && "speechSynthesis" in window) speechSynthesis.cancel(); speaking = null; }
+// The essay question sharing most words with a story. A pointer to think about, not a judgement
+const stems = text => new Set((text.toLowerCase().match(/[a-z]{5,}/g) || []).map(w => w.slice(0, 7)));
+function bestDebate(s, t, text) {
+  const said = stems(text || s.title + " " + s.summary), count = x => [...stems(x)].filter(w => said.has(w)).length;
+  const scores = t.debates.map((d, i) => count(d) * 3 + count(t.plans[i][0].flat().join(" ")));
+  return scores.indexOf(Math.max(...scores));
+}
 async function viewStory(live, day, id) {
   let url = ""; try { url = decodeURIComponent(id || ""); } catch {}
-  let s = (await getDay(day)).find(x => key(x) === url);
+  let s = day === today.day || (await getBank()).some(x => x.day === day) ? (await getDay(day)).find(x => key(x) === url) : null;
+  if (!s && years.includes(+String(day).slice(0, 4))) s = (await getYear(day.slice(0, 4))).find(x => key(x) === url);
   if (!s) for (const f of folders) s = s || f.items[url];
+  const lessons = s && s.lesson ? await getLessons() : null;
   if (!live()) return;
   const back = button("back", () => cameFrom ? history.back() : (location.hash = "#today"), icon("chevron-left"), "Back");
   if (!s) return main.append(back, el("h2", {}, "This story couldn't be loaded"), el("p", {class: "lede"}, "Check your internet connection and try again."));
@@ -270,13 +293,7 @@ async function viewStory(live, day, id) {
     if (now === !!s.big?.length) delete bigPicks[key(s)]; else bigPicks[key(s)] = now ? 1 : 0;
     store("big", bigPicks); mark.lastChild.textContent = bigText(); toast(now ? "Added to Big news" : "Removed from Big news");
   }, icon("flame"), el("span", {}, bigText()));
-  const listen = "speechSynthesis" in window && button("btn alt", () => {
-    if (speaking) { stopSpeaking(); listen.lastChild.textContent = "Listen"; return; }
-    const parts = [s.title, ...(s.detail?.length ? s.detail : [s.summary])];
-    speaking = parts.map(p => { const u = new SpeechSynthesisUtterance(p); u.lang = "en-GB"; return u; });
-    speaking.at(-1).onend = () => { if (speaking) { speaking = null; listen.lastChild.textContent = "Listen"; } };
-    speaking.forEach(u => speechSynthesis.speak(u)); listen.lastChild.textContent = "Stop";
-  }, icon("volume-2"), el("span", {}, "Listen"));
+  const listen = listenButton(s.title, () => [[s.title, null], ...[...left.querySelectorAll(".body")].flatMap(x => readable(x, "h2, p:not(.small)"))]);
 
   const top = el("div", {class: "top"}, el("h1", {}, s.title),
     el("p", {class: "small soft"}, niceDate(s.day) + " · " + reports.map(l => l.outlet).join(", ")),
@@ -285,31 +302,36 @@ async function viewStory(live, day, id) {
     el("div", {class: "row"}, save, mark, listen, button("btn alt", () => copy(noteText(s), "Copied as a revision note"), icon("copy"), "Copy as note")));
 
   const left = el("div"), side = el("aside");
-  const written = s.detail && s.detail.length;
-  left.append(el("section", {class: "sec body"}, (written ? s.detail : [s.summary]).map(p => el("p", {}, p)),
-    el("p", {class: "small soft"}, written ? "Written by AI from " + reports.slice(0, 4).map(l => l.outlet).join(", ") + ". Check the article before you quote it."
-      : "This outlet only shares a short preview, so read the article for the full detail."),
+  const written = s.detail && s.detail.length, from = reports.slice(0, 4).map(l => l.outlet).join(", ");
+  const body = written ? (s.ai && s.detail.join(" ").length > s.summary.length ? s.detail : [s.summary, ...s.detail]) : [s.summary];
+  left.append(el("section", {class: "sec body"}, el("h2", {}, "What happened"), body.map(p => el("p", {}, p)),
+    el("p", {class: "small soft"}, s.past ? ["Description from ", out(s.past, "Wikipedia"), " (CC BY-SA), which cites the reports below."]
+      : written ? "Written by AI from " + from + ". Check the article before you quote it." : "This is the preview " + s.links[0].outlet + " shares. Read the article for the full report."),
     el("p", {style: "margin-top:16px"}, el("a", {class: "btn alt", href: key(s), target: "_blank", rel: "noopener noreferrer"}, "Read it on " + s.links[0].outlet, icon("arrow-right")))));
   if (s.facts?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "Key facts"),
     el("ul", {class: "facts"}, s.facts.map(f => el("li", {}, icon("check"), el("span", {}, highlight(factText(f)), factFrom(f).length > 0 && el("span", {class: "from"}, factFrom(f).join(", "))))))));
   if (s.background?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "Who and what"),
     el("div", {class: "who"}, s.background.map(b => el("div", {class: "box"}, el("h3", {}, out(b.url, b.name)), el("p", {}, b.text)))),
     el("p", {class: "small soft", style: "margin-top:8px"}, "From Wikipedia (CC BY-SA).")));
-  if (s.links.length > 1) left.append(el("section", {class: "sec"}, el("h2", {}, "How each outlet put it"),
+  if (s.context) left.append(el("section", {class: "sec body"}, el("h2", {}, "The background: " + s.context.name), s.context.text.map(p => el("p", {}, p)),
+    el("p", {class: "small soft"}, "From ", out(s.context.url, "Wikipedia"), " (CC BY-SA). Matched automatically.")));
+  const lesson = lessons && lessons[s.lesson[0]]?.[s.lesson[1]];
+  if (lesson) left.append(el("section", {class: "sec body"}, el("h2", {}, "The politics behind it"), lesson.text.slice(s.lesson[2], s.lesson[2] + 3).map(p => el("p", {}, rich(p))),
+    el("p", {style: "margin-top:16px"}, el("a", {class: "btn alt", href: "#lesson/" + s.lesson[0] + "/" + s.lesson[1]}, icon("graduation-cap"), "Full lesson: " + lesson.title))));
+  const mainTopic = topicOf(s);
+  if (mainTopic) { const n = bestDebate(s, mainTopic, text); left.append(el("section", {class: "sec"}, el("h2", {}, "Both sides of the argument"), el("p", {class: "lede"}, "“" + mainTopic.debates[n] + "”"), clashes(mainTopic, n))); }
+  if (s.before?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "What came before"), line(s.before.map(b => ({when: niceDate(b.day), title: b.title, href: "#story/" + b.day + "/" + encodeURIComponent(b.url), text: b.outlet})))));
+  if (s.links.length > 1) left.append(el("section", {class: "sec"}, el("h2", {}, s.past ? "Original reports" : "How each outlet put it"),
     el("ul", {class: "list"}, s.links.map(l => el("li", {}, el("b", {}, l.outlet + (l.comment ? " (" + l.comment + ")" : "")), out(l.url, l.title))))));
   left.append(el("section", {class: "sec"}, el("h2", {}, "My note"), noteBox(s)));
 
   const box = checkBox(s); if (box) side.append(box);
-  // Exam help: the AI's checked angle if there is one, otherwise a question to think about
+  // Exam help: the essay question that shares most words with the story, to think about
   const t = topicOf(s);
   if (t) {
-    const e = s.essay && byId[s.essay.topic]?.debates[s.essay.debate] ? s.essay : null;
-    const et = e ? byId[e.topic] : t;
-    const n = e ? e.debate : [...s.title].reduce((a, c) => a + c.charCodeAt(0), 0) % t.debates.length;
+    const et = t, n = bestDebate(s, t, text);
     side.append(el("div", {class: "box s-" + et.section}, el("h2", {}, "Use it in an essay"), el("p", {class: "q"}, "“" + et.debates[n] + "”"),
-      e ? [el("p", {}, el("b", {}, e.side === "supports" ? "Could support this. " : "Could go against this. "), e.reason),
-          el("p", {class: "small soft"}, "Suggested by AI and double-checked, but make sure you agree.")]
-        : el("p", {}, "Your turn: does this story support that, go against it, or neither?"),
+      el("p", {}, "Your turn: does this story support that, go against it, or neither?"),
       el("div", {class: "row"}, el("a", {class: "btn alt", href: "#topic/" + et.id + "/" + n}, "See the essay plan"))));
     const all = s.topics.concat(s.ideas).filter(i => byId[i]).flatMap(i => Object.entries(byId[i].terms));
     const hit = all.filter(([a]) => text.includes(label(a).toLowerCase()));
@@ -335,36 +357,44 @@ const panel = (href, pic, name, text) => el("a", {class: "panel", href}, icon(pi
 async function viewTopics(live) {
   const list = await getBank(); if (!live()) return;
   const has = id => list.filter(s => s.topics.includes(id) || s.ideas.includes(id)).length;
-  main.append(el("h1", {}, "Topics"), el("p", {class: "lede"}, "Everything for the course, for both Edexcel and AQA."),
-    el("div", {class: "grid two region"}, panel("#arguments", "messages-square", "Arguments", "Points and counter-points for every topic."), panel("#timelines", "history", "Timelines", "How it all happened, plus news stories as they unfold."),
+  main.append(el("h1", {}, "Topics"), el("p", {class: "lede"}, "Everything for the course, for both Edexcel and AQA."), carryOn(),
+    el("div", {class: "grid two region"}, panel("#course", "graduation-cap", "The full course", "A professor-style lesson for every point in both specs."), panel("#library", "library", "The library", shelves.reduce((n, s) => n + s[3], 0) + " elections, leaders, cases, laws, numbers and quotes."), panel("#videos", "circle-play", "Videos", videoCount + " explainers, sorted by topic."), panel("#arguments", "messages-square", "Arguments", "Points and counter-points for every topic."), panel("#compare", "git-compare", "UK and USA side by side", "The comparisons that come up most."), panel("#timelines", "history", "Timelines", "How it all happened, plus news stories as they unfold."),
       panel("#people", "user-round", "People to know", "Who does what now, and past leaders worth quoting."), panel("#week", "calendar-days", "This week's roundup", "The stories most worth remembering.")),
     sections.map(([id, name]) => el("section", {class: "region s-" + id}, el("h2", {}, name), el("div", {class: "grid two"},
       topics.filter(t => t.section === id).map(t => el("a", {class: "topic", href: "#topic/" + t.id}, icon(ICON[t.id]), el("b", {}, t.name),
         el("span", {}, has(t.id) ? plural(has(t.id), "story") : "")))))));
 }
+const LIBRARY_FOR = {"uk-democracy": ["groups-uk", "laws-uk"], "uk-parties": ["elections-uk"], "uk-electoral": ["elections-uk", "referendums"], "uk-voting": ["elections-uk"], "uk-constitution": ["laws-uk"], "uk-parliament": ["rebellions", "laws-uk"], "uk-executive": ["pms", "resignations"], "uk-relations": ["cases-uk"],
+  "us-constitution": ["laws-us"], "us-congress": ["laws-us", "uspower"], "us-presidency": ["presidents", "uspower"], "us-court": ["cases-us"], "us-elections": ["elections-us", "groups-us"], comparative: ["cases-uk", "cases-us", "groups-uk", "groups-us"]};
 async function viewTopic(live, id, open) {
   const t = byId[id];
   if (!t) { location.hash = "#topics"; return; }
-  const list = (await getBank()).slice().reverse(); if (!live()) return;
+  const list = (await getBank()).slice().reverse(), clips = (await getVideos()).groups[id] || [], lib = await getLibrary(); if (!live()) return;
   const part = (name, ...kids) => { const s = el("section", {class: "sec"}, el("h2", {}, name), kids); parts.push([name, s]); return s; };
   const parts = [], box = el("div", {class: "s-" + t.section});
   const rows = pairs => pairs.map(([a, b, url]) => el("div", {class: "eg"}, el("b", {}, a), el("p", {}, b), url && el("p", {class: "small"}, out(url, "Source: Wikipedia"))));
+  part("Lessons", el("p", {class: "lede"}, "Start here. Each one covers a point in the spec in full."), lessonList(id));
   part("Essay plans", el("p", {class: "lede"}, "Each theme sets the two sides against each other, which is how top answers are built."),
     t.debates.map((d, i) => {
-      const found = list.filter(s => s.essay && s.essay.topic === id && s.essay.debate === i).slice(0, 6);
+      const found = list.filter(s => s.topics.includes(id) && bestDebate(s, t) === i).slice(0, 6);
       return el("details", {class: "plan", open: String(i) === open}, el("summary", {}, d), el("div", {}, clashes(t, i),
-        found.length > 0 && [el("h3", {style: "margin:4px 0 8px"}, "Evidence from the news"), el("ul", {class: "list", style: "margin-bottom:16px"}, found.map(s => el("li", {},
-          el("b", {}, (s.essay.side === "supports" ? "Could support it" : "Could go against it") + " · " + niceDate(s.day)), el("a", {href: storyHash(s)}, s.title))))],
+        found.length > 0 && [el("h3", {style: "margin:4px 0 8px"}, "Recent news on this"), el("ul", {class: "list", style: "margin-bottom:16px"}, found.map(s => el("li", {},
+          el("b", {}, niceDate(s.day)), el("a", {href: storyHash(s)}, s.title))))],
         el("a", {class: "btn alt", href: planLink(t, i)}, icon("pen-line"), "Practise this essay")));
     }));
   if (t.themes.length) part("The four themes", el("p", {class: "lede"}, "Organise 24-mark answers around these, comparing strands in every paragraph."),
     t.themes.map(([theme, same, split]) => el("div", {class: "clash"}, el("h4", {}, theme), el("p", {}, el("b", {}, "What they share"), same), el("p", {}, el("b", {}, "Where they split"), split))));
   if (Object.keys(t.thinkers).length) part("Key thinkers", rows(Object.entries(t.thinkers)));
   if (t.examples.length) part("Classic examples", rows(t.examples));
+  if (clips.length) part("Videos", el("div", {class: "clips"}, clips.slice(0, 3).map(x => clip(x))), clips.length > 3 && el("p", {style: "margin-top:12px"}, el("a", {href: "#videos/" + id}, "All " + clips.length + " videos")));
+  const near = LIBRARY_FOR[id] || [], numbers = lib.shelves.filter(x => ["thinkers", "stats", "quotes"].includes(x.id)).flatMap(x => x.items.filter(y => y.topic === id));
+  if (near.length || numbers.length) part("Evidence", near.length > 0 && el("div", {class: "row", style: "margin-bottom:16px"}, near.map(x => { const s = shelves.find(y => y[0] === x); return el("a", {class: "btn alt", href: "#library/" + x}, icon(SHELF_ICON[x]), s[1]); })), el("div", {class: "numbers"}, numbers.map(x => entry(x))));
+  part("Example questions", el("p", {class: "soft"}, questions[id].length + " exam-style questions for Edexcel and AQA. ", el("a", {href: "#questions/" + id}, "See them all")));
+  part("Past news", el("p", {class: "soft"}, "Real events since " + years.at(-1) + " to use as evidence. ", el("a", {href: "#past/" + id}, "See past news on " + t.name)));
   part("Arguments", el("p", {class: "soft"}, "Every point beside its best counter-argument. ", el("a", {href: "#arguments/" + id}, "See the arguments for " + t.name)));
   const mine = timelines.filter(x => x.topic === id || (id === "uk-parliament" && x.id === "lords")), who = people.list.filter(p => p.topic === id);
   if (mine.length || who.length) part("Timelines and people", el("div", {class: "row"}, mine.map(x => el("a", {class: "btn alt", href: "#timeline/" + x.id}, icon("history"), x.title)), who.length > 0 && el("a", {class: "btn alt", href: "#people/" + id}, icon("user-round"), "People to know")));
-  part("Quick facts", el("div", {}, t.cards.map(([q, a, use]) => el("details", {class: "plan"}, el("summary", {}, q), el("div", {}, el("p", {}, a), el("p", {class: "small soft", style: "margin-top:6px"}, use))))));
+  part("Quick facts", el("div", {}, t.cards.filter(c => !c[3]).map(([q, a, use]) => el("details", {class: "plan"}, el("summary", {}, q), el("div", {}, el("p", {}, a), el("p", {class: "small soft", style: "margin-top:6px"}, use))))));
   part("Key terms", termList([t]));
   const hits = list.filter(s => s.topics.includes(id) || s.ideas.includes(id));
   part("In the news", hits.length ? el("div", {class: "grid two"}, hits.slice(0, 12).map(s => tile(s, true))) : el("p", {class: "soft"}, "Nothing saved for this topic yet. Stories build up each morning."),
@@ -390,6 +420,85 @@ function termList(list) {
     }
   };
   draw(); return box;
+}
+
+/* ---------------------------------------------------------- the course */
+const lessonKey = (id, i) => id + "/" + course[id][i][0];
+const lessonList = id => el("ol", {class: "lessons s-" + byId[id].section}, course[id].map(([title, e, a], i) => el("li", {class: lessonsDone.includes(lessonKey(id, i)) ? "done" : ""},
+  el("a", {href: "#lesson/" + id + "/" + i}, title), el("span", {class: "small soft"}, "Edexcel " + e + " · AQA " + a + (lessonsDone.includes(lessonKey(id, i)) ? " · Done" : "")))));
+function viewCourse() {
+  const all = topics.flatMap(t => course[t.id].map((_, i) => lessonKey(t.id, i))), done = all.filter(k => lessonsDone.includes(k)).length;
+  main.append(toTopics(), el("h1", {}, "The full course"), el("p", {class: "lede"}, all.length + " lessons covering every numbered point in the Edexcel spec, matched to AQA. " + (done ? "You've finished " + done + "." : "Work through them in any order.")),
+    el("div", {class: "weak narrow", style: "border:0;padding-top:0"}, el("i", {}, el("u", {style: "width:" + done / all.length * 100 + "%;--c:var(--pol)"}))),
+    sections.map(([id, name]) => el("section", {class: "region"}, el("h2", {}, name), topics.filter(t => t.section === id).map(t => el("details", {class: "plan s-" + id}, el("summary", {}, t.name, el("span", {class: "role"}, plural(course[t.id].length, "lesson"))), el("div", {}, lessonList(t.id)))))),
+    el("p", {class: "small soft"}, "Written for this app from the specs and checked against public sources in December 2026. It isn't made or approved by Edexcel or AQA. For anything recent, check the news pages."));
+}
+// The two videos whose titles share most words with the lesson, or the first two
+const pickNear = (clips, title) => { const said = stems(title); return clips.map((c, i) => [[...stems(c[1])].filter(w => said.has(w)).length * 100 - i, c]).sort((a, b) => b[0] - a[0]).slice(0, 2).map(x => x[1]); };
+async function viewLesson(live, id, n) {
+  const all = await getLessons(); if (!live()) return;
+  const t = byId[id], l = all?.[id]?.[n];
+  if (!t || !course[id]?.[n]) { location.hash = "#course"; return; }
+  if (!l) return main.append(toTopics("#course", "The full course"), el("h1", {}, "This lesson couldn't be loaded"), el("p", {class: "lede"}, "Check your internet connection and try again."));
+  const k = lessonKey(id, n), words = l.text.concat(l.deep || []).join(" ").split(/\s+/).length;
+  const plain = x => x.replace(/\*/g, "");
+  const listen = listenButton(l.title, () => [[l.title, null], ...readable(main.querySelector(".lessonpage"), ".lesson p, .deeper h2, .deeper p, .tip h2, .tip p")]);
+  const finish = button("btn", () => {
+    if (lessonsDone.includes(k)) lessonsDone = lessonsDone.filter(x => x !== k); else lessonsDone.push(k);
+    store("lessons", lessonsDone); finish.lastChild.textContent = lessonsDone.includes(k) ? "Done" : "Mark as done";
+  }, icon("check"), el("span", {}, lessonsDone.includes(k) ? "Done" : "Mark as done"));
+  const news = (await getBank()).filter(s => s.topics.includes(id)).slice(-3).reverse(), clips = (await getVideos()).groups[id] || []; if (!live()) return;
+  store("last", [id, n]);
+  const contents = el("aside", {class: "contents noread"}, el("h2", {}, t.name), el("ol", {}, course[id].map(([title], i) => el("li", {}, el("a", {href: "#lesson/" + id + "/" + i, "aria-current": i === n ? "page" : null}, title)))));
+  main.append(el("div", {class: "withside s-" + t.section}, el("div", {class: "narrow lessonpage"}, el("a", {class: "back", href: "#topic/" + id}, icon("chevron-left"), t.name),
+    el("h1", {}, l.title), el("p", {class: "small soft", style: "margin:10px 0 18px"}, "Edexcel " + l.edexcel + " · AQA " + l.aqa + " · " + Math.max(1, Math.round(words / 200)) + " min read"),
+    el("div", {class: "row"}, listen, button("btn alt", () => copy(l.title + "\n\n" + l.text.map(plain).join("\n\n") + (l.deep ? "\n\nGo deeper: " + l.deep.map(plain).join("\n\n") : "") + "\n\nExam advice: " + plain(l.tip), "Lesson copied"), icon("copy"), "Copy")),
+    el("div", {class: "body lesson"}, l.text.map(lessonPart)),
+    l.deep && el("section", {class: "deeper"}, el("p", {class: "small kicker"}, icon("telescope"), "Go deeper"), el("h2", {}, l.deep[0]), el("p", {}, rich(l.deep[1]))),
+    el("div", {class: "box tip"}, el("h2", {}, "In the exam"), el("p", {}, rich(l.tip))),
+    el("section", {class: "sec"}, el("h2", {}, "Check yourself"), l.check.map(([q, a]) => el("details", {class: "plan"}, el("summary", {}, q), el("div", {}, el("p", {}, a))))),
+    el("div", {class: "row sec"}, finish, el("a", {class: "btn alt", href: "#questions/" + id}, icon("file-check"), "Example questions"), el("a", {class: "btn alt", href: "#cards/" + id}, icon("layers"), "Flashcards")),
+    clips.length > 0 && el("section", {class: "sec"}, el("h2", {}, "Watch"), el("div", {class: "clips"}, pickNear(clips, l.title).map(x => clip(x))), el("p", {style: "margin-top:12px"}, el("a", {href: "#videos/" + id}, "All videos on this topic"))),
+    news.length > 0 && el("section", {class: "sec"}, el("h2", {}, "In the news"), el("ul", {class: "plainlist"}, news.map(s => el("li", {}, el("a", {href: storyHash(s)}, s.title), " (" + niceDate(s.day) + ")")))),
+    el("div", {class: "pager"}, n > 0 ? el("a", {href: "#lesson/" + id + "/" + (n - 1)}, "Previous lesson") : el("span"), n + 1 < course[id].length && el("a", {href: "#lesson/" + id + "/" + (n + 1)}, "Next lesson"))), contents));
+}
+
+/* ----------------------------------------------------- example questions */
+const TYPES = {E30: ["Edexcel", "30 marks", 43, "essay"], E24: ["Edexcel", "24 marks", 34, "ideas"], E12: ["Edexcel", "12 marks", 17, "compare"], E12T: ["Edexcel", "12 marks", 17, "compare"], A9: ["AQA", "9 marks", 14, "short"], A25: ["AQA", "25 marks", 39, "essay"]};
+const wording = ([type, q]) => type === "E30" ? "Evaluate the view that " + q + "." : type === "A25" ? "“" + q + "” Analyse and evaluate this statement." : q;
+const EXTRA = {E30: "You must consider this view and the alternative to this view in a balanced way.", E24: "You must use appropriate thinkers you have studied to support your answer and consider any differences in a balanced way."};
+let askBoard = "all";
+function viewQuestions(id) {
+  const box = el("div"), pick = topicPick(id || "", () => draw()), tabs = el("div");
+  const count = el("p", {class: "small soft", role: "status", style: "margin:14px 0"});
+  const draw = () => {
+    tabs.replaceChildren(segment("Choose an exam board", [["all", "Both boards"], ["Edexcel", "Edexcel"], ["AQA", "AQA"]], askBoard, b => { askBoard = b; draw(); }));
+    let n = 0;
+    box.replaceChildren(...topics.filter(t => !pick.value || t.id === pick.value).map(t => {
+      const list = questions[t.id].map((q, i) => [q, i]).filter(([q]) => askBoard === "all" || TYPES[q[0]][0] === askBoard); n += list.length;
+      return el("section", {class: "sec s-" + t.section}, el("h2", {}, t.name), list.map(([q, i]) => el("details", {class: "plan"}, el("summary", {}, wording(q), el("span", {class: "role"}, TYPES[q[0]].slice(0, 2).join(", "))),
+        el("div", {}, el("p", {}, el("b", {}, "Where to start: "), q[2]), el("p", {style: "margin-top:12px"}, el("a", {class: "btn alt", href: "#question/" + t.id + "/" + i}, icon("pen-line"), "Answer it"))))));
+    }));
+    count.textContent = plural(n, "question");
+  };
+  main.append(toRevise(), el("h1", {}, "Example questions"), el("p", {class: "lede"}, "Exam-style questions in each board's wording, with a hint on where to start. They were written for this app, so they aren't real past papers."),
+    el("div", {class: "tools"}, pick), tabs, count, box, el("p", {class: "sec"}, el("a", {href: "#links"}, "Find official past papers"), " · ", el("a", {href: "#marks"}, "Mark schemes")));
+  draw();
+}
+const SHAPES = {
+  get essay() { return [PARTS, CHECKS]; },
+  ideas: [[["Introduction", "Define the idea and say whether agreement or disagreement is greater."], ["Human nature or main theme", "Compare at least two strands, then use a thinker as evidence."], ["The state or society", "Compare at least two strands, then use a thinker as evidence."], ["The economy or final theme", "Compare at least two strands, then use a thinker as evidence."], ["Conclusion", "Say how deep the disagreement goes, and why."]],
+    ["I compare strands in every paragraph", "I use at least two thinkers accurately", "I organise by theme, not by thinker", "My judgement is clear from the introduction", "I say why agreement or disagreement matters more"]],
+  compare: [[["Point 1", "Name the difference or similarity. Give evidence for both countries, then explain it."], ["Point 2", "Give evidence for both countries, then explain it."], ["Point 3", "Give evidence for both countries, then explain it."]],
+    ["Every paragraph covers both the UK and the USA", "I use comparing words such as whereas", "I explain why the difference exists", "If the question names a theory, I use it in every point", "I haven't wasted time on a judgement"]],
+  short: [[["Point 1", "Make the point, give a precise example and explain why it matters."], ["Point 2", "Make the point, give a precise example and explain why it matters."], ["Point 3", "Make the point, give a precise example and explain why it matters."]],
+    ["I make three separate points", "Each has a specific example", "I explain each one instead of only describing it", "I haven't added an introduction or conclusion"]]};
+function viewQuestion(id, i) {
+  const t = byId[id], q = questions[id]?.[i];
+  if (!t || !q) { location.hash = "#questions"; return; }
+  const [board, marksText, minutes, shape] = TYPES[q[0]], n = bestDebate({title: q[1], summary: q[2]}, t);
+  writingPad({id: "question/" + id + "/" + i, back: ["#questions/" + id, "Example questions"], topic: t, title: wording(q), note: board + ", " + marksText + ". " + (EXTRA[q[0]] || ""), minutes: [[board, minutes]], parts: SHAPES[shape][0], checks: SHAPES[shape][1],
+    planName: "Show some help", plan: [el("p", {}, el("b", {}, "Where to start: "), q[2]), el("h3", {style: "margin:18px 0 8px"}, "Arguments you can use"), el("p", {class: "small soft"}, "From the closest essay plan: “" + t.debates[n] + "”"), clashes(t, n), el("h3", {style: "margin:18px 0 8px"}, "Lessons to reread"), lessonList(id)]});
 }
 
 /* ---------------------------------------- timelines, people, arguments */
@@ -466,7 +575,7 @@ function viewArguments(id) {
 
 async function viewWeek(live) {
   const list = (await getBank()).filter(s => inPeriod(s, "week")); if (!live()) return;
-  const seen = new Set(), best = list.map(s => ({s, score: s.links.length * 2 + (s.essay ? 3 : 0) + (s.ai ? 1 : 0) + (s.topics.length ? 2 : 0)})).sort((a, b) => b.score - a.score || b.s.day.localeCompare(a.s.day))
+  const seen = new Set(), best = list.map(s => ({s, score: s.links.length * 2 + (s.big?.length ? 6 : 0) + (s.ai ? 1 : 0) + (s.topics.length ? 2 : 0)})).sort((a, b) => b.score - a.score || b.s.day.localeCompare(a.s.day))
     .filter(({s}) => { const k = s.topics[0] || key(s); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 6).map(x => x.s);
   main.append(toTopics(), el("h1", {}, "This week's roundup"), el("p", {class: "lede"}, best.length ? "One strong story for each topic from the last seven days. If you only learn a few examples, learn these." : "No stories yet this week."),
     best.map(s => { const t = topicOf(s); return el("section", {class: "box " + tone(s)}, el("p", {class: "small soft"}, niceDate(s.day) + " · " + s.links.filter(l => !l.comment).map(l => l.outlet).join(", ")), el("h2", {}, el("a", {href: storyHash(s)}, s.title)), el("p", {}, s.summary),
@@ -475,15 +584,17 @@ async function viewWeek(live) {
 }
 
 /* ------------------------------------------------------------- big news */
-let bigSpan = "all", bigRegion = "all";
+let bigSpan = "all", bigRegion = "all", bigShown = 24;
 async function viewBig(live) {
-  const every = (await getBank()).filter(isBig).reverse(); if (!live()) return;
-  const list = every.filter(s => (bigRegion === "all" || s.region === bigRegion) && (bigSpan === "all" || (bigSpan === "today" ? s.day === today.day : inPeriod(s, bigSpan))));
-  main.append(el("h1", {}, "Big news"), el("p", {class: "lede"}, "The major events, all in one place. They still show up in Today and Past news too."),
-    el("div", {class: "row", style: "margin-bottom:22px"}, segment("Choose a time period", PERIODS, bigSpan, id => { bigSpan = id; render(); }),
-      segment("Choose a country", [["all", "All"], ["uk", "UK"], ["us", "USA"]], bigRegion, id => { bigRegion = id; render(); })),
-    list.length ? [...new Set(list.map(s => s.day))].map(d => el("section", {class: "sec"}, el("h2", {}, niceDate(d)), el("div", {class: "grid two"}, list.filter(s => s.day === d).map(s => tile(s, false, true)))))
-      : el("div", {class: "box"}, el("p", {}, every.length ? "Nothing big for this choice. Try a longer time period or both countries." : "Nothing huge has happened since the app started. Big stories will appear here by themselves."),
+  const every = (await withArchive(bigSpan === "all" ? years : [])).filter(isBig); if (!live()) return;
+  const list = every.filter(s => (bigRegion === "all" || s.region === bigRegion) && (bigSpan === "all" || (bigSpan === "today" ? s.day === today.day : inPeriod(s, bigSpan)))), some = list.slice(0, bigShown);
+  const change = f => { f(); bigShown = 24; render(); };
+  main.append(el("h1", {}, "Big news"), el("p", {class: "lede"}, "The major events since " + years.at(-1) + ", all in one place. They still show up in Today and Past news too."),
+    el("div", {class: "row", style: "margin-bottom:22px"}, segment("Choose a time period", PERIODS, bigSpan, id => change(() => bigSpan = id)),
+      segment("Choose a country", [["all", "All"], ["uk", "UK"], ["us", "USA"]], bigRegion, id => change(() => bigRegion = id))),
+    list.length ? [[...new Set(some.map(s => s.day.slice(0, 7)))].map(m => el("section", {class: "sec"}, el("h2", {}, monthName(m)), el("div", {class: "grid two"}, some.filter(s => s.day.startsWith(m)).map(s => tile(s, true, true))))),
+        list.length > bigShown && el("div", {class: "sec"}, button("btn alt", () => { const y = scrollY; bigShown += 24; Promise.resolve(render()).then(() => scrollTo({top: y, behavior: "instant"})); }, "Show more"))]
+      : el("div", {class: "box"}, el("p", {}, "Nothing big for this choice. Try a longer time period or both countries."),
         el("p", {class: "small soft", style: "margin-top:6px"}, "You can also open any story and press Add to Big news.")),
     el("section", {class: "region"}, el("h2", {}, "The all-time big ones"), el("p", {class: "lede"}, "Famous events that work in lots of essays, whatever is in the news."),
       Object.entries(always).filter(([name]) => bigRegion === "all" || name === (bigRegion === "uk" ? "UK" : "USA")).map(([name, titles]) => [el("h3", {style: "margin:20px 0 10px"}, name), el("div", {class: "grid two"}, titles.map(title => {
@@ -495,27 +606,34 @@ async function viewBig(live) {
 }
 
 /* ------------------------------------------------------------ past news */
-async function viewPast(live) {
-  const list = (await getBank()).slice().reverse(); if (!live()) return;
-  const search = el("input", {type: "search", placeholder: "Search, e.g. House of Lords", "aria-label": "Search past news"});
-  const day = el("select", {"aria-label": "Filter by day"}, el("option", {value: ""}, "All days"), [...new Set(list.map(s => s.day))].map(d => el("option", {value: d}, niceDate(d))));
-  let span = "all"; const tabs = el("div", {style: "margin-bottom:14px"});
-  const drawTabs = () => tabs.replaceChildren(segment("Choose a time period", PERIODS, span, id => { span = id; day.value = ""; drawTabs(); reset(); }));
-  const topic = topicPick("", () => reset());
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const monthName = m => MONTHS[+m.slice(5, 7) - 1] + " " + m.slice(0, 4);
+async function viewPast(live, chosen) {
+  let list = await withArchive([]); if (!live()) return;
+  const search = el("input", {type: "search", placeholder: "Search since " + years.at(-1) + ", e.g. Partygate", "aria-label": "Search past news"});
+  const all = []; for (const y of years) for (let m = y === +today.day.slice(0, 4) ? +today.day.slice(5, 7) : 12; m > 0; m--) all.push(y + "-" + String(m).padStart(2, "0"));
+  const month = el("select", {"aria-label": "Choose a month"}, el("option", {value: ""}, "Any month"), years.map(y => el("option", {value: String(y)}, "All of " + y)), all.map(m => el("option", {value: m}, monthName(m))));
+  let span = "all", place = "all"; const tabs = el("div", {class: "row", style: "margin-bottom:14px"});
+  const drawTabs = () => tabs.replaceChildren(segment("Choose a time period", PERIODS, span, id => { span = id; month.value = ""; drawTabs(); reset(); }), segment("Choose a country", [["all", "All"], ["uk", "UK"], ["us", "USA"]], place, id => { place = id; drawTabs(); reset(); }));
+  const topic = topicPick(byId[chosen] ? chosen : "", () => reset());
   const results = el("div", {class: "grid two"}), more = el("div", {style: "margin-top:18px"}), count = el("p", {class: "small soft", role: "status", style: "margin-bottom:12px"});
-  let shown = 24;
-  const draw = () => {
+  let shown = 24, turn = 0;
+  const draw = async () => {
+    const mine = ++turn, need = month.value ? [month.value.slice(0, 4)] : span === "all" ? years : [];
+    if (need.some(y => !saved["archive/" + y + ".json"])) { count.textContent = "Loading older news…"; }
+    list = await withArchive(need); if (!live() || mine !== turn) return;
     const q = tokens(search.value);
-    const hits = list.filter(s => (span === "all" || (span === "today" ? s.day === today.day : inPeriod(s, span))) && (!day.value || s.day === day.value) && (!topic.value || s.topics.includes(topic.value) || s.ideas.includes(topic.value)) &&
-      q.every(w => (s.title + " " + s.summary).toLowerCase().includes(w)));
-    count.textContent = bankFailed ? "Older stories couldn't be loaded, so this is just today's." : hits.length ? plural(hits.length, "story") : "Nothing matches. Try fewer words or another topic.";
+    const hits = list.filter(s => (place === "all" || s.region === place) && (month.value ? s.day.startsWith(month.value) : span === "all" || (span === "today" ? s.day === today.day : inPeriod(s, span))) &&
+      (!topic.value || s.topics.includes(topic.value) || s.ideas.includes(topic.value)) && q.every(w => (s.title + " " + s.summary).toLowerCase().includes(w)));
+    count.textContent = hits.length ? plural(hits.length, "story") + (hits.length > 1 ? ", newest first" : "") : "Nothing matches. Try fewer words, another topic or another month.";
     results.replaceChildren(...hits.slice(0, shown).map(s => tile(s, true)));
     more.replaceChildren(...(hits.length > shown ? [button("btn alt", () => { shown += 24; draw(); }, "Show more")] : []));
   };
-  const reset = () => { shown = 24; draw(); };
-  search.addEventListener("input", reset); day.addEventListener("change", reset);
-  main.append(el("h1", {}, "Past news"), el("p", {class: "lede"}, "Every story from every day so far."), tabs, el("div", {class: "tools"}, search, day, topic), count, results, more);
-  drawTabs(); draw();
+  const reset = () => { shown = 24; return draw(); };
+  search.addEventListener("input", reset); month.addEventListener("change", () => { span = "all"; drawTabs(); reset(); });
+  main.append(el("h1", {}, "Past news"), el("p", {class: "lede"}, "Real events in UK and US politics since January " + years.at(-1) + ", plus every story this app has saved."), tabs, el("div", {class: "tools"}, search, month, topic), count, results, more,
+    el("p", {class: "small soft sec"}, "Events from before this app started come from Wikipedia's year pages and link to the original reports."));
+  drawTabs(); await reset();
 }
 
 /* --------------------------------------------------------------- folders */
@@ -529,7 +647,7 @@ function viewFolders() {
       el("div", {class: "row"}, button("btn", backup, icon("send"), "Send"), button("btn alt", () => pick.click(), icon("plus"), "Add"), pick)));
 }
 async function backup() {
-  const text = JSON.stringify({politicsNews: 3, folders, notes, cards: boxes, essays, stats, big: bigPicks});
+  const text = JSON.stringify({politicsNews: 3, folders, notes, cards: boxes, essays, stats, big: bigPicks, lessons: lessonsDone});
   const file = new File([text], "politics-news-progress.json", {type: "application/json"});
   // Phones open the share menu; computers download the file
   if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({files: [file]})) {
@@ -548,7 +666,8 @@ async function restore(file) {
   for (const [k, v] of Object.entries(data.essays || {})) if (v && Array.isArray(v.text) && !essays[k]) essays[k] = {text: v.text.map(String), ticks: Array.isArray(v.ticks) ? v.ticks : []};
   for (const [k, v] of Object.entries(data.stats || {})) if (byId[k] && Array.isArray(v) && v.length > (stats[k] || []).length) stats[k] = v.slice(-40).map(x => x ? 1 : 0);
   saveFolders(); store("notes", notes); store("cards", boxes); for (const [k, v] of Object.entries(data.big || {})) if (/^https?:/.test(k) && !(k in bigPicks)) bigPicks[k] = v ? 1 : 0;
-  store("essays", essays); store("stats", stats); store("big", bigPicks);
+  if (Array.isArray(data.lessons)) lessonsDone = [...new Set(lessonsDone.concat(data.lessons.filter(x => typeof x === "string")))];
+  store("lessons", lessonsDone); store("essays", essays); store("stats", stats); store("big", bigPicks);
   toast("Progress added"); render();
 }
 function viewFolder(id) {
@@ -587,11 +706,11 @@ const cardsFor = id => topics.filter(t => !id || t.id === id).flatMap(t => [
   ...Object.entries(t.terms).map(([a, b]) => ({id: t.id + "|" + a, front: label(a), back: b, topic: t, kind: "term"})),
   ...Object.entries(t.thinkers).map(([a, b]) => ({id: t.id + "|" + a, front: a, back: b, topic: t, kind: "thinker"})),
   ...t.examples.map(([a, b]) => ({id: t.id + "|" + a, front: a, back: b, topic: t, kind: "example"})),
-  ...t.cards.map(([a, b, use]) => ({id: t.id + "|" + a, front: a, back: b, more: use, topic: t, kind: "fact"})),
+  ...t.cards.map(([a, b, use, kind]) => ({id: t.id + "|" + a, front: a, back: b, more: use, topic: t, kind: kind || "fact"})),
   ...t.plans.flatMap(([rows, verdict], i) => rows.flatMap(([theme, yes, no]) => [[yes, no, "for"], [no, yes, "against"]].map(([mine, other, side]) =>
     ({id: t.id + "|" + i + theme + side, front: "“" + t.debates[i] + "”", hint: theme + ": what's the argument " + side + "?", back: mine, more: "The other side: " + other, topic: t, kind: "argument"})))),
   ...t.themes.map(([theme, same, split]) => ({id: t.id + "|t" + theme, front: t.name + ": " + theme.toLowerCase(), hint: "What do its strands share, and where do they split?", back: "Shared: " + same, more: "Split: " + split, topic: t, kind: "idea"}))]);
-const DECKS = {"": "Every kind of card", term: "Key terms", thinker: "Key thinkers", example: "Classic examples", fact: "Quick facts", argument: "Essay arguments", idea: "Political ideas"};
+const DECKS = {"": "Every kind of card", term: "Key terms", thinker: "Key thinkers", example: "Classic examples", fact: "Quick facts", case: "Court cases", law: "Key laws", number: "Numbers", quote: "Quotes", argument: "Essay arguments", idea: "Political ideas"};
 const isDue = c => (boxes[c.id]?.due || 0) <= Date.now();
 function topicPick(value, change, first) {
   const pick = el("select", {"aria-label": "Choose a topic", onchange: () => change(pick.value)}, el("option", {value: ""}, first || "All topics"),
@@ -606,21 +725,29 @@ const nextExam = () => upcoming()[0];
 
 function viewRevise() {
   const all = cardsFor(""), known = all.filter(c => (boxes[c.id]?.box || 0) >= 3).length, soon = upcoming();
-  main.append(el("h1", {style: "margin-bottom:18px"}, "Revise"),
+  main.append(el("h1", {style: "margin-bottom:18px"}, "Revise"), carryOn(),
     soon.length > 0 && el("div", {class: "count"}, soon.map(x => el("div", {}, el("b", {}, String(x.days)), (x.days === 1 ? "day to " : "days to ") + x.name))) || "",
     soon.length > 0 && el("p", {class: "small soft", style: "margin:-8px 0 22px"}, "Summer 2027 dates for Edexcel and AQA. Check them with your school."),
     [["Practise", [
       ["#cards", "layers", "Flashcards", all.length + " cards. Ones you know come back less often. You know " + known + " well so far."],
       ["#quiz", "circle-question-mark", "Quiz", "Ten quick questions on any topic."],
       ["#write", "pen-line", "Essay practice", "Plan or write to a timer, then check it against a detailed plan."],
+      ["#questions", "file-check", "Example questions", Object.values(questions).flat().length + " exam-style questions for Edexcel and AQA, with hints."],
       ["#sources", "newspaper", "Source questions", "Practice sources with a timer and a model plan."],
+      ["#mock", "clipboard-list", "Mock exams", "A full two-hour paper for either board, with a clock."],
+      ["#fix", "wrench", "Fix the paragraph", "Spot what's wrong with a weak answer, then see a better one."],
+      ["#truefalse", "circle-check", "True or false", "The mistakes students make most, in ten quick questions."],
+      ["#order", "shuffle", "Put them in order", "Which case, law or crisis came first?"],
       ["#weak", "target", "Weak spots", "See which topics to work on next."]]],
     ["Learn", [
+      ["#course", "graduation-cap", "The full course", "A detailed lesson for every point in both specs."],
+      ["#videos", "circle-play", "Videos", videoCount + " explainers sorted by topic, plus new ones as they come out."],
+      ["#library", "library", "The library", "Cases, laws, elections, leaders, numbers and quotes."],
       ["#terms", "book-open", "Key terms", "Search every definition."],
       ["#arguments", "messages-square", "Arguments", "Points and counter-points for every topic."],
       ["#models", "award", "Top answers", "Model answers explained, plus real marked answers from the exam boards."],
-      ["#guide", "graduation-cap", "How to get an A*", "What each question wants, and mistakes examiners keep seeing."],
-      ["#marks", "file-check", "Mark schemes", "What each level looks like and how to move up."]]],
+      ["#guide", "award", "How to get an A*", "What each question wants, and mistakes examiners keep seeing."],
+      ["#marks", "check", "Mark schemes", "What each level looks like and how to move up."]]],
     ["Get ready", [
       ["#predict", "telescope", "Predictions", "What might come up, based on past Edexcel papers and what's in the news."],
       ["#links", "link", "Useful links", "Official sites, past papers and wider reading."],
@@ -646,10 +773,11 @@ async function viewPredict(live) {
     predict.recent.map(([year, items]) => el("details", {class: "plan"}, el("summary", {}, year), el("div", {}, el("ul", {class: "plainlist"}, items.map(x => el("li", {}, x))))))),
     el("p", {class: "small soft sec"}, "“Overdue” means it has never been a question's main focus. “Strong” means it's common or has a clear gap. “Possible” is a reasonable outside bet. Past topics from ", out(predict.source[1], predict.source[0]), "."));
 }
-function viewModels() {
+async function viewModels(live) {
+  const essaysFull = (await getLibrary()).essays; if (!live()) return;
   main.append(toRevise(), el("h1", {}, "Top answers"), el("p", {class: "lede"}, "Read how a strong answer is built, then look at real ones that examiners marked."),
     el("section", {class: "sec"}, el("h2", {}, "Model answers, explained"), el("p", {class: "lede"}, "Written for this app to show the method. They haven't been marked by an examiner, so learn the technique rather than the words."),
-      models.map(m => el("details", {class: "plan"}, el("summary", {}, m.title + ": " + m.question), el("div", {},
+      models.concat(essaysFull).map(m => el("details", {class: "plan"}, el("summary", {}, m.title + ": " + m.question), el("div", {},
         m.parts.map(([name, text, why]) => el("div", {class: "model"}, el("h3", {}, name), el("p", {}, text), el("p", {class: "why"}, el("b", {}, "Why it works: "), why))),
         el("a", {class: "btn alt", href: planLink(byId[m.plan[0]], m.plan[1])}, icon("pen-line"), "Practise a question like this"))))),
     el("section", {class: "sec"}, el("h2", {}, "Real marked answers"), el("p", {class: "lede"}, "Published by the exam boards with comments on what earned the marks. These open as PDFs."),
@@ -717,7 +845,7 @@ let deck = "";
 function viewCards(id) {
   const pool = cardsFor(byId[id] ? id : "").filter(c => !deck || c.kind === deck), box = el("div", {class: "narrow"});
   let queue = shuffle(pool.filter(isDue)).slice(0, 20), early = false, done = 0, total = queue.length;
-  const ask = {term: "What does it mean?", thinker: "What did they argue?", example: "Why does it matter?", fact: "", argument: "", idea: ""};
+  const ask = {term: "What does it mean?", thinker: "What did they argue?", example: "Why does it matter?", fact: "", argument: "", idea: "", case: "What was decided?", law: "Why does it matter?", number: "What's the number?", quote: "Who said it?"};
   const draw = () => {
     if (!queue.length) {
       const due = pool.filter(isDue);
@@ -744,14 +872,16 @@ function viewCards(id) {
   main.append(toRevise(), el("div", {class: "bar"}, el("h1", {}, "Flashcards"), el("div", {class: "tools", style: "margin:0"}, topicPick(id, v => location.hash = "#cards" + (v ? "/" + v : "")), kinds)), box); draw();
 }
 
+// [question when shown the front, question when shown the back]. A missing one is never asked
+const QUIZ = {term: ["What does this mean?", "Which term is this?"], thinker: [, "Who argued this?"], case: [, "Which case is this?"], law: [, "Which law is this?"], number: ["What's the number?"], quote: ["Who said this?"]};
 function makeQuiz(id) {
-  return shuffle(cardsFor(byId[id] ? id : "").filter(c => c.kind === "term" || c.kind === "thinker")).slice(0, 10).map(c => {
+  return shuffle(cardsFor(byId[id] ? id : "").filter(c => QUIZ[c.kind])).slice(0, 10).map(c => {
     const same = cardsFor(c.topic.id).filter(x => x.kind === c.kind && x.back !== c.back && x.front !== c.front);
     const more = cardsFor("").filter(x => x.kind === c.kind && x.topic !== c.topic && x.front !== c.front);
     const wrong = [];
     for (const x of [...shuffle(same), ...shuffle(more)]) if (wrong.length < 3 && !wrong.some(w => w.front === x.front)) wrong.push(x);
-    const flip = c.kind === "thinker" || Math.random() < .5;
-    return {card: c, ask: flip ? (c.kind === "thinker" ? "Who argued this?" : "Which term is this?") : "What does this mean?",
+    const [front, back] = QUIZ[c.kind], flip = back && (!front || Math.random() < .5);
+    return {card: c, ask: flip ? back : front,
       text: flip ? c.back : c.front, options: shuffle([c, ...wrong]).map(x => ({text: flip ? x.front : x.back, ok: x === c}))};
   });
 }
@@ -804,7 +934,7 @@ function viewWrite(id, n) {
   writingPad({id: id + "/" + n, back: ["#write", "Essay practice"], topic: t, title: question(t, t.debates[n]), aqa: questionAQA(t.debates[n]), minutes: [["Edexcel", t.section === "ideas" ? 34 : 43], ["AQA", 39]], parts: PARTS, checks: CHECKS,
     plan: [clashes(t, n), t.examples.length > 0 && [el("h3", {}, "Examples you could use"), t.examples.map(([a, b]) => el("div", {class: "eg"}, el("b", {}, a), el("p", {class: "small"}, b)))]]});
 }
-function writingPad({id, back, topic, title, aqa, minutes, before, parts, checks, plan}) {
+function writingPad({id, back, topic, title, aqa, note, minutes, before, parts, checks, plan, planName}) {
   const work = essays[id] = essays[id] || {text: parts.map(() => ""), ticks: []};
   const count = el("span", {class: "small soft"}), save = () => { store("essays", essays); count.textContent = plural(tokens(work.text.join(" ")).length, "word"); };
   let full = minutes[0][1] * 60, left = full, end = 0;
@@ -819,32 +949,32 @@ function writingPad({id, back, topic, title, aqa, minutes, before, parts, checks
   const lengths = el("div"), drawLengths = pick => lengths.replaceChildren(segment("Timer length", minutes.map(([b, m]) => [b, b + " " + m + " min"]), pick, b => { if (timer) halt("Start timer"); full = left = minutes.find(x => x[0] === b)[1] * 60; show(); drawLengths(b); }));
   drawLengths(minutes[0][0]); show(); save();
   main.append(el("div", {class: "narrow s-" + topic.section}, el("a", {class: "back", href: back[0]}, icon("chevron-left"), back[1]),
-    el("p", {class: "small soft", style: "margin-bottom:6px"}, topic.name), el("h1", {style: "font-size:clamp(1.3rem,4vw,1.8rem)"}, title), el("p", {class: "small soft", style: "margin-top:8px"}, "AQA wording: " + aqa),
+    el("p", {class: "small soft", style: "margin-bottom:6px"}, topic.name), el("h1", {style: "font-size:clamp(1.3rem,4vw,1.8rem)"}, title), el("p", {class: "small soft", style: "margin-top:8px"}, note || "AQA wording: " + aqa),
     before, el("div", {class: "row", style: "margin-top:18px"}, lengths, clock, run, count),
     parts.map(([name, tip], i) => { const area = el("textarea", {rows: i && i < parts.length - 1 ? "6" : "4", id: "p" + i, oninput: () => { work.text[i] = area.value; save(); }}); area.value = work.text[i] || "";
       return el("div", {class: "field"}, el("label", {for: "p" + i}, name), el("p", {class: "small soft"}, tip), area); }),
     el("section", {class: "sec"}, el("h2", {}, "Check your work"), checks.map((c, i) => { const x = el("input", {type: "checkbox", onchange: () => { work.ticks[i] = x.checked; save(); }}); x.checked = !!work.ticks[i]; return el("label", {class: "tick"}, x, c); }), el("p", {style: "margin-top:12px"}, el("a", {href: "#marks"}, "Compare it with the mark scheme"))),
-    el("details", {class: "plan sec"}, el("summary", {}, "Show the model plan"), el("div", {}, plan)),
+    el("details", {class: "plan sec"}, el("summary", {}, planName || "Show the model plan"), el("div", {}, plan)),
     el("div", {class: "row sec"}, button("btn", () => copy(title + "\n\n" + work.text.filter(x => x.trim()).join("\n\n"), "Copied"), icon("copy"), "Copy my answer"),
       button("btn alt", () => { if (confirm("Clear this and start again?")) { delete essays[id]; store("essays", essays); render(); } }, "Clear"))));
 }
 
 /* ---------------------------------------------------------------- router */
 const TABS = [["today", "Today", "newspaper"], ["big", "Big news", "flame"], ["topics", "Topics", "landmark"], ["past", "Past news", "calendar-clock"], ["revise", "Revise", "graduation-cap"], ["folders", "Folders", "folder"]];
-const HOME = {topic: "topics", folder: "folders", cards: "revise", quiz: "revise", terms: "revise", write: "revise", guide: "revise", marks: "revise", sources: "revise", source: "revise", weak: "revise", timelines: "topics", timeline: "topics", thread: "topics", people: "topics", arguments: "topics", week: "topics", predict: "revise", models: "revise", links: "revise", checks: "revise", story: "today"};
+const HOME = {search: "", results: "topics", truefalse: "revise", order: "revise", fix: "revise", videos: "revise", library: "topics", compare: "topics", mock: "revise", course: "topics", lesson: "topics", questions: "revise", question: "revise", topic: "topics", folder: "folders", cards: "revise", quiz: "revise", terms: "revise", write: "revise", guide: "revise", marks: "revise", sources: "revise", source: "revise", weak: "revise", timelines: "topics", timeline: "topics", thread: "topics", people: "topics", arguments: "topics", week: "topics", predict: "revise", models: "revise", links: "revise", checks: "revise", story: "today"};
 const view = () => { const v = location.hash.slice(1).split("/"); return v[0] ? v : ["today"]; };
 let turn = 0, cameFrom = null, here = location.hash;
 const scrolls = {};
 async function render() {
   const [name, a, b] = view(), mine = ++turn, live = () => mine === turn;
-  stopSpeaking(); if (timer) { clearInterval(timer); timer = null; }
-  const tab = HOME[name] || name;
+  closeReader(); if (timer) { clearInterval(timer); timer = null; }
+  const tab = HOME[name] ?? name;
   $("nav").replaceChildren(...TABS.map(([k, text, pic]) => el("a", {href: "#" + k, "aria-current": k === tab ? "page" : null}, icon(pic), text)));
   main.replaceChildren();
   await ({today: () => viewToday(live), topics: () => viewTopics(live), topic: () => viewTopic(live, a, b), past: () => viewPast(live), story: () => viewStory(live, a, b),
     folders: viewFolders, folder: () => viewFolder(+a), revise: viewRevise, cards: () => viewCards(a), quiz: () => viewQuiz(a), terms: () => viewTerms(a),
     write: () => viewWrite(a, b), guide: viewGuide, marks: viewMarks, weak: viewWeak, sources: viewSources, source: () => viewSource(+a), timelines: viewTimelines, timeline: () => viewTimeline(live, a), thread: () => viewThread(a),
-    big: () => viewBig(live), people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: viewModels, links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
+    big: () => viewBig(live), course: viewCourse, lesson: () => viewLesson(live, a, +b), questions: () => viewQuestions(a), question: () => viewQuestion(a, +b), people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: () => viewModels(live), search: () => viewSearch(live, a), videos: () => viewVideos(live, a), library: () => a ? viewShelf(live, a, b) : viewLibrary(), compare: () => viewCompare(live), mock: viewMock, results: () => viewResults(live, a, b), truefalse: () => viewTrue(live, a), order: () => viewOrder(live), fix: () => viewFix(live), links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
 }
 let goingBack = false;
 history.scrollRestoration = "manual";
@@ -857,15 +987,37 @@ addEventListener("hashchange", async () => {
   here = location.hash; cameFrom = from !== here ? from || "#today" : cameFrom;
   const y = back ? scrolls[here] || 0 : 0;
   await render();
-  if (!(view()[0] === "topic" && view()[2] != null)) scrollTo({top: y, behavior: "instant"});
+  if (!(["topic", "library"].includes(view()[0]) && view()[2] != null)) scrollTo({top: y, behavior: "instant"});
 });
 addEventListener("storage", e => { if (e.key === "folders") { folders = tidy(load("folders", null)) || folders; if (view()[0].startsWith("folder")) render(); } });
 
 const updated = new Date(today.updated);
-$("date").textContent = "Updated " + updated.toLocaleString("en-GB", {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
-if (Date.now() - updated > 36 * 3600e3) { $("stale").textContent = "This page hasn't updated since then. Open the Actions tab on GitHub to see why."; $("stale").hidden = false; }
+// The page is usually ready by 6am in London. GitHub decides exactly when, and it's sometimes late
+const NEXT = [6, 0], FROM = [4, 0];     // FROM matches FROM_HOUR in build.py
+function londonParts(ms) { const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23"}).formatToParts(ms).map(x => [x.type, +x.value])); return p; }
+function runTime(now, addDays, at = NEXT) {
+  const p = londonParts(now), guess = Date.UTC(p.year, p.month - 1, p.day + addDays, ...at), q = londonParts(guess);
+  return guess - (Date.UTC(q.year, q.month - 1, q.day, q.hour, q.minute) - guess);
+}
+function countdown(now = Date.now()) {
+  const done = +updated >= runTime(now, 0, FROM), due = done || now < runTime(now, 0) ? runTime(now, done ? 1 : 0) : 0;
+  if (!due) return "Today's update is late. It tries again every half hour";
+  const mins = Math.ceil((due - now) / 60e3), h = Math.floor(mins / 60);
+  return "Next update due in " + (h ? h + "h " : "") + mins % 60 + "m";
+}
+const tick = () => { $("date").replaceChildren("Updated " + updated.toLocaleString("en-GB", {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"}), el("span", {class: "next"}, icon("timer"), countdown())); };
+tick(); setInterval(tick, 20e3);
+if (Date.now() - updated > 36 * 3600e3) { $("stale").textContent = "This page hasn't updated since then. On GitHub, open Actions, choose Morning update and press Run workflow."; $("stale").hidden = false; }
+// If the app has been left open, offer the new page as soon as there is one
+async function lookForNew() {
+  if (document.hidden || Date.now() - updated < 3600e3) return;
+  try { const r = await fetch("version.json?" + Date.now(), {cache: "no-store"}), v = r.ok && await r.json(); if (!v || !(new Date(v.updated) > updated)) return; } catch { return; }
+  $("stale").replaceChildren("A newer update is ready. ", button("quiet", () => location.reload(), "Show it")); $("stale").hidden = false;
+}
+document.addEventListener("visibilitychange", lookForNew); setInterval(lookForNew, 15 * 60e3); lookForNew();
 const down = today.status.filter(s => !s.ok).map(s => s.name);
 $("foot").append(el("p", {}, "AI write-ups are checked four times but can still be wrong, so read the article before quoting it. Outlets have their own angles, so compare a few."),
   el("p", {}, "Loaded today: " + (today.status.filter(s => s.ok).map(s => s.name).join(", ") || "none") + "." + (down.length ? " Couldn't load: " + down.join(", ") + "." : "")));
+headerTools();
 render();
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

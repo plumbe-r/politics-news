@@ -1,0 +1,171 @@
+@@ resignations | Ministers who fell | uk-executive
+Individual and collective responsibility in real life. Check which convention each one shows.
+
+# John Profumo, 1963 | Lying to the Commons
+The Secretary of State for War denied an affair with Christine Keeler, who was also seeing a Soviet official. When the lie came out he resigned. He spent the rest of his life doing charity work.
+> Personal conduct, and above all misleading Parliament.
+# Lord Carrington, 1982 | A department's failure
+The Foreign Secretary resigned after Argentina invaded the Falkland Islands. He wasn't personally at fault but accepted that his department had failed to see it coming.
+> The classic honourable resignation. Ask why it's so rare now.
+# Michael Heseltine, 1986 | Cabinet disagreement
+He walked out of a cabinet meeting over the Westland helicopter company, complaining that he had been stopped from arguing his case. Four years later he challenged Thatcher.
+> Collective responsibility, and a resignation used as a weapon.
+# Geoffrey Howe, 1990 | Europe
+Thatcher's last surviving member of her first cabinet resigned over her attitude to Europe. His quiet, deadly speech in the Commons set off the contest that removed her.
+> One resignation can end a premiership.
+# Estelle Morris, 2002 | "Not good enough"
+The Education Secretary resigned after problems with exam marking and missed targets, saying that she hadn't been as effective as she should have been.
+> Extraordinary honesty. Compare with 2020.
+# Robin Cook, 2003 | The Iraq war
+The Leader of the Commons resigned three days before the invasion, saying that he couldn't support a war without international agreement or public support. MPs broke with custom to applaud him.
+> The textbook case of collective responsibility.
+# Iain Duncan Smith, 2016 | Disability benefits
+The Work and Pensions Secretary resigned over cuts he called indefensible. Some suspected that Europe was the deeper reason.
+> A policy resignation with a second motive.
+# Priti Patel, 2017 | Secret meetings
+She lost her job as International Development Secretary for holding meetings in Israel without telling the Foreign Office. Less than two years later she was Home Secretary.
+> Falling isn't always final. Patronage brings people back.
+# Amber Rudd, 2018 | Misleading MPs
+The Home Secretary "inadvertently" misled a select committee about targets for removing migrants, during the Windrush scandal.
+> Shows committees and the media forcing a resignation together.
+# David Davis and Boris Johnson, 2018 | Brexit
+Both left within a day of each other over the plan agreed at Chequers.
+> Collective responsibility breaking a cabinet in public.
+# Gavin Williamson, 2020 | The one who stayed
+An algorithm lowered thousands of A-level grades, and the policy was abandoned within days. The Education Secretary stayed for another year, while two senior officials went.
+> The best evidence that ministerial responsibility for errors has weakened.
+# Priti Patel, 2020 | Bullying finding
+The adviser on ministerial standards found that she had broken the code, even if unintentionally. Boris Johnson kept her, and it was the adviser who resigned.
+> The prime minister is the judge of the code. That's the problem.
+# Matt Hancock, 2021 | Breaking his own rules
+Filmed embracing an aide while social distancing rules applied. He survived one day of the story.
+> Personal conduct plus hypocrisy.
+# Rishi Sunak and Sajid Javid, 2022 | Bringing down Johnson
+They resigned within minutes of each other over the prime minister's honesty in the Chris Pincher affair. Dozens followed.
+> Resignations as a coordinated check on a prime minister.
+# Suella Braverman, 2022 | An email
+The Home Secretary resigned for sending an official document from her personal email. Rishi Sunak reappointed her six days later.
+> Weak rules or a leader's political need? Both.
+# Dominic Raab, 2023 | Bullying
+The Deputy Prime Minister resigned after an inquiry upheld two complaints. He kept his promise to go, but attacked the findings.
+> An independent investigation actually working.
+# Angela Rayner, 2025 | Underpaid tax
+The Deputy Prime Minister resigned after the standards adviser found that she'd broken the ministerial code by not taking proper tax advice on a flat.
+> Recent, and it shows an adviser's finding leading to a resignation.
+
+@@ referendums | Referendums in the UK | uk-electoral
+Every major one, with what it settled and what it didn't.
+
+# Northern Ireland border poll, 1973 | 98.9% to stay in the UK
+Nationalists boycotted it, so turnout was only 59%.
+> A referendum that one side rejects can't settle anything.
+# European Community, 1975 | 67% to stay in. Turnout 64%
+Harold Wilson used it to hold a divided Labour Party together, and suspended collective responsibility.
+> The model for 2016, with the opposite result.
+# Scotland, 1979 | 52% Yes, and it still failed
+The law required 40% of the whole electorate to vote Yes. Only 33% did.
+> Thresholds matter. Useful in debates on major change.
+# Wales, 1979 | 80% No
+A crushing rejection. Less than twenty years later Wales said Yes.
+> Opinion can change completely in a generation.
+# Scotland, 1997 | 74% Yes, and 64% for tax powers
+Two questions, a clear answer and a parliament two years later.
+> A decisive result gives a reform protection.
+# Wales, 1997 | 50.3% Yes. Turnout 50%
+Decided by 6,721 votes.
+> Does a tiny majority on a low turnout count as a mandate?
+# Good Friday Agreement, 1998 | 71% Yes in Northern Ireland. Turnout 81%
+Held on the same day as a vote in the Republic of Ireland, where 94% agreed.
+> The best argument that referendums can give peace legitimacy.
+# North East assembly, 2004 | 78% No
+Campaigners toured with an inflatable white elephant.
+> Ended the plan for elected regional government in England.
+# Wales, 2011 | 63% Yes to more lawmaking powers. Turnout 36%
+Hardly noticed outside Wales, and an important step.
+> Devolution as a process.
+# The Alternative Vote, 2011 | 68% No. Turnout 42%
+The Liberal Democrats' prize from the coalition was heavily rejected.
+> It closed the argument about electoral reform for years, although PR itself wasn't on the ballot.
+# Scottish independence, 2014 | 55% No. Turnout 85%
+Sixteen and seventeen-year-olds could vote. The SNP lost and then swept the 2015 election.
+> Participation at its highest. "Once in a generation" didn't last a generation.
+# Leaving the EU, 2016 | 52% Leave. Turnout 72%
+England and Wales voted to leave. Scotland and Northern Ireland voted to stay.
+> Popular sovereignty against parliamentary sovereignty.
+
+@@ rebellions | Defeats and rebellions | uk-parliament
+When the Commons or Lords stood up to a government.
+
+# The Maastricht rebels, 1992 to 1993 | Conservative
+A group of Eurosceptics came close to destroying John Major's government and defeated it once on a key vote. He won only by turning it into a question of confidence.
+> Small majorities make rebels powerful.
+# Iraq, March 2003 | 139 Labour MPs
+At the time, the biggest rebellion by a governing party in modern history. The war went ahead with Conservative support.
+> A rebellion can be huge and still fail.
+# 90 days' detention, November 2005 | Defeat by 31 votes
+Tony Blair's first defeat in the Commons, on holding terror suspects without charge for 90 days.
+> Civil liberties beating a government with a majority of 66.
+# Lords reform, July 2012 | 91 Conservative rebels
+The bill passed its second reading easily but was abandoned.
+> Winning a vote isn't the same as winning.
+# Syria, August 2013 | Defeat by 13 votes
+David Cameron lost a vote on military action after chemical weapons were used, and accepted it at once.
+> The strongest evidence for a convention that MPs vote on war.
+# Sunday trading, March 2016 | Defeat by 31 votes
+Conservative rebels joined with Labour and the SNP to stop longer shopping hours.
+> Backbenchers win on small things too.
+# The Brexit deal, January 2019 | Defeat by 230 votes
+118 Conservatives voted against their own prime minister's most important policy.
+> The largest government defeat ever recorded.
+# The Benn Act, September 2019 | MPs take control
+Opposition MPs and Conservative rebels took over the timetable and passed a law forcing the prime minister to ask for a delay to Brexit. Boris Johnson expelled 21 of them.
+> Parliament at its most powerful. A minority government made it possible.
+# Covid passes, December 2021 | About 100 Conservative rebels
+The measure passed only because of Labour votes.
+> Shows a leader losing control months before he lost his job.
+# Winter fuel payments, 2024 to 2025 | A retreat without a defeat
+Labour won the vote to limit the payment, then restored it for most pensioners after months of anger.
+> Influence outside the voting lobby.
+# Welfare bill, July 2025 | More than 120 Labour MPs
+The government gave up the central cuts hours before the vote.
+> A majority of over 160 wasn't enough.
+
+@@ uspower | Presidents against Congress and the courts | us-presidency
+Vetoes, orders, impeachments and showdowns.
+
+# Vetoes in total | Over 2,500 since 1789, and about 4% overridden
+Franklin Roosevelt used 635. Trump issued ten in his first term and Biden thirteen in his.
+> The threat matters more than the total.
+# The Tax Cuts and Jobs Act, 2017 | A win through reconciliation
+Passed with no Democratic votes in either chamber.
+> Unified government and party unity.
+# Repeal of Obamacare, July 2017 | Lost by one vote
+John McCain walked into the Senate and turned his thumb down.
+> One senator can stop a president, even from the same party.
+# National emergency at the border, 2019 | Going round Congress
+Refused money for a wall, Trump declared an emergency and moved funds from defence. Congress voted to stop him, he vetoed it and the veto wasn't overridden.
+> Emergency powers, and a check that failed by numbers.
+# First impeachment of Trump, 2019 to 2020 | Acquitted 52 to 48 and 53 to 47
+Accused of pressing Ukraine to investigate Joe Biden. Mitt Romney became the first senator ever to vote to convict a president of his own party.
+> Partisanship, with one exception.
+# Second impeachment of Trump, 2021 | 57 to 43 to convict
+Accused of inciting the attack on the Capitol. Seven Republicans voted to convict, and it still wasn't two-thirds.
+> The high wall around removal.
+# Impeachment of Bill Clinton, 1998 to 1999 | Acquitted
+The Senate split 45 to 55 on perjury and 50 to 50 on obstruction.
+> The public thought the punishment didn't fit.
+# DACA, 2012 | Policy by memorandum
+After Congress failed to pass the DREAM Act, Obama protected hundreds of thousands of people brought to America as children. In 2020 the Supreme Court stopped Trump ending it because he hadn't followed proper procedure.
+> Executive action, and the courts checking *how* it's undone.
+# Merrick Garland, 2016 | A seat left empty
+Mitch McConnell refused any hearing for Obama's nominee for almost ten months. In 2020 he confirmed Amy Coney Barrett in under six weeks.
+> Conventions broken by power politics.
+# Kevin McCarthy, October 2023 | A Speaker removed
+Eight Republicans joined all the Democrats to remove him, the first time that the House had ever voted a Speaker out.
+> Factions inside a small majority.
+# The First Step Act, 2018 | A bipartisan law
+Shortened some prison sentences and was signed by Trump with wide support in both parties.
+> Proof that Congress can still agree.
+# Tariffs, 2025 to 2026 | Stopped by the Court
+Trump used an emergency law from 1977 to tax imports from almost everywhere. The Supreme Court ruled six to three that the law didn't allow it.
+> Congress was slow to defend its own power, so judges did.

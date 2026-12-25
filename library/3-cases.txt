@@ -1,0 +1,229 @@
+@@ cases-uk | UK court cases | uk-relations
+The rulings worth knowing, and what each one proves.
+
+# Entick v Carrington, 1765 | Limits on government power
+King's messengers broke into the home of a writer, John Entick, and searched it. The court ruled that they had no legal authority. The state may do only what the law allows.
+> An early foundation of the rule of law.
+
+# Council of Civil Service Unions v Minister for the Civil Service, 1984 | The prerogative can be reviewed
+Thatcher banned trade unions at the intelligence centre GCHQ using prerogative powers. She won, on grounds of national security. But the judges said that prerogative powers could be reviewed by the courts.
+> Without this case, neither Miller judgment would have been possible.
+
+# Factortame, 1990 to 1991 | EU law above an Act
+Spanish fishing companies challenged the Merchant Shipping Act 1988. Judges set aside an Act of Parliament for the first time in modern history because it broke EU law.
+> The key case on sovereignty and Europe.
+
+# Pepper v Hart, 1992 | Reading Hansard
+The Law Lords decided that judges could look at what ministers had said in Parliament to work out what an unclear law meant.
+> A small change that brought courts and Parliament closer together.
+
+# A and others (the Belmarsh case), 2004 | Detention without trial
+The Law Lords ruled eight to one that holding foreign terror suspects indefinitely without trial was discriminatory and disproportionate. Parliament replaced it with control orders.
+> The model example of the Human Rights Act in action, and of Parliament having the last word.
+
+# Hirst v UK, 2005 | Votes for prisoners
+The European Court of Human Rights ruled that the UK's blanket ban on prisoners voting breached the Convention. Governments of every colour resisted for more than ten years.
+> Shows how far Parliament can defy Strasbourg.
+
+# Jackson v Attorney General, 2005 | The Hunting Act
+Countryside campaigners claimed that the Parliament Act 1949 was invalid. They lost. But some judges suggested, in passing, that there might be extreme cases where courts wouldn't accept what Parliament had done.
+> A rare hint that sovereignty may have limits.
+
+# HM Treasury v Ahmed, 2010 | Freezing assets
+The Supreme Court quashed orders freezing the assets of terror suspects because ministers had acted without proper authority from Parliament. Parliament passed emergency legislation within days.
+> Ultra vires, and how quickly Parliament can respond.
+
+# Miller 1, 2017 | Triggering Article 50
+By eight to three, the Supreme Court ruled that ministers needed an Act of Parliament to begin leaving the EU. It also said that the Sewel Convention couldn't be enforced by courts.
+> Protects Parliament against the executive.
+
+# Unison v Lord Chancellor, 2017 | Tribunal fees
+The government had introduced fees of up to £1,200 to bring an employment claim. The Court ruled them unlawful because they prevented people from getting justice, and the money had to be repaid.
+> A pressure group using the courts successfully.
+
+# Steinfeld and Keidan, 2018 | Civil partnerships
+The Court declared that allowing civil partnerships only for same-sex couples was incompatible with human rights. Parliament extended them to everybody the following year.
+> A declaration of incompatibility leading straight to a change in the law.
+
+# Miller 2 and Cherry, 2019 | Prorogation
+Eleven justices unanimously ruled that Boris Johnson's five-week suspension of Parliament was unlawful and of no effect.
+> The most important constitutional judgment for generations.
+
+# Begum v Home Secretary, 2021 | Citizenship
+The Court ruled unanimously that Shamima Begum, who had joined Islamic State at 15, couldn't return to Britain to argue her case. Courts should respect the minister's judgement on national security.
+> Useful against the claim that judges always oppose ministers.
+
+# Scottish independence referendum reference, 2022 | Reserved powers
+The Court ruled that the Scottish Parliament can't hold a referendum on independence without the consent of Westminster.
+> Devolution isn't federalism.
+
+# AAA v Home Secretary (Rwanda), 2023 | Asylum
+The Court unanimously held that Rwanda wasn't a safe country to send asylum seekers to. Parliament then passed an Act saying that it was.
+> The best modern test of the rule of law against parliamentary sovereignty.
+
+# For Women Scotland v Scottish Ministers, 2025 | The meaning of "sex"
+The Court ruled unanimously that "sex" in the Equality Act 2010 means biological sex. Ministers accepted the ruling, and public bodies had to review their policies.
+> Shows how interpreting one word can shape national policy.
+
+@@ cases-us | US Supreme Court cases | us-court
+Landmark rulings by date, with votes where they matter.
+
+# Marbury v Madison, 1803 | Judicial review
+The Court struck down part of an Act of Congress for the first time.
+> The source of the Court's power.
+
+# Fletcher v Peck, 1810 | Review of state laws
+The Court struck down a state law, passed by Georgia, as unconstitutional.
+> Extends judicial review to the states.
+
+# McCulloch v Maryland, 1819 | Implied powers
+Maryland tried to tax the national bank. The Court ruled that Congress could create a bank under the "necessary and proper" clause and that states couldn't tax it.
+> The legal basis for the growth of federal power.
+
+# Dred Scott v Sandford, 1857 | Slavery
+The Court held that Black Americans couldn't be citizens. It's widely regarded as the worst decision in its history and helped to bring about the Civil War. The 14th Amendment overturned it.
+> A reminder that the Court isn't always ahead of its time.
+
+# Plessy v Ferguson, 1896 | "Separate but equal"
+Approved racial segregation, provided facilities were equal. They never were.
+> Compare with Brown: same words in the Constitution, opposite result.
+
+# Schenck v United States, 1919 | Limits on speech
+Approved the conviction of a man who handed out leaflets against conscription. It gave us the "clear and present danger" test and the image of falsely shouting fire in a theatre.
+> Rights shrink in wartime.
+
+# Korematsu v United States, 1944 | Internment
+Upheld the wartime detention of Japanese Americans. Chief Justice Roberts said in 2018 that it was "gravely wrong the day it was decided".
+> The clearest failure to protect a minority.
+
+# Youngstown Sheet and Tube v Sawyer, 1952 | Limits on presidents
+Truman couldn't seize private steel mills during the Korean War without authority from Congress.
+> The ancestor of the 2026 tariffs ruling.
+
+# Brown v Board of Education, 1954 | Segregation (9 to 0)
+Separate schools for Black and white children were held to be unequal by their very nature.
+> The most celebrated act of judicial activism.
+
+# Mapp v Ohio, 1961, and Gideon v Wainwright, 1963 | Rights of the accused
+Evidence seized illegally can't be used in state courts, and states must provide a lawyer for poor defendants.
+> The Warren Court expanding rights.
+
+# New York Times v Sullivan, 1964 | Press freedom
+Public officials can win a libel case only by proving that a false statement was made knowingly or recklessly.
+> Why American media can be so much bolder than Britain's.
+
+# Miranda v Arizona, 1966 | Police questioning
+Suspects must be told of their right to silence and to a lawyer.
+> The most famous words the Court ever produced.
+
+# Loving v Virginia, 1967 | Interracial marriage
+Struck down bans on marriage between people of different races.
+> A key precedent for same-sex marriage.
+
+# Roe v Wade, 1973 | Abortion (7 to 2)
+Found a constitutional right to abortion in the right to privacy. Overturned in 2022.
+> Living constitution reasoning at its most disputed.
+
+# United States v Nixon, 1974 | Executive privilege (8 to 0)
+Ordered the president to hand over the Watergate tapes. Nixon resigned sixteen days later.
+> Nobody is above the law, including a president, and three of the eight justices who said so were his own appointees.
+
+# Buckley v Valeo, 1976 | Campaign money
+Limits on donations are allowed, but limits on spending breach free speech.
+> The root of the modern system of campaign finance.
+
+# Regents of the University of California v Bakke, 1978 | Affirmative action
+Banned racial quotas but let universities consider race.
+> The start of a 45-year argument that ended in 2023.
+
+# Texas v Johnson, 1989 | Flag burning (5 to 4)
+Burning the American flag is protected speech. The conservative Antonin Scalia voted with the majority, though he said that he'd have liked to jail the man.
+> Shows that judges can vote against their own feelings.
+
+# United States v Lopez, 1995 | Commerce clause (5 to 4)
+Struck down a federal ban on guns near schools because it had too little to do with interstate commerce.
+> The first real limit on the commerce clause for almost sixty years.
+
+# Bush v Gore, 2000 | The Florida recount (5 to 4)
+Stopped the counting and settled the presidential election.
+> The strongest evidence for those who say the Court is political.
+
+# Lawrence v Texas, 2003 | Private life
+Struck down laws against gay sex.
+> A step towards Obergefell.
+
+# District of Columbia v Heller, 2008 | Guns (5 to 4)
+The Second Amendment protects a private person's right to keep a gun at home.
+> Originalism in action.
+
+# Citizens United v FEC, 2010 | Political spending (5 to 4)
+Corporations and unions may spend without limit on independent political messages.
+> Created the world of the Super PAC.
+
+# NFIB v Sebelius, 2012 | Healthcare (5 to 4)
+Upheld the individual mandate in the Affordable Care Act as a tax, but limited pressure on states to expand Medicaid.
+> Roberts surprising conservatives. Also a federalism case.
+
+# Shelby County v Holder, 2013 | Voting rights (5 to 4)
+Ended federal approval of election changes in states with a history of discrimination.
+> States began changing their voting laws within hours.
+
+# Obergefell v Hodges, 2015 | Same-sex marriage (5 to 4)
+Guaranteed the right to marry in every state.
+> Compare with the UK's Act of Parliament in 2013.
+
+# Trump v Hawaii, 2018 | Travel ban (5 to 4)
+Upheld restrictions on entry from several mostly Muslim countries, deferring to the president on national security.
+> Strong presidential power over borders.
+
+# Bostock v Clayton County, 2020 | LGBT employees (6 to 3)
+The ban on sex discrimination in the Civil Rights Act covers gay and transgender workers. Written by Neil Gorsuch.
+> A conservative method reaching a liberal result.
+
+# New York State Rifle and Pistol Association v Bruen, 2022 | Guns (6 to 3)
+Gun laws must be consistent with the nation's historical tradition.
+> History as the test, and lower courts have struggled to apply it.
+
+# Dobbs v Jackson Women's Health Organization, 2022 | Abortion
+Overturned Roe and returned the question to the states. The vote was six to three on the Mississippi law, and five to four to overturn Roe completely.
+> Precedent, federalism and the effect of appointments.
+
+# Students for Fair Admissions v Harvard, 2023 | Affirmative action
+Ended race-based admissions at universities.
+> Colour-blind reading of the 14th Amendment.
+
+# Biden v Nebraska, 2023 | Student loans (6 to 3)
+The president couldn't cancel about $430 billion of student debt without clear authority from Congress.
+> The "major questions" doctrine limiting presidents.
+
+# Loper Bright v Raimondo, 2024 | Regulation (6 to 3)
+Courts must no longer defer to government agencies when a law is unclear, ending the Chevron rule of 1984.
+> A quiet shift of power from agencies to judges.
+
+# Trump v United States, 2024 | Immunity (6 to 3)
+Presidents have absolute immunity for core constitutional acts and presumed immunity for other official acts.
+> Used by those who say that the presidency has become imperial.
+
+# Trump v CASA, 2025 | Nationwide orders (6 to 3)
+Limited the power of a single federal judge to block a policy across the whole country.
+> Weakens one important check on presidents.
+
+# Learning Resources v Trump, 2026 | Tariffs (6 to 3)
+Emergency powers law doesn't let the president impose tariffs.
+> A conservative Court checking a conservative president.
+
+# Louisiana v Callais, 2026 | Voting maps (6 to 3)
+Made it much harder to challenge electoral maps for weakening the votes of racial minorities.
+> The third major cut to the Voting Rights Act by the Roberts Court.
+
+# Trump v Slaughter, 2026 | Independent agencies (6 to 3)
+The president may dismiss members of independent agencies without giving a reason.
+> A victory for the unitary executive theory.
+
+# Trump v Barbara, 2026 | Birthright citizenship (6 to 3)
+Rejected the executive order denying citizenship to some children born in the United States.
+> The text of the 14th Amendment prevailed over a president's order.
+
+# NRSC v FEC, 2026 | Party spending (6 to 3)
+Struck down limits on what parties may spend in coordination with their own candidates.
+> Another step from Buckley and Citizens United.

@@ -1,0 +1,130 @@
+@@ thinkers | Key thinkers, in depth | idea-liberalism
+All forty thinkers named in the Edexcel spec. AQA lets you use them too.
+
+# John Locke | 1632 to 1704, classical liberal | idea-liberalism
+*Two Treatises of Government* (1689). People are born with natural rights to life, liberty and property, and they existed before any government did. We agree to a state only because it protects those rights better than we can alone. If it breaks that agreement, we may remove it. He also wanted lawmaking kept apart from enforcing the law, and religious toleration, though not for everybody.
+> Government by consent, limited government and property. The best partner for Hobbes in a comparison.
+# Mary Wollstonecraft | 1759 to 1797, classical liberal | idea-liberalism
+*A Vindication of the Rights of Woman* (1792). Women are as rational as men and only appear otherwise because they're denied an education. A society that keeps half its people dependent wastes their talents. She wanted formal equality, including education and the freedom to have a career and own property after marriage.
+> Foundational equality and reason. She takes liberal logic further than the liberal men of her time dared.
+# John Stuart Mill | 1806 to 1873, classical liberal who points to the modern | idea-liberalism
+*On Liberty* (1859). The only good reason for stopping someone is to prevent harm to others. Freedom isn't just being left alone: it's the chance to grow into yourself. He defended free speech even for wrong opinions, since truth gets stronger by being tested. He feared the "tyranny of the majority" and suggested extra votes for educated people.
+> The harm principle, individuality and doubts about democracy. A bridge between the two strands.
+# John Rawls | 1921 to 2002, modern liberal | idea-liberalism
+*A Theory of Justice* (1971). Imagine choosing the rules of society behind a "veil of ignorance", not knowing whether you'd be rich or poor. You'd choose equal basic freedoms, and allow inequality only if it helped the worst off. That gives a liberal argument for a large welfare state that still keeps private property.
+> Social justice based on consent, not on envy or class.
+# Betty Friedan | 1921 to 2006, modern liberal | idea-liberalism
+*The Feminine Mystique* (1963). Millions of American women were unhappy because they'd been told that home and family should be enough. She helped to found the National Organization for Women, and wanted laws against discrimination and real chances in work and education. She argued for reform within the system.
+> Shows modern liberals using the state to remove barriers. Works in feminism too, as the target of bell hooks.
+
+# Thomas Hobbes | 1588 to 1679, conservative | idea-conservatism
+*Leviathan* (1651). People are restless, selfish and afraid. Without a ruler, life would be a war of everyone against everyone. So rational people give up most of their freedom to a sovereign with absolute power, because almost any order is better than none. He wrote after living through civil war.
+> Human imperfection and authority. Note that he starts from a contract, as liberals do, and ends somewhere very different.
+# Edmund Burke | 1729 to 1797, traditional conservative | idea-conservatism
+*Reflections on the Revolution in France* (1790). Society is a partnership between the living, the dead and those yet to be born, so no generation may tear it up. Tradition holds wisdom that no single mind could work out. Change should be careful, and made in order to preserve. We learn affection in "little platoons" such as family and neighbourhood.
+> Tradition, organic society and change to conserve.
+# Michael Oakeshott | 1901 to 1990, traditional conservative | idea-conservatism
+*On Being Conservative* (1956). People can't understand the whole of society, so they should distrust anybody with a grand plan. Politics is like sailing a boundless sea with no harbour: the job is to keep the ship afloat. He preferred the tried to the untried and practice to theory.
+> Pragmatism and intellectual imperfection. A stick to beat the New Right with.
+# Ayn Rand | 1905 to 1982, New Right | idea-conservatism
+*Atlas Shrugged* (1957). Her philosophy, objectivism, says that people should live by reason and pursue their own happiness. Self-interest is a virtue, and being forced to serve others is wrong. She supported pure free-market capitalism with a state limited to police, courts and defence. She rejected the label "conservative" for herself.
+> Atomism and the free market. The furthest point from one-nation conservatism.
+# Robert Nozick | 1938 to 2002, New Right | idea-conservatism
+*Anarchy, State, and Utopia* (1974). People own themselves and what they fairly earn, so taxing earnings is close to forced labour. Only a minimal state, protecting people against force, theft and fraud, can be justified. He wrote as an answer to Rawls, his colleague at Harvard.
+> Set Nozick against Rawls and you have the sharpest debate on the state in the course.
+
+# Karl Marx and Friedrich Engels | 1818 to 1883 and 1820 to 1895, revolutionary socialists | idea-socialism
+*The Communist Manifesto* (1848). History is driven by struggle between classes. Under capitalism the owners take the surplus value that workers create, and workers are alienated from what they make. Crises will grow until the workers overthrow the system. A temporary dictatorship of the proletariat leads to a classless society where the state withers away.
+> Class, exploitation and revolution. The point from which every other socialist is measured.
+# Beatrice Webb | 1858 to 1943, social democrat | idea-socialism
+A leading Fabian who believed in "the inevitability of gradualness", a phrase of her husband Sidney's. Socialism would arrive through Parliament, trained experts and an expanding state, not on the barricades. She didn't trust ordinary workers to run things. Her Minority Report of 1909 looked ahead to the welfare state.
+> Evolutionary socialism from above. A fine contrast with Luxemburg.
+# Rosa Luxemburg | 1871 to 1919, revolutionary socialist | idea-socialism
+*Reform or Revolution* (1899). Reform can't get rid of capitalism, because the state itself serves capitalists. But revolution should come from the workers through mass strikes, and not be directed by a small party. She criticised Lenin for crushing freedom, and was murdered after a failed rising in Berlin.
+> Revolution *and* democracy. Proof that revolutionary socialists disagree with each other.
+# Anthony Crosland | 1918 to 1977, social democrat | idea-socialism
+*The Future of Socialism* (1956). Capitalism had changed. Managers, not owners, ran companies, and the state could control the economy using Keynes's methods. So public ownership was only one tool among many. The true aim was equality, through welfare and comprehensive schools. As a minister he pushed hard for comprehensives.
+> Revisionism: ends matter more than means.
+# Anthony Giddens | Born 1938, Third Way | idea-socialism
+*The Third Way* (1998). Globalisation and individualism have made old-style socialism out of date. The state should invest in skills and infrastructure instead of just handing out money: "a hand up, not a hand out", as New Labour put it. Rights come with responsibilities. He influenced Tony Blair.
+> Equality of opportunity and inclusion. Decide whether he's still a socialist at all.
+
+# Max Stirner | 1806 to 1856, individualist anarchist | idea-anarchism
+*The Ego and Its Own* (1844). The self is the only thing that truly matters. State, religion, morality and even "humanity" are ideas used to rule us. He imagined a "union of egoists", in which people cooperate only while it suits them.
+> The most extreme individualist in the course.
+# Pierre-Joseph Proudhon | 1809 to 1865, mutualist | idea-anarchism
+*What Is Property?* (1840). His answer was "theft", though he meant property used to exploit others and not the tools or home that people use themselves. He wanted mutualism: independent workers and cooperatives exchanging goods fairly, helped by a people's bank. He was the first to call himself an anarchist.
+> Sits between individualist and collectivist anarchism.
+# Mikhail Bakunin | 1814 to 1876, collectivist anarchist | idea-anarchism
+*God and the State* (published 1882). Humans are naturally sociable, and all authority corrupts. He warned Marx that a workers' state would become a new tyranny, which many think was the best prediction of the century. He wanted free communities joined in federations, reached through popular revolt and "propaganda by the deed".
+> Use him against Marx on the state.
+# Peter Kropotkin | 1842 to 1921, anarcho-communist | idea-anarchism
+*Mutual Aid* (1902). A scientist who studied animals in Siberia, he argued that cooperation is as important to survival as competition. So people could live in communities that share everything according to need, with no state and no money.
+> The best evidence for an optimistic view of human nature.
+# Emma Goldman | 1869 to 1940, anarchist and feminist | idea-anarchism
+*Anarchism and Other Essays* (1910). The state is "cold" and violent, and patriotism makes killing possible. Change must happen inside people as well as in politics. She defended free love and birth control, and didn't think that winning the vote would free women. She visited Soviet Russia and was horrified.
+> Links anarchism with feminism.
+
+# Aldo Leopold | 1887 to 1948, deep green | idea-ecologism
+*A Sand County Almanac* (1949). His "land ethic" extends moral duties to soil, water, plants and animals. Something is right when it protects the health and beauty of the natural community, and wrong when it doesn't. Humans are members of that community and not its conquerors.
+> Ecocentrism before the word was common.
+# Rachel Carson | 1907 to 1964, shallow green | idea-ecologism
+*Silent Spring* (1962). She showed that pesticides such as DDT were poisoning birds and moving up the food chain. She criticised industry and the state for ignoring it. The book led to the American ban on most uses of DDT and helped to launch the modern environmental movement.
+> Nature has limits, and science can prove it. A thinker who changed a law.
+# E. F. Schumacher | 1911 to 1977, shallow to social green | idea-ecologism
+*Small Is Beautiful* (1973). Economists treat the Earth's resources as income when they're really capital that can't be replaced. "Buddhist economics" would aim for the greatest well-being with the least consumption, using small-scale technology that suits people.
+> Against growth and materialism.
+# Murray Bookchin | 1921 to 2006, social ecologist | idea-ecologism
+*The Ecology of Freedom* (1982). Humans dominate nature because humans dominate one another. So the environmental crisis can't be solved without ending hierarchy and capitalism. He wanted small, self-governing communities. He attacked deep ecologists for blaming humanity instead of the system.
+> Eco-anarchism, and a sharp critic of deep greens.
+# Carolyn Merchant | Born 1936, ecofeminist | idea-ecologism
+*The Death of Nature* (1980). Before the scientific revolution people saw the Earth as a living mother. Science and capitalism turned it into a machine to be controlled, and women were controlled by the same way of thinking. Freeing one means freeing the other.
+> Connects ecologism with feminism.
+
+# Charlotte Perkins Gilman | 1860 to 1935, socialist feminist | idea-feminism
+*Women and Economics* (1898). Women depend on men for money, and have to trade on their looks and housework to survive. Girls are trained for it from childhood. She wanted communal kitchens and childcare to free women for work. Her record also includes racist views, which critics rightly point out.
+> Economic dependence and socialisation.
+# Simone de Beauvoir | 1908 to 1986, existentialist, often linked with radical feminism | idea-feminism
+*The Second Sex* (1949). Men are treated as the normal human being, and women as the "Other". Womanhood is something society makes, and women absorb it. Freedom means refusing the role, having work and choosing for yourself.
+> Sex and gender, and otherness.
+# Kate Millett | 1934 to 2017, radical feminist | idea-feminism
+*Sexual Politics* (1970). Patriarchy exists in every society and starts in the family, which trains children in their roles. Literature, religion and romance then make it look natural. The relationship between men and women is political, because it's about power.
+> "The personal is political", explained.
+# Sheila Rowbotham | Born 1943, socialist feminist | idea-feminism
+*Woman's Consciousness, Man's World* (1973). Women are oppressed twice, as workers paid too little and as unpaid carers at home. The family gives men a refuge from work, and it's women who provide it. Capitalism gains from both, though patriarchy is older than capitalism.
+> Use her to show how socialist feminists adapt Marx.
+# bell hooks | 1952 to 2021, postmodern feminist | idea-feminism
+*Ain't I a Woman?* (1981). Mainstream feminism spoke for white, middle-class women. Race, class and gender work together, so there's no single female experience. She wrote her name in small letters to draw attention to her ideas and not herself. She also wanted men included in the struggle.
+> Intersectionality, and a challenge to every earlier strand.
+
+# Isaiah Berlin | 1909 to 1997, pluralist | idea-multiculturalism
+*Two Concepts of Liberty* (1958). There's no single correct way to live. Good values can conflict, such as freedom and equality, and reasonable people will rank them differently. So a decent society has to make room for different ways of life. He thought that only liberal societies could do this well.
+> Value pluralism, and its limits.
+# Charles Taylor | Born 1931, on recognition | idea-multiculturalism
+*Multiculturalism and "The Politics of Recognition"* (1992). People form their identity by being seen by others. Ignoring or insulting a culture therefore does real harm to its members. Equal dignity isn't enough: we also need recognition of what makes groups different.
+> The strongest reason for recognition. He had Quebec in mind.
+# Bhikhu Parekh | Born 1935, pluralist | idea-multiculturalism
+*Rethinking Multiculturalism* (2000). Humans share a common nature but are deeply shaped by culture, and every culture is limited. So liberalism is one culture among others, and it can't be the judge of all of them. Differences should be settled through dialogue. He chaired a commission on the future of multi-ethnic Britain.
+> Goes further than Kymlicka by questioning liberalism itself.
+# Tariq Modood | Born 1952, on integration | idea-multiculturalism
+*Multiculturalism: A Civic Idea* (2007). A strong national identity and strong minority identities can support each other. Integration goes in two directions. Religious identities, especially Muslim ones, deserve the same respect as ethnic ones, and complete secularism may shut people out.
+> The British debate, and the reply to critics of "separate lives".
+# Will Kymlicka | Born 1962, liberal multiculturalist | idea-multiculturalism
+*Multicultural Citizenship* (1995). Freedom needs a culture to give us choices, so protecting minority cultures is a liberal duty. Rights can include self-government for national minorities, special cultural rights and guaranteed representation. But groups may not restrict the freedom of their own members.
+> The bridge between liberalism and group rights.
+
+# Jean-Jacques Rousseau | 1712 to 1778, liberal nationalist | idea-nationalism
+*The Social Contract* (1762). Power belongs to the people as a whole and is expressed in the "general will". A nation is a community of citizens who govern themselves, so loyalty is given to one another and not to a king. He believed in civic pride and shared customs.
+> Self-determination and civic nationalism.
+# Johann Gottfried von Herder | 1744 to 1803, cultural nationalist | idea-nationalism
+Every people has its own *Volksgeist*, or spirit, found in its language, songs and stories. Nations are natural and different, and none is better than another. He cared about culture more than about creating states, and disliked empires.
+> Culturalism without hatred. Later nationalists borrowed the first half and dropped the second.
+# Giuseppe Mazzini | 1805 to 1872, liberal nationalist | idea-nationalism
+A founder of united Italy. God had divided humanity into nations, so each should have its own state. People express their humanity through their nation. Action matters as much as thought. He expected free nations to live together in peace.
+> Nation-state and optimism about nationalism.
+# Charles Maurras | 1868 to 1952, integral nationalist | idea-nationalism
+The nation comes before everything, and the individual should be absorbed into it. He wanted a strong monarchy, a militant spirit and a France without those he called outsiders, including Jews and Protestants. He supported the Vichy government that worked with the Nazis, and was imprisoned for it.
+> The dangerous extreme. Describe his views accurately and critically.
+# Marcus Garvey | 1887 to 1940, Black nationalist | idea-nationalism
+Born in Jamaica, he taught pride in African history at a time when Black people were told they had none. All Black people were one nation, whatever country they lived in. He started businesses such as the Black Star Line and called for a return to Africa and an African state.
+> Nationalism as liberation, and a nation defined by shared experience rather than land.

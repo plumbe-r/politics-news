@@ -1,0 +1,197 @@
+@@ laws-uk | UK Acts to know | uk-constitution
+The laws that shaped how Britain is governed.
+
+# Magna Carta, 1215 | Rule of law
+King John accepted that he was bound by law. Clauses still in force protect against unlawful imprisonment.
+> The oldest document you can quote in an exam.
+
+# Bill of Rights, 1689 | Parliament over Crown
+Free elections, free speech in Parliament, and no taxes without Parliament's consent.
+> The start of parliamentary sovereignty and privilege.
+
+# Act of Settlement, 1701 | Judges and succession
+Secured a Protestant succession and gave judges security in their posts.
+> The root of judicial independence.
+
+# Acts of Union, 1707 | England and Scotland
+Created the Kingdom of Great Britain with one Parliament at Westminster.
+> The Union that devolution has loosened.
+
+# Great Reform Act, 1832 | The vote
+Ended rotten boroughs and widened the vote for middle-class men.
+> The first milestone on the way to democracy.
+
+# Parliament Act, 1911 | The Lords loses its veto
+Peers could delay most bills for about two years and money bills for a month. Passed after the Lords rejected the "People's Budget" of 1909.
+> Elected power defeating inherited power.
+
+# Representation of the People Act, 1918 | Votes for women and all men
+Women over 30 who met a property test and nearly all men over 21 gained the vote.
+> The largest single increase in the electorate ever.
+
+# Representation of the People Act, 1928 | Equal votes
+Women could vote at 21, the same as men.
+> Formal equality in voting at last.
+
+# Parliament Act, 1949 | Delay cut again
+Reduced the Lords' power of delay to about one year.
+> Used for the War Crimes Act 1991 and the Hunting Act 2004, among others.
+
+# Life Peerages Act, 1958 | New kinds of peer
+Allowed people, including women, to be made peers for life.
+> Turned the Lords into a chamber of appointed experts.
+
+# Abortion Act, 1967 | A private member's bill
+Introduced by the Liberal MP David Steel, with help from the government over time.
+> The best example of backbenchers changing the law.
+
+# Representation of the People Act, 1969 | Votes at 18
+Lowered the voting age from 21.
+> The precedent for votes at 16.
+
+# European Communities Act, 1972 | Joining Europe
+Gave European law effect in the UK, above ordinary Acts.
+> Repealed by the European Union (Withdrawal) Act 2018.
+
+# Scotland Act, 1998 | Devolution
+Created the Scottish Parliament and listed the powers reserved to Westminster.
+> Extended by Acts in 2012 and 2016.
+
+# Human Rights Act, 1998 | Convention rights at home
+Lets people rely on European Convention rights in UK courts. Judges can declare an Act incompatible but can't strike it down.
+> The centre of every debate on rights.
+
+# House of Lords Act, 1999 | Hereditary peers
+Removed all but 92 hereditary peers.
+> "Stage one" of a reform whose stage two took 27 years.
+
+# Political Parties, Elections and Referendums Act, 2000 | Party money
+Created the Electoral Commission, made parties declare large donations and capped spending on campaigns.
+> The starting point for any answer on party funding.
+
+# Freedom of Information Act, 2000 | Open government
+Gives anyone the right to ask public bodies for information.
+> Helped to expose MPs' expenses.
+
+# Constitutional Reform Act, 2005 | The Supreme Court
+Separated the highest court from Parliament and set up independent appointments.
+> The clearest example of the separation of powers in Britain.
+
+# Equality Act, 2010 | Discrimination
+Brought more than a hundred separate laws together to protect nine characteristics.
+> Many people think that it does more for daily life than the Human Rights Act.
+
+# Constitutional Reform and Governance Act, 2010 | Treaties and civil servants
+Put the neutrality of the civil service into law, and gave Parliament a formal role in ratifying treaties.
+> A small check on the prerogative that few students mention.
+
+# Fixed-term Parliaments Act, 2011 | Election dates
+Took the choice of election date away from the prime minister. Repealed in 2022.
+> Perfect evidence that nothing in the constitution is entrenched.
+
+# Recall of MPs Act, 2015 | Sacking an MP
+Voters can trigger a by-election if their MP is jailed or suspended for long enough.
+> First used successfully against Fiona Onasanya in 2019.
+
+# European Union (Withdrawal Agreement) Act, 2020 | Leaving
+Put Boris Johnson's deal into law.
+> A government with a new majority achieving in weeks what its predecessor couldn't in years.
+
+# Coronavirus Act, 2020 | Emergency powers
+Passed in days, with sweeping powers for ministers.
+> Executive dominance in a crisis.
+
+# Police, Crime, Sentencing and Courts Act, 2022 | Protest
+Allowed police to restrict protests that are too noisy or disruptive.
+> Collective order against individual liberty. Widened by the Public Order Act 2023.
+
+# Elections Act, 2022 | Voter ID
+Required photo identification at polling stations and moved mayoral elections to First Past the Post.
+> Participation and electoral systems in one Act.
+
+# Dissolution and Calling of Parliament Act, 2022 | Back to the old way
+Restored the prime minister's power to ask for an election, and said that courts can't question it.
+> A power given back to the executive.
+
+# Safety of Rwanda Act, 2024 | Asylum
+Declared Rwanda safe despite a contrary ruling by the Supreme Court. No one was forcibly removed there under the scheme before Labour cancelled it.
+> Parliamentary sovereignty at its most controversial.
+
+# House of Lords (Hereditary Peers) Act, 2026 | The last of them
+Removed the remaining hereditary peers, who left at the end of April 2026.
+> The most recent constitutional reform that is definitely law.
+
+@@ laws-us | US laws and amendments to know | us-constitution
+Acts of Congress and amendments that come up again and again.
+
+# Bill of Rights, 1791 | Amendments 1 to 10
+Speech, religion, arms, fair trials, and powers kept by the states.
+> The price of getting the Constitution accepted.
+
+# The Civil War amendments, 1865 to 1870 | Amendments 13, 14 and 15
+Ended slavery, promised equal protection and banned racial discrimination in voting.
+> Powerful words that were ignored for nearly a century in the South.
+
+# 17th Amendment, 1913 | Electing senators
+Senators are chosen by voters instead of state legislatures.
+> Why the Senate has the legitimacy to be the equal of the House.
+
+# 19th Amendment, 1920 | Votes for women
+Banned discrimination in voting on grounds of sex.
+> Eight years before British women had equal voting rights.
+
+# 22nd Amendment, 1951 | Two terms
+No one can be elected president more than twice.
+> A convention turned into law after Franklin Roosevelt broke it. Creates lame ducks.
+
+# Civil Rights Act, 1964 | Equality in public life
+Banned discrimination in employment, schools and public places.
+> Congress doing what courts alone couldn't.
+
+# Voting Rights Act, 1965 | Protecting the vote
+Banned literacy tests and gave the federal government power over states with a record of discrimination.
+> Cut back by the Court in 2013, 2021 and 2026.
+
+# 25th Amendment, 1967 | Replacing a president
+Sets out what happens if a president dies or can't do the job. The vice president and cabinet can act together.
+> The cabinet's one real power over a president, and it has never been used.
+
+# War Powers Resolution, 1973 | Troops
+Presidents must tell Congress within 48 hours of sending forces into action and withdraw them after 60 days without approval.
+> Passed over Nixon's veto and sidestepped by nearly every president since.
+
+# Budget and Impoundment Control Act, 1974 | Spending
+Stops presidents refusing to spend money that Congress has approved.
+> At the centre of legal battles since 2025.
+
+# Federal Election Campaign Act, 1971 and 1974 | Campaign money
+Limited donations, required disclosure and created the Federal Election Commission.
+> Weakened by one Supreme Court case after another.
+
+# Personal Responsibility and Work Opportunity Act, 1996 | Welfare reform
+Gave states block grants for welfare, with time limits and work requirements.
+> New Federalism, signed by a Democrat.
+
+# USA PATRIOT Act, 2001 | Security
+Extended surveillance powers six weeks after 9/11, with little debate.
+> How fear moves power to the executive.
+
+# Bipartisan Campaign Reform Act, 2002 | McCain-Feingold
+Banned unlimited "soft money" donations to national parties.
+> A rare bipartisan reform, partly undone by Citizens United.
+
+# Affordable Care Act, 2010 | Obamacare
+Extended health insurance to millions, passed with no Republican votes.
+> Survived many attempts at repeal, and three trips to the Supreme Court.
+
+# Inflation Reduction Act, 2022 | Climate and health
+Passed by reconciliation with the vice president's casting vote.
+> What one party can do with no votes to spare.
+
+# Respect for Marriage Act, 2022 | Same-sex marriage
+Requires states to recognise same-sex marriages made elsewhere. Passed with votes from both parties.
+> Insurance against the Court overturning Obergefell.
+
+# One Big Beautiful Bill Act, 2025 | Trump's second-term programme
+Extended tax cuts, cut Medicaid and paid for immigration enforcement and defence. The vice president broke a tie in the Senate.
+> Unified government, reconciliation and an omnibus bill in one example.

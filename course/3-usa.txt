@@ -1,0 +1,687 @@
+@@ us-constitution
+
+# The nature of the US Constitution | E 1.1 | A 3.2.1.1
+
+In the summer of 1787, fifty-five men met in Philadelphia behind closed windows, in terrible heat, to repair a failing government. They produced about 4,500 words. With 27 amendments that document still governs over 340 million people. To understand America you must understand what those men were afraid of: a king on one side and a mob on the other.
+
+The Constitution has three defining features. It is **codified**, a single document that is the supreme law of the land. It is **entrenched**, so it can be changed only by a special and difficult process. And it is **judiciable**: courts can strike down laws which conflict with it, though that power was claimed by the Supreme Court in *Marbury v Madison* (1803) and not spelled out in the text.
+
+It's a mixture of the **precise** and the **vague**. Precise: a president must be at least 35 and born a citizen. Vague: Congress may make all laws "**necessary and proper**" for carrying out its powers, and may regulate commerce "among the several States". Those phrases have let the national government grow from almost nothing into the largest in the world. What counts as a "cruel and unusual" punishment, or "due process of law"? The text doesn't say.
+
+Is the vagueness a flaw or a stroke of genius? For it: a document written before railways can still work in the age of artificial intelligence, because each generation reads it afresh. Against it: if the words can mean many things, then whoever interprets them holds the real power, and that is nine unelected judges.
+
+You should be able to list its **powers**. *Enumerated* powers are written down, such as Congress's power to declare war. *Implied* powers are drawn from the necessary and proper clause. *Reserved* powers belong to the states under the Tenth Amendment. *Concurrent* powers are shared, such as taxation.
+
+Remember the other side of this story. The original Constitution protected slavery, and counted enslaved people as three fifths of a person when sharing out seats. It took a civil war and three amendments to begin to repair that. The document deserves respect, but it doesn't deserve worship.
+
+> Quote the elastic phrases, "necessary and proper" and "among the several States", whenever you argue that vagueness has let federal power grow.
+? What does judiciable mean? :: Courts can decide whether laws and actions break the constitution and strike them down.
+? What is the difference between enumerated and implied powers? :: Enumerated powers are written in the text. Implied powers are drawn from it, mainly through the necessary and proper clause.
+
+# Changing it: the amendment process | E 1.1 | A 3.2.1.1
+
+Over 11,000 amendments have been proposed in Congress. Twenty-seven have passed. That's a success rate of about one in four hundred, and it was meant to be hard.
+
+**Article V** sets two stages. An amendment is **proposed** by two thirds of both houses of Congress, or by a national convention called by two thirds of the states, a route never used. It is then **ratified** by three quarters of the states, currently 38 of 50. The president has no formal role at all.
+
+The **advantages**. It stops a temporary majority from tearing up basic rules. It demands agreement across regions and parties. It protects the states. It has mostly kept trivial policy out of the document. When that failed, with **Prohibition** in 1919, the country had to amend again in 1933 to undo it. That's the best single argument for making change difficult.
+
+The **disadvantages**. It may be impossible to correct serious faults. Thirteen small states with a tiny share of the population can block a change that most Americans want. The **Equal Rights Amendment** passed Congress in 1972 and fell short of the 38 states before its deadline. Polls have long shown most Americans want to abolish the Electoral College, yet it remains. The last amendment to be both proposed and ratified in modern times was the 26th, in 1971, which lowered the voting age to 18. The 27th was ratified in 1992, having been proposed in 1789.
+
+When the front door is locked, people use the windows. So change comes through **interpretation**. Racial segregation in schools ended through a court decision in 1954, not an amendment. Same-sex marriage arrived the same way in 2015. The right to abortion was created by the Court in 1973 and removed by it in 2022. Each time the text stayed the same and its meaning changed.
+
+This gives you the most important insight in the topic. A rigid amendment process doesn't stop constitutional change. It **transfers** the power to make change from voters and legislators to judges. And that explains why Americans fight so bitterly over every vacancy on the Supreme Court.
+
+> Compare directly with the UK: in 1998 Parliament created a Scottish Parliament with an ordinary Act. In America that kind of change would be almost unthinkable.
+? What are the two stages of amendment? :: Proposal by two thirds of both houses, then ratification by three quarters of the states.
+? Why does a hard amendment process give judges power? :: Change has to come through interpreting the text instead of altering it.
+
+# Checks and balances today | E 1.2 | A 3.2.1.1
+
+"Ambition must be made to counteract ambition", wrote **James Madison** in *Federalist 51*. He didn't trust politicians to be good. So he designed a system which would work even if they were bad, by making them fight each other.
+
+The **separation of powers** divides government into legislature, executive and judiciary. Nobody may sit in Congress and the executive at the same time, with the exception of the vice president, who presides over the Senate. But Richard Neustadt pointed out that it's better to think of "separated institutions *sharing* powers". That's where **checks and balances** come in.
+
+Learn them as pairs. **Congress on the president**: it controls money, confirms appointments (Senate), ratifies treaties by two thirds (Senate), can override a veto with two thirds of both houses, and can impeach. **President on Congress**: the veto, and the ability to recommend laws. **Courts on both**: judicial review. **President on courts**: nominations and pardons. **Congress on courts**: confirmation, impeachment and proposing amendments.
+
+Do they work? In 2026 you have marvellous evidence on both sides. **Yes**: in *Learning Resources v Trump* (February 2026) the Supreme Court ruled that emergency powers law did not let the president impose sweeping tariffs, and in *Trump v Barbara* (June 2026) it rejected his attempt to restrict birthright citizenship. In November voters gave Democrats control of both houses from January 2027. **No**: Donald Trump was impeached twice and acquitted twice, because senators voted largely by party. Congress has not formally declared war since 1942. When the president and the congressional majority share a party, oversight fades.
+
+That's the flaw Madison didn't foresee. He assumed that politicians would be loyal to their **institution**. In fact they're loyal to their **party**. So the checks work well under **divided government** and badly under **unified government**. Some would say they work too well when government is divided: the shutdown in the autumn of 2025 lasted 43 days, the longest in history, even though one party held the White House and both houses, because the Senate needed 60 votes.
+
+The founders also promised **limited government** and hoped for **bipartisanship**, the need for parties to cooperate. The first survives in the courts. The second is in very poor health.
+
+> Make "partisanship has replaced institutional loyalty" your argument, and every example, from impeachment to shutdowns, will fit it.
+? What did Madison mean by ambition counteracting ambition? :: Each branch would defend its own power and so stop the others becoming too strong.
+? When do checks work best? :: Under divided government, when Congress and the president are from different parties.
+
+# Federalism: how it works | E 1.3 | A 3.2.1.1
+
+Drive from Colorado into Nebraska with cannabis in your car and you turn from a customer into a criminal. That's federalism.
+
+**Federalism** divides sovereignty between a national government and state governments, and the constitution protects each. The **Tenth Amendment** (1791) says that powers not given to the national government are reserved to the states or to the people. States run most policing, schools, family law, elections and criminal justice. They have their own constitutions, legislatures, governors and supreme courts. Twenty-seven keep the death penalty on their books and the rest don't.
+
+The balance has moved over time. Under **dual federalism**, to about 1930, the two levels were like layers of a cake, each with its own job. The **New Deal** brought **cooperative federalism**, a marble cake, with Washington funding and directing programmes the states delivered. **Creative federalism** in the 1960s used money to push Lyndon Johnson's Great Society. From the 1970s Nixon and Reagan promoted **New Federalism**, handing back power through **block grants** with fewer strings.
+
+How does Washington get its way? Mostly by **money**. It gives states grants with conditions. In the 1980s states that kept a drinking age below 21 lost some of their highway funding, and so they all raised it. The Court limited this in 2012, when it said that threatening to take away all of a state's Medicaid money was coercion, not encouragement.
+
+Since 2000 the balance has swung with events and presidents. George W. Bush, a conservative, expanded the federal role in schools through No Child Left Behind and in security after 9/11. Barack Obama did it in health. Under Donald Trump the picture is mixed. He says that he wants to return education and abortion to the states, yet he has sent federal immigration agents and, in some cases, National Guard troops into Democratic-run cities against the wishes of their governors.
+
+It tells you something important about American politics. "**States' rights**" is rarely a consistent principle. Each party loves the states when it has lost Washington. Democratic states defended "sanctuary" policies against Trump. Republican states had sued Obama and Biden constantly. The idea is constitutional, but the use of it is usually tactical.
+
+> One policy where states differ (cannabis, abortion, guns or the death penalty) is worth ten general statements. Know the numbers for it.
+? What does the Tenth Amendment say? :: Powers not given to the national government are reserved to the states or the people.
+? How does the federal government influence states without legal control? :: Through grants with conditions attached.
+
+# Is the USA still federal, and is the Constitution still fit for purpose? | E 1.4 | A 3.2.1.1
+
+Two debates, and they feed each other.
+
+**Is it still federal?** Those who doubt it point to the vast growth of Washington. The federal government spends over six trillion dollars a year. Interstate commerce has been stretched to cover almost everything. Crises, from the Depression to 9/11 to Covid, move power to the centre and it rarely moves back. National programmes such as Medicare reach into every home.
+
+Those who are confident point at the map. After *Dobbs* (2022) abortion became a right in some states and a crime in others within weeks. In the pandemic, governors, not the president, closed and opened schools and businesses. Around half the states have legalised recreational cannabis, which federal law still bans. States draw the electoral maps and run the elections. In 2025 and 2026, Texas, California and others redrew theirs in the middle of the decade for party advantage. No unitary country would look like that.
+
+I'd say that the USA is federal in a **stronger** sense than it was in 1970, but it's a different kind: competitive and partisan. Red and blue states now pull further apart, and many people choose where to live partly because of it.
+
+**Is the Constitution fit for purpose?** *Strengths*: it has lasted, it has prevented dictatorship, it protects rights in clear terms and it forces compromise. *Weaknesses*: it can produce **gridlock**. It gives Wyoming, with under 600,000 people, the same two senators as California, with about 39 million. It twice this century (2000 and 2016) gave the presidency to the candidate with fewer votes. It protects gun ownership in words written for muskets. And it depends on norms of self-restraint that are breaking down.
+
+Try this way of settling it. Ask whether a problem comes from the **text** or from the **politics**. The Senate and the Electoral College are in the text. Shutdowns, court-packing threats and partisan impeachments come mostly from polarisation, which no founder planned. A better amendment process would help with the first. Nothing written on paper will cure the second.
+
+> Separating "flaws in the design" from "flaws in the people using it" is a line of judgement you can carry through every paragraph.
+? Give one strong piece of evidence that the USA is still federal. :: Abortion law has varied completely between states since Dobbs in 2022.
+? Why is the Senate often called undemocratic? :: Every state has two senators whatever its population.
+
+@@ us-congress
+
+# The structure of Congress | E 2.1 | A 3.2.1.2
+
+Congress was built by a bargain. In 1787 the large states wanted seats by population and the small states wanted equality. The **Connecticut Compromise** gave each of them a chamber, and nearly every feature of Congress follows.
+
+The **House of Representatives** has 435 voting members, shared out by population. Each represents a district of roughly 760,000 people, and all face election **every two years**. The founders wanted it close to the people. The **Senate** has 100, two per state, serving **six years**, with a third elected every two years. The founders wanted it calmer and slower. George Washington is said to have compared it to a saucer that cools the tea.
+
+Who sits there? Members must be at least 25 for the House and 30 for the Senate. Congress is more diverse than ever, with women making up over a quarter and ethnic minority members about the same. That's still behind the country. It's also older and far wealthier than the voters.
+
+Now their powers. **Shared** or concurrent powers include making laws, overriding vetoes, proposing amendments and declaring war. The **House alone** starts bills that raise money, brings impeachment charges and picks the president if nobody wins the Electoral College. The **Senate alone** confirms appointments, ratifies treaties by a two-thirds vote and tries impeachments.
+
+Which is more powerful? The Senate usually wins that argument. It shapes the courts for decades through confirmation. It has a voice in foreign policy. Each senator represents a whole state, has more time and more individual influence, thanks to unlimited debate. It's no accident that senators run for president while House members run for the Senate.
+
+But don't dismiss the House. Its **Speaker** controls the agenda more tightly than any Senate leader can. Without its consent, no money moves. In November 2026 Democrats won 260 seats, the party's largest majority since the early 1990s, which will let them launch investigations and block legislation from January 2027. In lawmaking the two are equal, and neither can overrule the other. That's the great contrast with Westminster.
+
+> "Senate more powerful?" Judge by *type*: equal in legislation, Senate stronger in appointments and foreign policy, House stronger in control of its own agenda.
+? What was the Connecticut Compromise? :: Seats by population in the House and equal seats per state in the Senate.
+? Name two exclusive powers of the Senate. :: Confirming appointments and ratifying treaties. It also tries impeachments.
+
+# Representation: whom do they really serve? | E 2.2.1 | A 3.2.1.2
+
+"All politics is local", said Speaker Tip O'Neill. He retired in 1987, and it has been getting less true ever since.
+
+A member of Congress feels five pulls when they vote. **Constituents**: with elections every two years, a House member is never far from the next one. They hold town halls, run local offices, and used to fight for federal money for their district, known as **pork barrel** spending. Earmarks were banned in 2011 and came back in a more transparent form in 2021. **Party**: leaders control committee places and campaign funds. **Caucuses**: groups such as the Congressional Black Caucus, the Progressive Caucus and the House Freedom Caucus can swing a close vote. **Interest groups and lobbyists**, who provide information, money and threats. And **personal belief**.
+
+Which pull is strongest now? **Party**, without question. In the 1970s it was common for conservative Democrats and liberal Republicans to cross over. Today, on votes that divide the parties, members back their own side over 90% of the time. The reason is the **primary**. Most seats are so safe that the real threat isn't the other party in November but a more extreme member of your own in the spring. Republicans who voted to impeach Donald Trump in 2021 learned that: of ten, only two were still in the House two years later.
+
+How representative is the system? The Senate over-represents small, rural states. In the House, **gerrymandering**, drawing boundaries for party advantage, lets politicians choose their voters. In *Rucho v Common Cause* (2019) the Supreme Court said that federal courts could not police partisan gerrymanders. In 2025 Texas redrew its map to gain Republican seats and California replied with one of its own. In 2026, *Louisiana v Callais* made it much harder to challenge maps under the Voting Rights Act.
+
+And yet people keep re-electing their own representative. Over 90% of House members who stand usually win. Polls show most Americans disapprove of Congress but many like their own member. Political scientists call it Fenno's paradox, after Richard Fenno.
+
+So are they delegates or trustees? Increasingly they are neither. They represent a **party's primary voters**, a fairly small and unusually committed group, and that explains a good deal of modern America.
+
+> Fenno's paradox plus the 90% re-election rate is a superb pair for any question on representation or incumbency.
+? Why do primaries increase partisanship? :: In safe seats the main danger is a challenger from one's own party, so members avoid compromise.
+? What did Rucho v Common Cause decide? :: Partisan gerrymandering is a political question that federal courts can't decide.
+
+# How laws are made, and mostly not made | E 2.2.2 | A 3.2.1.2
+
+Woodrow Wilson called committees "little legislatures", and he added that Congress at work was Congress in its committee rooms. About 10,000 or more bills are introduced in each two-year Congress. Often fewer than 3% become law. Where do the rest go? Mostly nowhere: a committee chair puts them in a drawer.
+
+The route: a bill is **introduced** and sent to a **standing committee**, which may hold hearings, amend it in **mark-up**, or ignore it. In the House the **Rules Committee** then decides how long the debate will be and which amendments are allowed. In the Senate, debate is unlimited, which gives us the **filibuster**. Ending one requires **cloture**, a vote of 60. If the two chambers pass different versions, they must be reconciled, often in a **conference committee**. Then it goes to the president, who may sign it, leave it to become law after ten days, **veto** it, or, if Congress adjourns within those ten days, use a **pocket veto**.
+
+There are ways around. **Budget reconciliation** lets some tax and spending bills pass the Senate by a simple majority. Trump's tax cuts of 2017, Biden's Inflation Reduction Act of 2022 and Trump's One Big Beautiful Bill Act of July 2025 all used it. The last needed the vice president's casting vote to pass the Senate. **Omnibus** bills pack hundreds of items together so that nobody dares to vote no.
+
+**Strengths** of the process: careful scrutiny, many points where minorities can object, a need for wide support, and little danger of rushed or extreme laws. **Weaknesses**: gridlock, giant bills nobody has read, and power for a minority in the Senate. Forty-one senators can block a bill, and they may represent well under half of the population.
+
+Does the filibuster protect minorities or defeat majorities? It was used by southern senators to block civil rights laws for decades. But each party, when in the minority, discovers its beauty. Democrats and Republicans removed it for most appointments in 2013 and for the Supreme Court in 2017. It survives for legislation because every senator can imagine being in the minority again.
+
+The founders would say that a system which passes few laws is working. The question for you is whether a modern superpower can afford that.
+
+> Compare with Westminster: in the UK most government bills pass. In the US most bills die. Explain that with the fusion and separation of powers.
+? How many votes are needed to end a filibuster? :: Sixty.
+? What is reconciliation? :: A process letting some tax and spending bills pass the Senate with a simple majority.
+
+# Oversight: does Congress check the president? | E 2.2.3 | A 3.2.1.2
+
+Congress has three great weapons against a president: **money, investigation and removal**. How often are they fired?
+
+**Investigation.** Committees can call witnesses, demand documents and issue subpoenas. The Senate Watergate hearings of 1973 helped to bring down Richard Nixon. The House committee on the attack of 6 January 2021 held gripping public sessions in 2022. In November 2025 members forced the release of government files on Jeffrey Epstein by overwhelming votes, after a **discharge petition** went round the Speaker. It was a rare case of a Republican Congress defying a Republican president.
+
+**Confirmation.** The Senate approves cabinet members, ambassadors and judges. Most are approved. The threat makes presidents choose carefully. In 2024 Matt Gaetz withdrew as nominee for attorney general within days, when it was clear that he lacked the votes.
+
+**The purse.** Congress must fund the government, and can refuse. In practice this leads to **shutdowns**, which hurt the public as much as the president.
+
+**War.** Congress alone can declare war, and last did so in 1942. The **War Powers Resolution** of 1973 says troops must leave after 60 days without approval. Presidents of both parties have treated it as advice. In 2026 the president ordered military action in Venezuela and against Iran without a declaration of war.
+
+**Removal.** Four **impeachments** of three presidents, Johnson, Clinton and Trump twice, and no convictions. In February 2021 seven Republicans joined the Democrats to convict Trump. At 57 to 43 it was the most bipartisan conviction vote ever, and still ten short.
+
+Congress also **checks the Supreme Court**, by confirming justices, changing the Court's size or jurisdiction, and proposing amendments. It almost never does the last two.
+
+The pattern is clear. Oversight depends on **who controls Congress**. Under unified government it's a lapdog. Under divided government it can become an attack dog. In January 2027 Democrats take over the committees in both houses, with the power to issue subpoenas. Watch what happens. You'll see the most important variable in American politics change in front of you.
+
+> Say "oversight is partisan, not institutional". It explains why the same Congress can be fierce with one president and gentle with another.
+? What is a discharge petition? :: A way for a majority of House members to force a vote on a bill the leadership is blocking.
+? How many presidents have been impeached, and how many convicted? :: Three have been impeached (Trump twice). None has been convicted.
+
+# Is Congress broken? | E 2.3 | A 3.2.1.2
+
+Fewer than one in four Americans usually say that they approve of Congress. It has been called the "broken branch". Is that fair?
+
+**The case that it is broken.** *Partisanship* has replaced deliberation. Since the 1990s the parties have pulled so far apart that the most conservative Democrat is now to the left of the most liberal Republican. *Productivity* has fallen: the 118th Congress (2023 to 2025) passed one of the lowest numbers of laws in modern times. *Dysfunction* has become normal. In October 2023 the House **removed its own Speaker**, Kevin McCarthy, for the first time in history, and spent three weeks unable to choose another. In 2025 came the longest **shutdown** ever. *Surrender* may be the worst charge: Congress has let presidents take the lead on war, trade and regulation. The Supreme Court, not Congress, stopped the 2025 tariffs.
+
+**The case for the defence.** First, it was designed to be slow. Second, it can still act when there is agreement: about $2 trillion of Covid relief in a matter of days in March 2020, the bipartisan infrastructure law in 2021, the CHIPS Act in 2022 and the Respect for Marriage Act in the same year. Third, much of its work isn't in the headlines: constituents' problems solved, and quiet amendments. Fourth, counting laws misleads, because one omnibus may contain what used to be fifty bills.
+
+Have the parties become **too strong or too weak**? It's a lovely puzzle. As *voting blocs* they are stronger than ever. As *organisations* they are weak: leaders can't control who wins primaries, or stop rebels with a social media following. A few members of the Freedom Caucus could bring down their own Speaker. So we have strong partisanship and weak parties at once.
+
+Changing roles matter as well. The House is no longer simply "the people's chamber", with most seats safe. The Senate is no longer the calm saucer, since it's now nearly as partisan as the House.
+
+My verdict: Congress is not broken in the sense that it can't work. It is **captured by partisanship**, which means that it works for a party when that party controls everything, and hardly works at all otherwise.
+
+> "Strong partisanship, weak parties" is a phrase borrowed from the political scientist Julia Azari. Use the idea and you'll impress.
+? What happened to Kevin McCarthy in October 2023? :: He became the first Speaker removed by a vote of the House.
+? Why can the number of laws passed mislead? :: Large omnibus bills combine many measures, and slowness was part of the design.
+
+@@ us-presidency
+
+# Formal powers of the president | E 3.1 | A 3.2.1.3
+
+Article II of the Constitution is short, and that's the source of a very long argument. "The executive Power shall be vested in a President." What does that include? The founders, thinking of George Washington, left it open.
+
+The president wears two hats which in Britain sit on different heads. As **head of state** he represents the nation, receives ambassadors, grants pardons and comforts the country in tragedy. As **head of government** he runs the executive branch, proposes laws and a budget, appoints officials and commands the armed forces.
+
+The main formal powers, with the check on each. **Proposing legislation**, as in the State of the Union address, but Congress may ignore it. **Signing or vetoing** bills, but two thirds of both houses can override. **Appointing** cabinet members, judges and officials, subject to the Senate. **Making treaties**, which need a two-thirds vote in the Senate. **Commander-in-chief**, though only Congress can declare war and pay for it. **Pardons** for federal crimes, which have no check at all.
+
+How have they mattered since 2000? The **veto** is used less than you might expect, because the *threat* does the work. **Appointments** may be the most lasting power: Trump's three justices in his first term changed the law on abortion, guns and presidential immunity for a generation. **Pardons** have become controversial across parties. Joe Biden pardoned his own son in December 2024. In January 2025 Trump pardoned or commuted the sentences of around 1,500 people over the attack on the Capitol.
+
+Two recent court decisions have enlarged the office. *Trump v United States* (2024) gave former presidents immunity from prosecution for core official acts and presumed immunity for others. *Trump v Slaughter* (June 2026) let the president dismiss members of independent agencies at will, weakening a precedent that had stood since 1935. This reflects the **unitary executive theory**, that all executive power belongs to the president personally. Yet in *Trump v Cook* the same week, the Court let a governor of the Federal Reserve keep her job for the time being. Even a sympathetic Court draws lines.
+
+> Pair every power with its limit in the same sentence. It shows analysis, and stops you writing a list.
+? Which presidential power has no formal check? :: The pardon power for federal crimes.
+? What is the unitary executive theory? :: The view that the president personally controls all executive power, including over agencies.
+
+# Informal powers | E 3.2 | A 3.2.1.3
+
+"Presidential power is the power to persuade." **Richard Neustadt** wrote that in 1960, after watching Harry Truman predict what would happen to his successor, a general: "He'll sit here and he'll say, 'Do this! Do that!' And nothing will happen. Poor Ike." Formal powers make a president a clerk. Informal ones may make him a leader.
+
+**Executive orders** direct the federal government without new law. Franklin Roosevelt signed over 3,700. Obama used executive action to protect "Dreamers" in 2012 after Congress refused to act. Donald Trump signed 26 on his first day back in 2025 and more than 200 in that year, a pace not seen since Roosevelt. They're fast but fragile. The next president can cancel them with a pen, and courts can block them. The order on birthright citizenship was struck down by the Supreme Court in June 2026.
+
+**Signing statements**, attached to a bill, explain how the president will interpret it, or which parts he won't enforce. **Executive agreements** with foreign leaders avoid the Senate's two-thirds rule. The Iran nuclear deal of 2015 was made this way, and Trump abandoned it in 2018 for the same reason: what isn't a treaty is easily undone.
+
+**Persuasion** itself. Theodore Roosevelt called the office a "**bully pulpit**". Reagan used television, and Trump uses social media to reward and punish members of his own party. The threat of backing a primary challenger is worth more to him than any formal power.
+
+**The electoral mandate.** A convincing win gives momentum, especially in the "first hundred days". **National events** can transform a presidency. George W. Bush's approval reached 90% after 9/11, and Congress gave him almost everything he asked for.
+
+What do these have in common? They grow when formal politics is blocked. The more divided Congress becomes, the more presidents rely on orders, agreements and publicity. So **gridlock doesn't weaken the presidency. It pushes power into forms that are quicker, more personal and less accountable.** And they are written in sand. Biden reversed Trump's orders, Trump reversed Biden's, and allies and businesses learned not to rely on any of them.
+
+> A great essay line: executive orders show the president's weakness as well as strength, since they are what you use when you can't get a law.
+? What did Neustadt say presidential power is? :: The power to persuade.
+? Why are executive orders fragile? :: The next president can reverse them and the courts can block them.
+
+# The cabinet and EXOP | E 3.2 | A 3.2.1.3
+
+New students expect the US cabinet to be like the British one. Forget that. Abraham Lincoln is said to have asked his cabinet for a vote on a plan. All of them said no. "Seven noes and one aye", he announced. "The ayes have it."
+
+The **cabinet** isn't mentioned in the Constitution as a body. It contains the vice president, the heads of fifteen departments and others the president chooses. Its members aren't rivals or colleagues in the legislature. They are employees. They have no independent power base, they don't sit in Congress and there's no collective responsibility. Meetings are often displays for the cameras.
+
+Why have it at all? It gives advice, it can show balance and diversity, and its members run enormous departments. But departments tend to capture their heads, who start to speak for farmers or generals instead of for the president.
+
+So presidents turn to people nearer at hand. The **Executive Office of the President**, or EXOP, was created in 1939 after a committee reported that "the President needs help". It has a staff of well over a thousand. Edexcel names three parts to know.
+
+The **White House Office** contains the closest advisers. Its **chief of staff** controls who and what reaches the president, and may be the second most powerful person in Washington. The **Office of Management and Budget** prepares the budget and checks that departments are following the president's programme. Its director, Russell Vought, has been central to cutting and freezing spending since 2025. The **National Security Council** coordinates foreign and defence policy. Under Nixon, Henry Kissinger used it to overshadow the State Department. In 2025 the secretary of state, Marco Rubio, took over as national security adviser as well, the first person to hold both posts since Kissinger.
+
+Most EXOP staff don't need Senate approval, which makes it loyal but lightly checked. Few voters could name them. Yet the main decisions are shaped here and not in the cabinet room.
+
+Hence the usual conclusion: as a body the cabinet is weak, individual members can matter a lot, and EXOP is where presidential government happens. The exact mixture depends on the president's style, because no rule tells him how to use any of it.
+
+> Use the contrast with the UK: a prime minister can be removed by the cabinet. A US cabinet has only the 25th Amendment, which has never been used that way.
+? Name three parts of EXOP. :: The White House Office, the Office of Management and Budget, and the National Security Council.
+? Why is the US cabinet weaker than the UK's? :: Its members are the president's employees, with no seats in Congress or collective responsibility.
+
+# Presidents, Congress and the courts | E 3.3 | A 3.2.1.3
+
+A president's strength isn't a fixed quantity. It rises and falls with things that are mostly out of his control.
+
+**Congress first.** The great divide is between **unified** and **divided** government. In his first two years Obama had large majorities and passed the Affordable Care Act. After the 2010 midterms he passed almost nothing major. Trump in 2017 and 2025, and Biden in 2021, each used a short period of unified control to pass one or two huge bills through reconciliation. Presidents nearly always lose seats at the **midterms**. In November 2026 Republicans lost both houses, with Democrats winning 260 House seats and 56 in the Senate.
+
+What tools does a president have with Congress? Personal contact, favours for districts, public pressure, the vice president, the Office of Legislative Affairs, and the threat of a veto or a primary challenge. When persuasion worked, as with Lyndon Johnson's famous "treatment", it was formidable. It works much less when members fear their primary voters more than the White House.
+
+**The Supreme Court.** Presidents appoint justices and can't control them afterwards. The Court struck down Biden's plan to cancel student debt in 2023. Trump appointed three of its members, and it still ruled against him on tariffs and on birthright citizenship in 2026. In other cases it has greatly helped him, for example on immunity, on dismissing officials and, in *Trump v CASA* (2025), by limiting the power of single judges to block a policy nationwide.
+
+**The calendar.** Power is greatest in the first year. Then come the midterms. In a second term a president can't run again, because of the **22nd Amendment**, and becomes a **lame duck**, with his own party looking for the next leader.
+
+**Other limits**: public opinion, the media, the bureaucracy, the states, and money.
+
+Can you see the shape? A president begins with a mandate and momentum, spends it, meets resistance and ends by looking abroad, where there's less to stop him. It has happened to nearly all of them. When you judge a president's power, always ask **"when?"** and not only "how much?"
+
+> Learn one president as a story of rise and decline. Obama 2009 to 2011, or Trump 2025 to 2027, would do perfectly.
+? What usually happens to the president's party at the midterms? :: It loses seats in Congress.
+? What does the 22nd Amendment do? :: Limits presidents to two elected terms.
+
+# Imperial or imperilled? | E 3.4 | A 3.2.1.3
+
+In 1973, with Nixon bombing Cambodia in secret and Watergate unfolding, the historian **Arthur Schlesinger** wrote of an "**imperial presidency**", one that had escaped its constitutional limits. A few years later Gerald Ford complained of the opposite: an "**imperilled**" presidency, too weak to do its job, with a bureaucracy it couldn't control. The new Edexcel specification names both. Who was right?
+
+**Evidence for imperial.** Presidents send forces into action without a declaration of war: Libya in 2011, Syria in 2017, the killing of Iran's General Soleimani in 2020, and Venezuela and Iran in 2026. They govern by executive order. They claim national emergencies: in 2019 Trump used one to pay for a border wall that Congress had refused to fund. Since 2024 they have had wide immunity from prosecution, and since 2026 more control over independent agencies. Trump's second term has gone further than any in modern times: mass dismissals of federal staff, closing agencies set up by Congress, refusing to spend money it had voted, and pressure on universities, law firms and broadcasters.
+
+**Evidence for imperilled.** The courts have blocked much of this. Congress has refused presidents' central plans, as with Bush on social security, Obama on guns, Trump on healthcare and Biden on voting rights. Approval ratings sink and stay low. Midterms punish. And a president can be impeached by a simple majority of the House.
+
+How can both be true? Because they describe **different areas**. The political scientist Aaron Wildavsky suggested in 1966 that there are "**two presidencies**": strong abroad and weak at home. In foreign policy presidents can act alone, quickly and in secret. At home they need money and laws.
+
+But since 2025 that neat division has blurred. Executive power has been pushed hard in domestic affairs. The Court has allowed some of it and stopped some. It might be better now to say that presidents are **imperial in action and imperilled in achievement**. They can order more than ever, and make less of it permanent.
+
+> AQA asks for one example of presidential power growing or shrinking. Tariffs are perfect: imposed alone in April 2025, struck down in February 2026.
+? Who coined "imperial presidency" and when? :: Arthur Schlesinger, in 1973.
+? What is the "two presidencies" idea? :: Presidents are stronger in foreign policy than at home (Wildavsky).
+
+@@ us-court
+
+# The Supreme Court and judicial review | E 4.1 | A 3.2.1.4
+
+Alexander Hamilton called the judiciary the "least dangerous" branch, with neither the sword nor the purse. He might want that sentence back.
+
+The Supreme Court has **nine justices**, a number set by Congress and unchanged since 1869. They hold office "during good behaviour", which in effect means for life. Around 7,000 to 8,000 cases reach them each year and they hear about 60. It takes four votes to accept a case and five to win one. They publish majority opinions, **concurring** opinions, which agree for different reasons, and **dissents**, which today's minority writes for tomorrow's majority.
+
+The Court's greatest power isn't in the Constitution. In ***Marbury v Madison* (1803)** Chief Justice John Marshall ruled that part of an Act of Congress was unconstitutional and so void. He gave the Court the power of **judicial review** while deciding the case itself in a way that gave the president nothing to disobey. It was a masterpiece of tactics. ***Fletcher v Peck* (1810)** extended the principle to state laws.
+
+Think about what that means. Five unelected people can cancel a law passed by Congress and signed by the president, and the only ways to reverse them are an amendment, or waiting for the Court to change its mind.
+
+What protects its **independence**? Life tenure, salaries that can't be cut, separation from the other branches and the Court's own reputation. A justice owes nothing to the president who appointed them. Earl Warren, chosen by the Republican Eisenhower, led the most liberal Court in history. David Souter disappointed Republicans for nineteen years. In 2026 two justices chosen by Trump joined others to rule against his tariffs.
+
+What threatens it? Presidents attack rulings and judges by name. Critics question gifts to justices, notably luxury travel accepted by Clarence Thomas, and the Court adopted its first written code of ethics only in November 2023, without any means of enforcing it. Public confidence has fallen to near record lows. The Court has no army. It relies on being obeyed, and being obeyed relies on being respected.
+
+> Marbury is the foundation of everything. Be ready to explain how the Court *took* the power, not only what the power is.
+? What did Marbury v Madison establish? :: The power of judicial review over federal laws.
+? What did Fletcher v Peck add? :: The Court could strike down state laws that conflict with the Constitution.
+
+# Choosing a justice | E 4.2 | A 3.2.1.4
+
+A president serves at most eight years. A justice may serve thirty-five. No appointment matters more, and nothing in the process was designed for the war it has become.
+
+A **vacancy** arises by death, retirement or, in theory, impeachment. The president **nominates**, usually from a shortlist prepared with allies. For Republicans the **Federalist Society** has been enormously influential. The FBI does background checks. The **Senate Judiciary Committee** holds hearings, in which nominees say as little as possible. Then the full **Senate** votes. Since 2017 a simple majority has been enough.
+
+What do presidents look for? **Judicial philosophy** above all, but also **youth**, **experience**, and **identity**. In 1981 Reagan chose the first woman, Sandra Day O'Connor. In 2022 Biden kept his promise to appoint the first Black woman, Ketanji Brown Jackson. Most have been judges on a federal appeals court.
+
+**Strengths** of the process: elected politicians are involved, so the Court has some democratic basis. It's open and thorough. It produces highly qualified people.
+
+**Weaknesses**: it's now almost completely **partisan**. In 1986 Antonin Scalia was confirmed by 98 to 0. In 2020 Amy Coney Barrett got through by 52 to 48 without one Democratic vote. In 2016 Senate Republicans refused even to give a hearing to Obama's nominee, **Merrick Garland**, because it was an election year. In 2020 they confirmed Barrett eight days before an election. It's also a matter of **luck**: Jimmy Carter appointed nobody in four years, and Trump appointed three in his first four.
+
+The present Court has six justices appointed by Republicans and three by Democrats. The **6 to 3 conservative majority** has decided the greatest questions of our time. But it isn't a solid block. John Roberts and Amy Coney Barrett have sided with the liberals in some very important cases.
+
+Reform ideas: **18-year terms**, so each president gets two appointments per term, **expanding** the Court, or an independent commission. In December 2026 Senator Elissa Slotkin proposed term limits and an age cap of 75. Any limit on tenure would probably need an amendment, and you already know how likely that is.
+
+> Contrast Scalia's 98 to 0 with Barrett's 52 to 48. Two numbers tell the whole story of politicisation.
+? What happened to Merrick Garland's nomination? :: In 2016 the Republican Senate refused to hold hearings or a vote.
+? Why would 18-year terms change things? :: Each president would get a regular number of appointments, so luck would matter less.
+
+# Originalism, the living Constitution, activism and restraint | E 4.3 | A 3.2.1.4
+
+These four terms cause more confusion than any others in the course. They answer two different questions, so let's keep them apart.
+
+**Question one: how should the text be read?** An **originalist**, sometimes called a strict constructionist, says that the words mean what they meant when they were adopted. Antonin Scalia was the great champion of this, and Clarence Thomas and others follow it. If society wants something new, it should pass a law or an amendment. A believer in the **living Constitution**, or loose constructionist, says that the principles stay but their application must grow with society. The founders wrote broad phrases on purpose. Stephen Breyer and Ruth Bader Ginsburg are the examples to name.
+
+**Question two: how ready should judges be to overrule politicians?** **Judicial activism** means being willing to strike down laws and overturn precedents to reach what the judge sees as the right result. **Judicial restraint** means deferring to elected bodies and to precedent, known as ***stare decisis***.
+
+Many students assume that originalists are restrained and living constitutionalists are activists. Not so. In *Brown v Board of Education* (1954) a liberal Court was active. In *Dobbs* (2022) a conservative, originalist Court was equally active, overturning a precedent of nearly fifty years. In *District of Columbia v Heller* (2008), an originalist opinion struck down a gun law. Activism is a matter of behaviour, not of party.
+
+For **originalism**: it limits judges to law instead of opinion, gives certainty and respects democracy. Against it: history is often unclear, the founders disagreed among themselves, and in 1787 women and enslaved people had no say in what the words meant. For the **living Constitution**: it keeps the document useful. Against it: it risks turning judges into legislators, with "living" meaning whatever five of them prefer.
+
+There's a cynical view, and you should mention it. Perhaps the method follows the result. Justices of all kinds tend to find that their philosophy supports the outcome their politics would favour. But there are real exceptions, and they are the best evidence that philosophy matters. Neil Gorsuch, a conservative originalist, wrote *Bostock* (2020), protecting gay and transgender workers, because he thought the words of the law required it.
+
+> Bostock is your trump card. It shows an originalist or textualist method producing a liberal outcome.
+? What's the difference between originalism and restraint? :: Originalism is a way of reading the text. Restraint is reluctance to overrule elected bodies.
+? What does stare decisis mean? :: Standing by precedent, or earlier decisions.
+
+# The Court and public policy | E 4.3 | A 3.2.1.4
+
+Officially the Court decides cases. In fact it makes policy on the most sensitive subjects in American life. Edexcel wants examples since 2005, so here are the ones that matter.
+
+**Abortion.** *Roe v Wade* (1973) found a constitutional right. *Dobbs v Jackson* (2022) removed it, and gave the question to the states. Within two years more than a dozen had near-total bans, while others wrote protection into their constitutions through ballot measures.
+
+**Guns.** *Heller* (2008) held that the Second Amendment protects an individual's right to own a gun. *Bruen* (2022) said that restrictions must fit the nation's historical tradition, putting hundreds of laws in doubt.
+
+**Healthcare.** *NFIB v Sebelius* (2012) saved the Affordable Care Act by five to four, with Chief Justice Roberts calling its penalty a tax.
+
+**Marriage.** *Obergefell v Hodges* (2015) made same-sex marriage a right in every state.
+
+**Money in politics.** *Citizens United* (2010) allowed unlimited independent spending by corporations and unions.
+
+**Race.** *Students for Fair Admissions v Harvard* (2023) ended race-based university admissions. *Louisiana v Callais* (2026) sharply narrowed the Voting Rights Act.
+
+**Presidential power.** *Trump v United States* (2024) on immunity, *Learning Resources* (2026) on tariffs, *Trump v Slaughter* (2026) on dismissing officials, and *Trump v Barbara* (2026) on birthright citizenship.
+
+**Regulation.** *Loper Bright* (2024) overturned the forty-year-old *Chevron* rule, under which courts deferred to government agencies on unclear laws. It got less attention than the others and may matter as much as any.
+
+So is it a **political body**? *Yes*: its decisions are about politics, its members are chosen by politicians for their views, and the votes often split along party lines. *No*: it can act only when a case is brought, it must give legal reasons, a large share of cases are decided unanimously or nearly so, and it regularly disappoints the presidents who chose it.
+
+A good way to put it: the Court is a **judicial body with political consequences**, sitting in a political system that keeps handing it questions which elected politicians would rather not answer. If Congress could pass a national law on abortion or guns, the Court would matter less. Its power is partly a measure of Congress's weakness.
+
+> For AQA's "influence on one policy area", take abortion from Roe to Dobbs. It covers precedent, federalism, appointments and pressure groups all together.
+? What did Dobbs do? :: It overturned Roe v Wade and returned abortion policy to the states.
+? What did Citizens United allow? :: Unlimited independent political spending by corporations and unions.
+
+# Rights and the Constitution | E 4.4 | A 3.2.1.8
+
+America announces its rights in capital letters. The Declaration of Independence said that all men are created equal, and was written by a man who owned hundreds of slaves. The distance between those words and that fact is the subject of this lesson.
+
+**The Bill of Rights** (1791) is the first ten amendments. The **First** protects speech, religion, the press, assembly and petition. The **Second** covers the right to bear arms, the **Fourth** protects against unreasonable searches, the **Fifth** and **Sixth** protect people accused of crime, and the **Eighth** bans cruel and unusual punishments. At first these restricted only the federal government.
+
+**Later amendments** widened the circle. The **13th** ended slavery (1865). The **14th** (1868) promised citizenship to everybody born in the country, due process and the **equal protection of the laws**. It's the most argued-over sentence in American law. The **15th** (1870) banned racial discrimination in voting. The **19th** (1920) gave women the vote.
+
+**Supreme Court rulings** gave them force. *Brown v Board* (1954) ended lawful segregation in schools. *Gideon v Wainwright* (1963) guaranteed a lawyer for poor defendants. *Miranda v Arizona* (1966) gave us "you have the right to remain silent". *Obergefell* (2015) used the 14th Amendment for same-sex marriage. *Trump v Barbara* (2026) upheld birthright citizenship by six to three.
+
+**Congress** matters too. The Civil Rights Act 1964 and the Voting Rights Act 1965 did more in practice for Black Americans than any court.
+
+How **effective** is it all? *Strengths*: rights are entrenched, everybody knows them, courts can strike down violations, and pressure groups like the American Civil Liberties Union can go to court. *Weaknesses*: a right is worth only what the current Court says it's worth. What *Roe* gave, *Dobbs* took away. The 14th Amendment was in force throughout nearly ninety years of segregation. In wartime rights have been shelved: 120,000 people of Japanese descent, most of them American citizens, were imprisoned in the 1940s, and the Court allowed it.
+
+The lesson is worth remembering when you compare with Britain. **Entrenchment protects the words. It doesn't protect the meaning.** For that you need independent judges, active citizens and politicians who accept defeat.
+
+> Use the gap between 1868 and 1954. The same words permitted segregation and then forbade it.
+? What does the 14th Amendment guarantee? :: Citizenship by birth, due process and equal protection of the laws.
+? Why is entrenchment not enough? :: Judges can reinterpret rights, and they can be ignored when there's no will to enforce them.
+
+# Race, civil rights and equality | E 4.5 | A 3.2.1.8
+
+You can't understand American politics without race. It shaped the Constitution, caused the Civil War, created the modern party system, and it's in the courts as you read this.
+
+**The campaign.** After the end of slavery, southern states built a system of segregation known as **Jim Crow**, which the Court approved in *Plessy v Ferguson* (1896) as "separate but equal". The modern **civil rights movement** attacked it on several fronts. The **NAACP** used the courts and won *Brown* in 1954. **Martin Luther King** used non-violent direct action: the Montgomery bus boycott of 1955, Birmingham and the March on Washington in 1963, and Selma in 1965. Television carried the brutality of the response into every living room. The results were the **Civil Rights Act 1964** and the **Voting Rights Act 1965**. More recently **Black Lives Matter**, founded in 2013, organised some of the largest protests in American history after the murder of George Floyd in 2020. It changed debate more than it changed federal law.
+
+**Voting rights.** The 1965 Act was the most effective civil rights law ever passed. Black registration in Mississippi rose from under 7% to about 60% within a few years. It has since been cut back. *Shelby County v Holder* (2013) ended the rule that certain states needed federal approval for changes to their election laws. *Louisiana v Callais* (April 2026) made challenges to racially unfair maps much harder. Justice Kagan wrote in dissent that the main remaining part of the Act was now all but a dead letter. Disputes continue over voter ID, purges of the electoral roll and felons' voting rights.
+
+**Affirmative action.** This means giving an advantage to groups who have suffered discrimination. *Bakke* (1978) banned quotas but allowed race as one factor, and *Grutter* (2003) agreed. *Students for Fair Admissions* (2023) ended it in university admissions. **For**: past discrimination leaves present disadvantage, and diversity benefits everybody. **Against**: it treats people as members of groups, can cast doubt on real achievement, and may help the better-off within minorities most. Chief Justice Roberts wrote that eliminating racial discrimination means eliminating all of it.
+
+**Representation.** The first Black president in 2009, and the first Black, Asian American and female vice president in 2021. Congress is the most diverse ever. Yet the median white household has several times the wealth of the median Black household, and Black Americans are imprisoned at far higher rates.
+
+**Legal equality** has been largely won. **Equality of outcome** hasn't. Much of today's argument is about whether the state still has a duty to close that gap, or whether noticing race is now itself the problem.
+
+> Name the disagreement: "colour-blind" versus "race-conscious" readings of equal protection. It explains nearly every recent case.
+? What did Shelby County v Holder do? :: It ended the requirement for some states to get federal approval for election law changes.
+? What ended race-based university admissions? :: Students for Fair Admissions v Harvard, 2023.
+
+@@ us-elections
+
+# How America chooses a president | E 5.1.1 | A 3.2.1.5
+
+Choosing a British prime minister may take six weeks, or sometimes a few hours. Choosing an American president takes two years and costs billions. Let's walk through it.
+
+**The invisible primary.** The year before voting, candidates raise money, build organisations, chase endorsements and debate on television. Many drop out before a single vote has been cast.
+
+**Primaries and caucuses.** From January or February of election year the states vote on who should be each party's nominee. A **primary** is an ordinary secret ballot. A **caucus** is a local meeting. Some primaries are **open** to any voter and others are **closed** to registered party supporters. Early states attract huge attention. On **Super Tuesday** around fifteen vote together. *Strengths*: ordinary people choose, and outsiders such as Obama and Trump can win. *Weaknesses*: turnout is low, often under 30%, those who vote are more extreme than most, and it's expensive and exhausting.
+
+**National conventions** in the summer formally confirm the nominee, adopt a platform and unite the party. They're mostly theatre. But in 2024 Joe Biden withdrew in July after a disastrous debate, and Kamala Harris became the Democratic nominee without having won a primary, a reminder that parties can still take charge in an emergency.
+
+**The general election** campaign runs from September to the first Tuesday after the first Monday in November. Candidates concentrate on a handful of **swing states**. In 2024 there were seven: Pennsylvania, Georgia, North Carolina, Michigan, Wisconsin, Arizona and Nevada. Trump won all seven.
+
+**The Electoral College** then decides. There are 538 votes, and 270 are needed. In 2024 Trump won by 312 to 226, with 49.8% of the popular vote to Harris's 48.3%.
+
+What wins elections? **The state of the economy**, party loyalty, the candidate, money, media, events and organisation. Being the **incumbent** used to be a great advantage: name recognition, the prestige of the office, and money. It's worth less now. Trump lost in 2020, and in 2024 voters punished the party in office for inflation, as they did in Britain in the same year.
+
+> Learn one campaign in detail. For 2024: inflation and immigration as the key issues, Biden's late withdrawal, and Republican gains among Hispanic and younger men.
+? What is the invisible primary? :: The period before any voting, when candidates raise money and support.
+? What was the Electoral College result in 2024? :: Trump 312, Harris 226.
+
+# The Electoral College debate | E 5.4 | A 3.2.1.5
+
+Imagine an exam where you score more marks than anybody else and come second. That has happened to five presidential candidates, most recently **Al Gore** in 2000 and **Hillary Clinton** in 2016, who won almost 2.9 million more votes than Donald Trump.
+
+First the mechanism. Each state has as many electors as it has members of Congress: representatives plus two senators. California has 54 and Wyoming has 3. Forty-eight states give all their electors to the winner. Maine and Nebraska split theirs by district. The electors then meet in December. Many states punish **faithless electors** who vote against the result, and the Supreme Court approved that in 2020.
+
+**Why keep it?** It protects **federalism**, making candidates win across regions instead of piling up votes in big cities. It usually gives a **clear result**: Obama's 51% in 2012 became 332 electoral votes. It contains disputes, because a close result needs recounting in one or two states, not in all fifty. It supports a stable two-party system. It has worked for over two centuries.
+
+**Why abolish it?** The loser can win. **Small states** are over-represented: a vote in Wyoming carries more than three times the weight of one in California. **Swing states** get nearly all the attention, and about forty states are ignored. Turnout suffers where the result is certain. **Third parties** are crushed: Ross Perot won 19% of the vote in 1992 and not a single elector. And 2020 to 2021 showed that the gap between November and January can be exploited, which is why Congress tightened the rules with the Electoral Count Reform Act of 2022.
+
+**What could replace it?** A **national popular vote** would be simple, but it needs an amendment that small and swing states would block. **Proportional** allocation in each state would be fairer, but it would often leave nobody with 270. The **National Popular Vote Interstate Compact** is the clever one: states agree to give their electors to the national winner, and it takes effect once they total 270. States with 209 votes had signed by 2024.
+
+Notice that opinion follows interest. Republicans have twice this century benefited from the system and tend to defend it. When Trump won the popular vote in 2024, the argument quietened. If a Democrat ever won with fewer votes, you might be surprised how quickly the sides would change.
+
+> State your test: should elections reflect *people* or *states*? The Electoral College fails the first and passes the second.
+? How are electors shared out between states? :: Each state gets its number of House members plus two for its senators.
+? What is the National Popular Vote Interstate Compact? :: An agreement between states to give their electors to the national popular vote winner once they hold 270 votes.
+
+# Money and elections | E 5.1.2 | A 3.2.1.5
+
+"There are two things that are important in politics", said the Republican organiser Mark Hanna in the 1890s. "The first is money and I can't remember what the second one is." The 2024 federal elections cost around $15 billion.
+
+The law has tried and failed to control this. The **Federal Election Campaign Act** of the 1970s limited donations and spending after Watergate. In ***Buckley v Valeo* (1976)** the Court ruled that spending money on politics is a form of **free speech**. Donations could be limited, but not what candidates spend. The **Bipartisan Campaign Reform Act 2002**, called McCain-Feingold, banned unlimited **soft money** given to parties. Then ***Citizens United v FEC* (2010)** opened the gates: corporations and unions may spend as much as they like, so long as they act independently of a candidate. *McCutcheon v FEC* (2014) removed the cap on the total one person can give to all candidates. In *NRSC v FEC* (June 2026) the Court went further, ending by six to three the limits on what parties may spend in coordination with their own candidates.
+
+The result is an alphabet of money. A **PAC** can give limited sums directly to candidates. A **Super PAC** can raise and spend without limit but may not coordinate with a campaign, a rule that is widely mocked. **501(c)(4)** groups can hide their donors, which is why we speak of **dark money**. In 2024 Elon Musk alone spent more than $250 million helping Donald Trump, and soon afterwards was running a government efficiency project.
+
+Does money buy victory? Less neatly than you'd think. In 2016 Clinton outspent Trump heavily and lost. In 2024 Harris raised more and lost. In 2020 Michael Bloomberg spent about a billion dollars and won American Samoa. Money often follows likely winners instead of creating them. It matters most in primaries and in little-known local contests, where a name has to be made.
+
+What it does buy is **access** and **attention**. Members of Congress spend hours every day asking for donations. Whom do you suppose they ring back?
+
+Reform is blocked by law, because the Court says that money is speech, and by self-interest, because the people who would have to vote for it won under the present rules. Options include **public financing**, matching small donations, and full **disclosure** of donors. Presidential public funding exists, but since Obama turned it down in 2008 no major candidate has wanted its limits.
+
+> "Money buys access, not necessarily elections" is a balanced thesis with evidence on each side.
+? What did Buckley v Valeo decide? :: Political spending is protected speech, so candidates' spending can't be limited, though donations can.
+? What's the difference between a PAC and a Super PAC? :: PACs give limited sums to candidates. Super PACs spend unlimited amounts but can't coordinate with them.
+
+# The Democrats and the Republicans | E 5.2.1 | A 3.2.1.6
+
+A visitor in 1960 might have struggled to tell these parties apart. Each had liberals and conservatives. Not any more. Here's where they stand, and how they became so different.
+
+The **realignment** started with civil rights. When Lyndon Johnson signed the Civil Rights Act in 1964, he is said to have remarked that Democrats had lost the South for a generation. It was longer. White southern voters moved to the Republicans, helped by Nixon's "southern strategy" and Reagan's appeal to religious conservatives. Liberals in the north-east moved the other way. The parties **sorted** themselves by ideology.
+
+**On social and moral issues.** Democrats generally support abortion rights, LGBT rights, stricter gun control and action on racial inequality. On crime they stress rehabilitation and police reform, though they retreated from "defund the police" slogans that cost them votes. Republicans generally oppose abortion, defend gun ownership, stress religious liberty and support tougher policing and the death penalty.
+
+**On the economy.** Democrats back government intervention, higher taxes on the rich, regulation and trade unions. Republicans traditionally favour low taxes, deregulation and free trade. Trump has broken with the last of these by putting **tariffs** at the centre of policy.
+
+**On welfare.** Democrats defend and extend the Affordable Care Act, Medicaid and food support. Republicans want to cut spending and add work requirements, as in the 2025 One Big Beautiful Bill Act, but Trump has avoided attacking social security and Medicare, because older voters depend on them.
+
+**On immigration.** Republicans want strict enforcement, mass deportation and a secure border. Democrats favour a legal route for long-settled people, although many now accept that the public wants a firmer border than Biden provided.
+
+How **polarised** are they? Among politicians, extremely. Among voters it's more complicated. Many Americans hold moderate or mixed views but dislike the *other side* intensely. That's called **affective polarisation**. It means voting less *for* your party than *against* the enemy.
+
+> Trump has turned the Republicans from a party of free trade and global leadership into one of tariffs and "America First". That's a change of ideology, not only of style.
+? What is affective polarisation? :: Growing dislike of the other party, whatever people's actual policy views.
+? What began the realignment of the South? :: Democratic support for civil rights in the 1960s.
+
+# Factions inside the parties | E 5.2.2 | A 3.2.1.6
+
+With only two big parties for 340 million people, much of the real argument takes place *inside* them.
+
+**Democrats.** *Progressives*, such as Bernie Sanders and Alexandria Ocasio-Cortez, want Medicare for All, wealth taxes and rapid action on climate. New York elected a democratic socialist, Zohran Mamdani, as mayor in November 2025. *Moderates*, or centrists, are strongest in competitive districts. They stress affordability, public safety and working with business. In the same month, moderate Democrats won the governorships of Virginia and New Jersey. The old conservative wing, the *Blue Dogs*, has nearly vanished. After losing in 2024 the party argued fiercely over whether it had gone too far left on culture or not far enough on the cost of living. Its victories in 2026 let both sides claim to have been right.
+
+**Republicans.** The *MAGA* movement is dominant: nationalist, against immigration, suspicious of free trade and foreign wars, and loyal to Trump personally. *Social conservatives*, including many evangelical Christians, care most about abortion, religion and the family. *Fiscal conservatives* and libertarians care about spending and small government. Senator Rand Paul and Representative Thomas Massie have voted against Trump's own bills on those grounds. *Moderates* such as Susan Collins survive in small numbers. The *Freedom Caucus* in the House uses its votes to pull leaders to the right.
+
+Are the parties **united or divided**? In Congress they vote together more than at any time in a century. That unity rests partly on hatred of the opposition and partly on fear of primaries. Beneath it, there are serious disagreements. Republicans split over Ukraine, over the release of the Epstein files and over military action abroad. Democrats split over Israel and Gaza, over crime and over whether to back down during the 2025 shutdown, when a small group of their senators voted with Republicans to end it.
+
+An important question for the next few years: how much of the Republican coalition belongs to the **party** and how much to **Trump**? He can't be elected again, and rivals for 2028 are already gathering. When a movement is built round one person, succession is its hardest test.
+
+> Factions vary by *issue*. Someone can be a moderate on the economy and a radical on culture, so say which issue you mean.
+? Who are the main Democratic factions? :: Progressives and moderates, with the conservative Blue Dogs now very small.
+? Which group in the House pulls Republicans to the right? :: The House Freedom Caucus.
+
+# Who votes for whom? | E 5.2.3 | A 3.2.1.5
+
+In 1932 Franklin Roosevelt assembled the **New Deal coalition** of workers, southerners, Black voters, Catholics and Jews. It dominated for a generation. Political scientists call an election that reshapes loyalties like that a **realigning election**. Are we living through another? Take 2024 as your case study.
+
+**Race.** Black voters remain strongly Democratic, over 80% for Harris, though less so than before, especially among men. **Hispanic** voters shifted dramatically: Trump won around 46%, a record for a modern Republican. White voters as a whole have voted Republican in every presidential election since 1964. The idea that growing diversity would guarantee Democratic victories has been badly shaken.
+
+**Education** is now the deepest divide. Voters with a college degree lean Democratic and those without lean Republican, in nearly every group. A party once built on factory workers now does best among graduates, while the party of the country club speaks for the assembly line.
+
+**Religion.** White evangelical Christians voted about 80% for Trump. People with no religion, Jewish voters and Black Protestants lean Democratic. Catholics swing.
+
+**Gender.** Women have favoured Democrats in every presidential election since 1980, and men lean Republican. The **gender gap** in 2024 was about ten points or a little more. Among young people the gap between men and women was particularly wide.
+
+**Age.** Younger voters lean Democratic, but by less in 2024 than in 2020.
+
+**Place.** Cities are blue and the countryside is red, with the suburbs deciding the result.
+
+Then came November 2026. Democrats took both houses with a double-digit lead in the national House vote, on a turnout of just under 49%. Some of 2024's movement was therefore a **protest** against prices and not a permanent change of heart. **Midterm** electorates are also smaller and angrier with whoever is in power.
+
+So, realignment or not? The **educational** realignment looks real and lasting, and mirrors what's happened in Britain and France. The **racial** one is unproven. Beware of anyone who declares a new era after a single election.
+
+> Always distinguish between *lasting* change (education) and *temporary* change (2024's anger over inflation). That's how you turn data into analysis.
+? What is now the sharpest social divide in US voting? :: Education, meaning whether someone has a college degree.
+? What is a realigning election? :: One that produces a lasting change in which groups support which party.
+
+# Why only two parties? Third parties, incumbency and turnout | E 5.1.1 | A 3.2.1.6
+
+Every four years somebody announces that this will be the year of a third party. It never is.
+
+**Why two parties dominate.** The electoral system is **winner takes all**, so a party with 15% everywhere wins nothing anywhere. The **Electoral College** multiplies that effect. **Ballot access** rules differ by state and demand thousands of signatures. **Money** and **media** follow likely winners. Debates usually require 15% in the polls. And the big parties are **broad tents** which absorb new ideas: Populists in the 1890s, environmentalists in the 1970s, the Tea Party after 2009.
+
+Third parties still matter as **spoilers** and **signals**. In 2000 Ralph Nader won 97,000 votes in Florida, a state decided by 537. In 1992 Ross Perot's 19% pushed the deficit up the agenda. In 2024 Robert F. Kennedy Jr gave up his independent run, endorsed Trump and became health secretary.
+
+**Incumbency.** In Congress it's a huge advantage. Over 90% of House members who seek re-election usually win. They have name recognition, staff, a record of helping people, easier fundraising and often a safe, drawn-to-order district. *Defenders* say experience is valuable. *Critics* say it makes elections meaningless and call for **term limits**, which the Court ruled in 1995 that states can't impose on Congress. Even so, 2026 showed that a strong enough wave can wash incumbents away.
+
+**Turnout.** Presidential elections reached about 66% in 2020, the highest in over a century, and around 64% in 2024. Midterms are lower: under half in 2026. Why don't more people vote? **Registration** is the individual's job, there are many elections, polling day is a Tuesday, many contests are foregone conclusions, and some states make it harder through ID laws or fewer polling places.
+
+**Direct democracy.** There's no national referendum. But about half the states allow **initiatives** or **propositions**, where citizens put laws to the vote. Since *Dobbs*, abortion rights have won most of the ballots held, even in conservative Kansas and Ohio. *For*: they get round politicians who won't act. *Against*: rich interests can pay to collect signatures, and complicated questions get reduced to slogans.
+
+> The spoiler effect is the perfect link between electoral systems and party systems, and works for UK comparisons with Reform UK too.
+? Why did Nader matter in 2000? :: He won far more votes in Florida than the 537 that separated Bush and Gore.
+? What is an initiative? :: A state-level vote on a law proposed by citizens.
+
+# Interest groups in the USA | E 5.3 | A 3.2.1.7
+
+"In no country in the world has the principle of association been more successfully used", wrote **Alexis de Tocqueville** after visiting America in the 1830s. Americans form a group for everything, and some of those groups are more powerful than either party.
+
+**Types.** *Single-interest* groups focus on one issue: the National Rifle Association, or Planned Parenthood. *Professional* groups protect their members: the American Medical Association, or the AFL-CIO, the union federation. *Policy* groups cover a broad field: the ACLU or the Sierra Club.
+
+**Methods.** The American system has many doors, called **access points**, and groups knock on all of them. In **Congress** they lobby members and write draft bills. Around $4 billion a year is spent on federal lobbying. In the **executive** they seek to influence regulations. In the **courts** they sponsor cases or submit ***amicus curiae*** briefs. The Alliance Defending Freedom helped to write the Mississippi law at the centre of *Dobbs*. In **elections** they give money, publish **scorecards** and run adverts. In the **states** they start again fifty times. And at the **grassroots**, they protest and organise.
+
+**Factors in success**: money, a large and active membership, expertise, public support, and a friendly government.
+
+Consider the **NRA**. For decades it was the most feared lobby in Washington, not mainly because of money but because its members *voted* on that single issue. After the murder of children at Sandy Hook in 2012, a modest bill on background checks had about 90% public support and still failed in the Senate. More recently the group has been weakened by a financial scandal and its leader's removal. Gun rights have gone on advancing, in the courts. The cause outgrew the organisation.
+
+**Iron triangles** describe the cosy relationship between an interest group, a congressional committee and a government agency, each giving the others what they want. Defence is the classic case. Add the **revolving door**, with former members of Congress becoming lobbyists.
+
+**Good or bad for democracy?** *Pluralists* say that groups let citizens take part, provide expertise, and balance one another. *Critics* say that the scales are tilted. In 2014 Martin Gilens and Benjamin Page found that the preferences of economic elites and organised business had much more effect on policy than those of average citizens. The political scientist Schattschneider put it unforgettably in 1960: the flaw in the pluralist heaven is that the heavenly chorus sings with a strong upper-class accent.
+
+> Study one group thoroughly, with a win, a loss and an explanation. The NRA is excellent because its story has turned.
+? What are access points? :: Places in the political system where groups can exert influence, such as Congress, the courts and the states.
+? What is an iron triangle? :: A close, mutually helpful link between an interest group, a congressional committee and an agency.
+
+@@ comparative
+
+# Three ways to explain a difference | E 6.1 | A 3.2.2
+
+You've studied two countries. Now the examiner asks *why* they differ. To answer, you need tools, and there are three. The biggest mistake students make is to add the names at the end like a sticker. Use them from the first sentence.
+
+**The structural approach** says that outcomes are caused by **institutions and rules**. Politicians behave as they do because of the framework around them. Why can't a US president get his budget through as easily as a British prime minister? Because the Constitution separates the executive from the legislature. Change the structure and the behaviour would change. *Look for*: constitutions, laws, electoral systems, procedures.
+
+**The rational approach** says that outcomes are caused by **individuals pursuing their own interests**. People calculate. Why do US members of Congress defy a president of their own party? Because their re-election depends on their own voters and donors. Why did Conservative MPs remove Boris Johnson? Because they feared for their seats. *Look for*: self-interest, incentives, strategy.
+
+**The cultural approach** says that outcomes are caused by **shared ideas, values and history**. Groups behave as they do because of what they believe is normal. Why does America resist gun control? Partly because guns are bound up with a story about frontier, liberty and distrust of government. Why does Britain accept an unwritten constitution? Because of a long tradition of gradual change and trust in convention. *Look for*: values, traditions, ideology, expectations.
+
+Try all three on one question. Why is party discipline stronger in the UK? *Structural*: a government falls if it loses the Commons, so unity is a condition of survival. *Rational*: MPs want promotion, which the party leader controls. *Cultural*: British voters expect to choose a party, while Americans expect their representative to be independent.
+
+Which is right? Usually all of them, but not equally. The best answers rank them for the particular case. And they overlap: a structure creates incentives (rational) and over time breeds habits (cultural). The US Constitution is a structure that was itself the product of a culture suspicious of power.
+
+> In Edexcel's 12-mark theory question, begin each paragraph with the theory: "Structurally, the difference comes from..." Then give evidence for both countries.
+? Which approach explains behaviour through self-interest? :: The rational approach.
+? Which approach would explain attitudes to guns? :: The cultural approach, although the Second Amendment is also structural.
+
+# Comparing constitutions | E 6.2.1 | A 3.2.2.1
+
+Put the two side by side. One is a document you can hold in your hand. The other is more like a language: nobody designed it, everybody uses it, and its rules changed while you weren't looking.
+
+**Nature.** The US Constitution is codified, entrenched and judiciable. The UK's is uncodified, unentrenched and not enforceable against Parliament. *Similarity*: both contain unwritten parts. American politics relies on conventions too, such as the president's cabinet and the expectation, broken only by Franklin Roosevelt, that presidents would serve no more than two terms, which was only written down in 1951.
+
+**Sources.** The US has one supreme source, plus the Court's interpretations. The UK has five, with statute on top.
+
+**Separation of powers.** The US separates its branches by personnel, election and function. The UK fuses the executive with the legislature. *Similarity*: both now have independent supreme courts, since 2009 in the UK's case.
+
+**Checks and balances.** In the US they're formal, numerous and written into the design. In the UK they're weaker and depend on circumstances: a small majority, a rebellious party or an assertive House of Lords.
+
+**Federalism and devolution.** American states hold power by constitutional right. Scotland's Parliament holds it by Act of Parliament. Yet Scotland's role in health and education is as extensive as many a state's. And the UK's arrangement is **asymmetric**, while American states are all legally equal.
+
+**Flexibility.** The UK joined and left the EU, created three legislatures and abolished its hereditary legislators with ordinary Acts. The US hasn't been able to agree on an amendment for over half a century.
+
+**Explain it.** *Structurally*, it's Article V versus parliamentary sovereignty. *Culturally*, the US was born in a revolution against power, so it wrote down limits. The UK has had no successful revolution since 1688, so it never had to start afresh. *Rationally*, those who benefit from rules defend them: British governments have no interest in entrenching limits on themselves, and small American states have no interest in giving up equal seats in the Senate.
+
+The culture difference may be the root. The American starts by asking "what may government *not* do?" The British tradition asks "who is in charge?"
+
+> For similarities, use *practice*: both rely on conventions, both have moved power to the executive, and both have strong sub-national government.
+? Which approach best explains why the UK never codified? :: Cultural, because there was no revolution or break that forced a fresh start. Structural and rational factors also play a part.
+? What is the main legal difference between federalism and devolution? :: Federal powers are guaranteed by the constitution. Devolved powers can legally be taken back.
+
+# Comparing Congress and Parliament | E 6.2.3 | A 3.2.2.1
+
+If you wanted a legislature to *stop* things, you would choose Congress. If you wanted one to *get things done*, you'd choose Parliament. Neither is an insult.
+
+**Lawmaking.** Congress writes its own laws. Presidents propose and Congress disposes. In Parliament the government writes nearly everything, and most bills pass. Congress is therefore the more *powerful* legislature and Parliament the more *productive* one.
+
+**Scrutiny and control.** *Congress*: subpoenas, the power of the purse, confirmation of appointments, impeachment, and large professional staffs. *Parliament*: weekly questions to the prime minister, select committees and, above all, the power to dismiss a government in one vote. No president has ever been removed by conviction. Several prime ministers have been forced out by their MPs. So, which has more control over its executive? Congress controls *policy* better. Parliament controls *survival* better.
+
+**The two houses.** The Senate and House are nearly equal in lawmaking, and the Senate has extra powers. The Commons is clearly superior to the Lords. **Bicameralism** is therefore balanced in one country and lopsided in the other. The reason is legitimacy: senators have been directly elected since 1913.
+
+**Representation.** Both under-represent women, minorities and working people, though both have improved. Members of Congress serve about 760,000 people each. An MP serves around 100,000 or a little more, which allows closer contact. Both are elected by a plurality system that punishes small parties.
+
+**Party.** Discipline has been traditionally stronger in Parliament. That gap is closing: Congress has become more partisan and MPs more rebellious.
+
+**Explain it.** *Structural*: separation of powers makes Congress independent of the president, since its members don't need him to stay in office. Fusion makes MPs dependent on their government, and the government on them. *Rational*: an ambitious MP seeks promotion to minister and stays loyal, while an ambitious member of Congress builds a personal brand. *Cultural*: Americans expect legislators to fight for their district, and the British expect a government to carry out its manifesto.
+
+> The policy/survival distinction is a gift. It lets you say each is stronger without contradicting yourself.
+? Why are the two houses more equal in the USA? :: Both are elected and the Constitution gives them equal power over laws. The Lords is unelected and can be overruled.
+? Which approach explains US members' independence from the president best? :: The structural approach, through separate elections and the separation of powers.
+
+# Comparing presidents and prime ministers | E 6.2.5 | A 3.2.2.2
+
+Who is more powerful? Students usually answer "the president", thinking of aircraft carriers. Look more closely.
+
+**Roles.** The president is head of state and head of government. The prime minister is only head of government, with the King as head of state. The president has the greater dignity and a direct national vote. A prime minister is chosen as leader of a party. Only two of the seven who held office between June 2016 and July 2026, Cameron and Starmer, first reached it through a general election. The other five took over midway.
+
+**At home.** With a majority, the prime minister is *stronger*. They control the agenda of the Commons and pass most of what they want. Presidents often can't get their main bills through a Congress run by their opponents, or sometimes even by their friends. That's why they turn to executive orders.
+
+**Abroad.** The president is stronger, by an enormous margin in military and economic weight, and in freedom to act. Prime ministers have the prerogative power to deploy troops, but since Iraq most have felt that they need at least the consent of the Commons for large operations.
+
+**Appointments.** Prime ministers can hire and fire the cabinet freely, but must choose from Parliament and manage rivals. Presidents can choose anybody, subject to the Senate, and their cabinet can't threaten them.
+
+**Accountability.** The prime minister faces questions every week. The president can avoid hostile questions for months. A prime minister can lose their job in days, as Truss did. A president has four secure years unless two thirds of the Senate agree to convict.
+
+**Explain it.** *Structural*: fused versus separated powers, and fixed terms versus dependence on confidence. *Rational*: MPs remove leaders who threaten their seats. Members of Congress can't, so they distance themselves instead. *Cultural*: Americans invest hope in one person, on the model of Washington, Lincoln and Roosevelt. The British traditionally see their leader as first among equals, though that's fading.
+
+So you might conclude that a prime minister is like a powerful car with no seatbelt. The president has a slower engine, more brakes and an ejector seat that has never worked.
+
+> Judge by *arena* (home, abroad) and by *security* of tenure. "The president is more secure but often less effective at home" is a strong thesis.
+? Who usually has more power over domestic legislation? :: A prime minister with a majority.
+? Why is a president more secure in office? :: Fixed terms, and removal needs two thirds of the Senate to convict.
+
+# Comparing supreme courts and rights | E 6.2.7 | A 3.2.2.3
+
+Both courts sit at the top of their systems, wear black in public and claim to stand above politics. They are really very different animals.
+
+**Basis of power.** The US Court can strike down any law as unconstitutional, a power it claimed in 1803 and which rests on an entrenched document. The UK Court rests on an ordinary Act of 2005 that Parliament could repeal. It can quash the actions of ministers, and Acts of the devolved parliaments, and it can declare Westminster Acts incompatible with human rights. It can't strike them down.
+
+**Appointments.** Presidents nominate and the Senate votes, on party lines. In the UK an independent commission chooses. US justices serve for life. UK justices retire at 75.
+
+**Independence.** Both have secure pay and tenure. The American Court is more *independent in law* and less *trusted as neutral*. The UK's is more vulnerable in theory and less partisan in practice.
+
+**Impact.** The US Court has transformed policy on segregation, abortion, guns and marriage. The UK Court has shaped the *process* of government, as in the *Miller* cases, more than social policy.
+
+**Protection of rights.** *USA*: entrenched, judiciable and known to all. But rights can be reinterpreted, as with *Roe* and *Dobbs*, and party politics gets in the way. *UK*: the Human Rights Act and Equality Act are broad and modern, covering things the US text never mentions. But they are unentrenched. Same-sex marriage arrived by an Act of Parliament in 2013 and by a five to four judicial ruling in 2015. Which is safer? The British one could be repealed by a simple majority. The American one could be overturned by five judges. That's a question to think about, not to answer quickly.
+
+**Interest groups.** American groups use the courts more, because the courts can deliver more. Liberty and others do bring cases in the UK, with narrower results.
+
+**Explain it.** *Structural*: a sovereign constitution versus a sovereign Parliament. *Cultural*: Americans see rights as belonging to them *against* government, while the British have seen them as growing from tradition and law. *Rational*: US politicians fight over appointments because the prize is so great. British politicians don't, because it isn't.
+
+> Same-sex marriage, 2013 and 2015, is the neatest comparison in the course: same outcome, different institution, different kind of security.
+? What can the US Supreme Court do that the UK's can't? :: Strike down laws passed by the national legislature.
+? Why are UK appointments less political? :: The Court has less power over policy, and an independent commission makes the choice.
+
+# Comparing parties, elections and pressure groups | E 6.2.9 | A 3.2.2.4
+
+**Party systems.** The US is a two-party system in every sense. In November 2026 every one of the 435 House seats went to a Democrat or a Republican. The UK uses the same basic voting method, yet has a multi-party vote, with nationalist parties and with Reform UK, the Liberal Democrats and the Greens all winning seats. So structure can't be the whole explanation. *Culture*, including national identity in Scotland, Wales and Northern Ireland, has to come in. So must *money*, *primaries* and the size of the country: in the US, rebels fight inside the big parties, whereas in the UK they leave and start new ones. Trump took over the Republicans. Farage built a rival to the Conservatives.
+
+**Unity.** Both countries' parties have factions. British parties have had stronger discipline, because the leader controls promotion and can remove the whip. American leaders can't stop anybody from standing in a primary.
+
+**Policy profiles.** Labour and the Democrats sit on the centre-left, the Conservatives and Republicans on the right. But the whole American spectrum is further right on health, guns, religion and the death penalty. No serious British party has proposed scrapping free healthcare as a principle. No Republican leader would accept it.
+
+**Money.** American elections cost billions, with unlimited independent spending protected as free speech. In the UK there are limits on what parties spend, paid political advertising on television is banned, and each party gets free broadcasts. The 2024 US elections cost around $15 billion. In the UK the national limit for a party contesting every seat was about £34 million. *Structural* explanation: the First Amendment. *Cultural*: attitudes to wealth and state regulation.
+
+**Pressure groups.** America offers more **access points**, so there are more groups, doing more kinds of thing. British groups focus on Whitehall, because that's where the power is. Pluralism is stronger in the US on paper. The danger of elitism may be too.
+
+**Representation and participation.** Turnout has usually been similar in recent presidential and UK general elections, at around 60 to 66%. Both countries have falling trust, sharp divisions by age and education, and electoral systems that reward geography more than numbers.
+
+That leads to a good closing thought. The two countries began with very different designs. In the past ten years they've had surprisingly similar politics: populist insurgencies, educational divides, anger over living costs and migration, and leaders who lose support very quickly. **Structures differ, but voters are converging.**
+
+> For why the UK has more parties despite FPTP, use culture (national identities) and rational choice (new parties can win locally), and use structure to explain why the US has fewer.
+? How did populist leaders take different routes in the two countries? :: Trump captured an existing party through primaries. Farage built parties outside the Conservatives.
+? Why do US pressure groups use the courts more? :: US courts can strike down laws, so a legal victory brings much more.

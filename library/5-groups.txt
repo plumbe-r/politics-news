@@ -1,0 +1,93 @@
+@@ groups-uk | UK pressure groups | uk-democracy
+Case studies with a win, a loss and a lesson.
+
+# British Medical Association | Insider, sectional
+Represents doctors, and is consulted constantly by government. **Win**: pushed for the ban on smoking in enclosed public places, in force across England from 2007. **Loss**: long strikes over pay in the 2020s brought increases but strained public support.
+> Expertise gives access. Striking spends goodwill.
+
+# National Farmers' Union | Insider, sectional
+Has close links with the environment department. **Win**: decades of influence over farm subsidies. **Loss**: failed to stop changes to inheritance tax on farms announced in 2024, although huge tractor protests in Westminster helped to win some softening of the plan.
+> Even an insider has to go outside when the Treasury wants money.
+
+# Liberty | Promotional, uses the courts
+Founded in 1934 to defend civil liberties. **Win**: a 2024 ruling that ministers had unlawfully lowered the threshold for restricting protests. **Loss**: couldn't stop the Police Act 2022 or the Public Order Act 2023.
+> Courts can stop ministers. They can't stop Parliament.
+
+# Just Stop Oil | Outsider, promotional
+Blocked roads, interrupted sport and threw soup at the glass over a Van Gogh. **Win**: enormous publicity, and Labour's policy of no new oil and gas licences matched its central demand. **Loss**: long prison sentences, tougher laws and hostile public opinion. It ended direct action in 2025.
+> Was the policy change caused by the protests or in spite of them? A question worth a paragraph.
+
+# Marcus Rashford's campaign | Individual with public support
+In 2020 the footballer called for free school meals during the holidays. The government gave way twice in a few months.
+> Celebrity, a simple demand and perfect timing can beat money.
+
+# Campaign for Nuclear Disarmament | Outsider, promotional
+Has marched since 1958 and drew hundreds of thousands in the 1980s. It has never persuaded a government to give up nuclear weapons.
+> Size isn't enough when both main parties are against you.
+
+# Stop the War Coalition | Outsider, promotional
+Organised the march of February 2003 against the invasion of Iraq, probably the largest in British history. Estimates run from 750,000 people to well over a million. Britain invaded the next month.
+> The best example of public participation being ignored.
+
+# Snowdrop Campaign | Outsider that won
+After sixteen children and their teacher were killed at Dunblane in 1996, bereaved parents and local people collected 700,000 signatures. Private ownership of handguns was banned within two years.
+> Public emotion, moral authority and an election. Compare it with Sandy Hook.
+
+# Gurkha Justice Campaign | Celebrity and Parliament
+Joanna Lumley and Gurkha veterans won the right to settle in Britain in 2009, after the government lost a vote in the Commons.
+> Media skill combined with a weak government.
+
+# Trades Union Congress | Sectional, linked to a party
+Speaks for more than 5 million union members. **Win**: the Employment Rights Act 2025, passed by a Labour government. **Loss**: shut out for most of 1979 to 1997 and 2010 to 2024.
+> Influence depends on who is in Downing Street.
+
+# Taxpayers' Alliance | Think tank and campaign group
+Campaigns for lower taxes and spending, and provides the press with a steady supply of stories about waste.
+> Influence through the media, and arguments about secret donors.
+
+# Extinction Rebellion | Outsider, promotional
+Shut down parts of central London in April 2019. **Win**: Parliament declared a climate emergency weeks later, and the 2050 net zero target became law that June. **Loss**: the police were given new powers. It said in 2023 that it would move away from public disruption.
+> Can change the agenda quickly. Can't control what happens next.
+
+@@ groups-us | US interest groups | us-elections
+Methods, money and results.
+
+# National Rifle Association | Single-interest
+Grades members of Congress from A to F and gets its members to vote. **Win**: blocked background checks after Sandy Hook. **Loss**: a corruption case forced out its long-time leader in 2024, and Congress passed a modest gun safety law in 2022.
+> Votes matter more than cash. The cause has outlived the group's best days.
+
+# American Civil Liberties Union | Policy, uses the courts
+Takes part in more Supreme Court cases than almost any other private group. **Win**: led the case against the birthright citizenship order in 2026. **Loss**: many defeats before a conservative Court.
+> The courts as an access point.
+
+# Planned Parenthood | Single-interest and service provider
+Provides healthcare and campaigns for abortion rights. **Loss**: *Dobbs* in 2022. **Win**: ballot measures protecting abortion in Ohio, Michigan and other states since.
+> When Washington closes, go to the states.
+
+# Alliance Defending Freedom | Policy, uses the courts
+A conservative Christian legal group that helped to draft the Mississippi law in *Dobbs* and has won a string of cases on religious freedom.
+> Long-term strategy, choosing the right case for the right Court.
+
+# Federalist Society | Policy network
+Doesn't lobby or bring cases. It connects conservative lawyers, and its members have filled Republican shortlists for the Supreme Court.
+> Influence over *people* may matter more than influence over laws.
+
+# American Israel Public Affairs Committee | Policy
+Lobbies for close relations between the United States and Israel. Since 2022 it has spent heavily in Democratic primaries through a Super PAC and helped to defeat some of Israel's critics.
+> Shows how money works best in primaries. Handle with care: criticise methods with evidence, never by stereotype.
+
+# US Chamber of Commerce | Professional
+Represents business and is usually the largest single spender on lobbying. It broke with Trump over tariffs and immigration.
+> Elitism's favourite example, though it doesn't always win.
+
+# AFL-CIO | Professional
+A federation of unions with around 15 million members. **Win**: big investment laws under Biden with union conditions attached. **Loss**: only about 6% of private sector workers now belong to a union.
+> Declining membership means declining power.
+
+# AARP | Professional
+Speaks for Americans over 50, with around 38 million members.
+> Why neither party dares to cut social security: older people vote.
+
+# Black Lives Matter | Movement, not a single organisation
+**Win**: transformed debate about race and policing in 2020, and led to reforms in many cities and states. **Loss**: the George Floyd Justice in Policing Act stalled in the Senate.
+> Changing the conversation is easier than changing federal law.

@@ -1,0 +1,272 @@
+@@ uk-democracy
+E30 | the UK's representative democracy is in need of urgent reform | Judge it by legitimacy, participation and accountability, not by listing reforms.
+E30 | the case for extending direct democracy in the UK is stronger than the case against | Compare 1998 (detailed plan first) with 2016 (principle first).
+E30 | votes at 16 should be introduced for all UK elections | Use Scotland and Wales as evidence, and the bill now in Parliament.
+E30 | the most important factor in pressure group success is wealth | Test wealth against status, expertise and public support using two groups in depth.
+E30 | think tanks, lobbyists and corporations have more influence than pressure groups | Greensill and the 2022 mini-budget against a successful public campaign.
+E30 | collective rights should take priority over individual rights | Protest laws, Belmarsh and lockdown all work well.
+A9 | Explain and analyse three ways in which citizens can participate in politics between elections. | E-petitions, pressure groups and recall petitions each need a dated example.
+A9 | Explain and analyse three differences between insider and outsider pressure groups. | Compare access, methods and accountability.
+A9 | Explain and analyse three ways in which the franchise was extended between 1832 and 1969. | Choose Acts that show different themes: class, gender and age.
+A25 | Pressure groups do more to weaken democracy in the UK than to strengthen it. | Set pluralism against elitism on the same themes.
+A25 | There is no participation crisis in the UK, only a change in how people take part. | Define participation first.
+E30 | the franchise should be extended to sixteen and seventeen-year-olds in all elections | Use Scotland, Wales and the 2026 bill. Test maturity against consistency.
+E30 | corporations and lobbyists have more influence than ordinary citizens | Greensill and party donations against Rashford and e-petitions.
+A9 | Explain and analyse three methods used by pressure groups. | Lobbying, direct action and the courts, each with a named group and a result.
+
+@@ uk-parties
+E30 | the Conservative Party has abandoned one-nation conservatism | Judge economy, welfare and social policy separately.
+E30 | the Labour Party remains committed to its traditional values | Compare Attlee, Blair, Starmer and Burnham on ownership and redistribution.
+E30 | state funding would improve UK democracy | Ask whether a donation cap would solve the same problem.
+E30 | leadership is the most important factor in the success of a political party | Callaghan was more popular than Thatcher in 1979, and lost.
+E30 | the UK has become a multi-party democracy | Say which measure you're using: votes, seats, government or nations.
+E30 | minor parties can influence policy without winning power | UKIP and the 2016 referendum is your lead example.
+A9 | Explain and analyse three functions of political parties in the UK. | Representation, recruitment and forming governments all have clear examples.
+A9 | Explain and analyse three ways in which minor parties have an impact on UK politics. | Seats, policy and the balance of power.
+A25 | The main UK political parties are no longer divided by ideology. | Compare on the economy, welfare, immigration and the constitution.
+A25 | Parties do more harm than good to democracy in the UK. | Imagine Parliament without them.
+E30 | populism has changed UK party politics permanently | UKIP, Brexit and Reform UK. Is it one issue or a new divide?
+A9 | Explain and analyse three ways in which political parties are funded. | Donations, unions and Short money.
+
+@@ uk-electoral
+E30 | First Past the Post no longer delivers what its supporters claim | Test strong government, stability and keeping out small parties against results since 2010.
+E30 | the electoral systems used in devolved bodies are superior to First Past the Post | Compare FPTP with one devolved system in depth.
+E30 | electoral systems have a greater effect on the type of government than on voter choice | Use Duverger, then Scotland, Wales and Northern Ireland.
+E30 | the closed proportional list system gives too much power to parties | Use the Senedd election of May 2026.
+E30 | referendums should be used more often in the UK | Distinguish voting on a plan from voting on a principle.
+E30 | referendums have done more to divide the UK than to settle issues | 1998 settled an argument. 2014 and 2016 didn't.
+A9 | Explain and analyse three features of the Additional Member System. | Two votes, top-up seats and the local link.
+A9 | Explain and analyse three reasons why governments call referendums. | Legitimacy, party management and coalition deals.
+A9 | Explain and analyse three effects of First Past the Post on the party system. | Winner's bonus, wasted votes and safe seats.
+A25 | The case for replacing First Past the Post at Westminster is now overwhelming. | Decide what elections are for before you start.
+A25 | Referendums are incompatible with parliamentary sovereignty. | Legally advisory, politically binding.
+E30 | referendums weaken representative democracy | 1975, 2014 and 2016. Compare turnout with the quality of debate.
+E30 | devolved electoral systems have been more successful than First Past the Post | Pick a test, such as choice or stable government, and keep to it.
+A9 | Explain and analyse three effects of electoral systems on parties. | Two-party dominance, coalitions and the fate of small parties.
+
+@@ uk-voting
+E30 | social class no longer has a significant impact on voting behaviour | Dealignment since the 1970s, then education as the new divide.
+E30 | the outcome of general elections is decided before the campaign begins | 1997 and 2024 support this. 2017 challenges it.
+E30 | governing competence is the best explanation of general election results | 1979, 1997 and 2024 all fit valence.
+E30 | age and education are now the most important factors in voting behaviour | Say what each one explains, and what it doesn't.
+E30 | the media reflects public opinion instead of shaping it | Reinforcement against agenda setting.
+E30 | opinion polls should be banned in the run-up to elections | 2015 is the best case for a ban and 2024 for relaxed readers.
+A9 | Explain and analyse three factors that influenced the outcome of the 1997 general election. | Black Wednesday, New Labour and leadership.
+A9 | Explain and analyse three ways in which the media can influence elections. | Agenda setting, leaders' image and social media.
+A9 | Explain and analyse three social factors that affect voting behaviour. | Age, education and ethnicity, with figures.
+A25 | Leaders matter more than policies in deciding the outcome of UK general elections. | Use all three of your case study elections.
+A25 | The influence of the press on voters has been exaggerated. | Correlation isn't cause.
+E30 | social class is now irrelevant to voting behaviour | 1979 against 2019 and 2024. Education may be the new divide.
+E30 | election campaigns make little difference to results | 2017 is your best evidence against, and 1997 your best evidence for.
+A9 | Explain and analyse three factors that explain the result of one election you have studied. | Choose 1979, 1997 or 2024, and rank them.
+
+@@ uk-constitution
+E30 | the UK's constitutional reforms since 1997 have been incomplete and lopsided | Judge by democratisation, decentralisation, rights and modernisation.
+E30 | devolution has strengthened the Union | Set Welsh and Scottish support for the institutions against the rise of independence parties.
+E30 | the flexibility of the UK constitution is its greatest strength | The Fixed-term Parliaments Act works for both sides.
+E30 | conventions are no longer an effective part of the UK constitution | Sewel, Salisbury and votes on military action.
+E30 | English devolution should be taken much further | Metro mayors, turnout and money.
+E30 | the UK should introduce an entrenched bill of rights | Entrenchment protects the words, not the meaning.
+A9 | Explain and analyse three sources of the UK constitution. | Choose statute, conventions and common law, then rank them.
+A9 | Explain and analyse three ways in which the constitution has changed since 1997. | Devolution, the Human Rights Act and the Supreme Court.
+A25 | The UK is now a federal state in all but name. | Legal position against political reality.
+A25 | A codified constitution would weaken democracy in the UK. | Who gains power if judges can strike down laws?
+E30 | constitutional reform since 1997 has been piecemeal and incomplete | Lords reform and England are the obvious gaps.
+E30 | England should have its own parliament | Size is the central problem. Compare with mayors.
+A9 | Explain and analyse three powers of the Scottish Parliament. | Income tax bands, education and justice.
+
+@@ uk-parliament
+E30 | the House of Lords is a more effective check on government than the House of Commons | Independence against legitimacy.
+E30 | Prime Minister's Questions is of little value | Compare it with select committees and urgent questions.
+E30 | Parliament no longer performs its representative function well | Separate looking like the public from speaking for it.
+E30 | the legislative process is dominated by the executive | Start with statutory instruments.
+E30 | backbench MPs are more influential than they were twenty years ago | 2010 reforms, January 2019 and July 2025.
+E30 | the House of Lords should be replaced by an elected senate | Be exact: a commitment of December 2026, not yet law.
+A9 | Explain and analyse three ways in which Parliament can scrutinise the executive. | Question time, select committees and debates on opposition days.
+A9 | Explain and analyse three theories of representation. | Trustee, delegate and mandate, each with a vote as evidence.
+A9 | Explain and analyse three limits on the power of the House of Lords. | Parliament Acts, Salisbury Convention and money bills.
+A25 | Party discipline prevents Parliament from holding the government to account. | Weigh whips against the rebellions of 2019, 2022 and 2025.
+A25 | Select committees have transformed the effectiveness of Parliament. | They expose more than they compel.
+E30 | Prime Minister's Questions does more harm than good | Accountability in public against theatre.
+A9 | Explain and analyse three ways in which backbenchers can influence government. | Rebellion, private members' bills and urgent questions.
+E30 | the House of Lords is better at scrutiny than the House of Commons | Expertise and no majority, against legitimacy and the final say.
+
+@@ uk-executive
+E30 | the cabinet is no longer an important body | It rarely makes decisions but helps to decide who makes them.
+E30 | prime ministers are more powerful but less secure than in the past | The paradox explains Johnson, Truss and Starmer.
+E30 | collective ministerial responsibility is no longer respected | It reflects the PM's authority instead of creating it.
+E30 | the size of a government's majority is the main factor in a prime minister's power | Starmer had 174.
+E30 | ministers rarely take responsibility for the failures of their departments | Separate explaining from resigning.
+E30 | prime ministers are unable to control events | Thatcher and Blair each show both sides.
+A9 | Explain and analyse three powers of the prime minister. | Patronage, agenda control and the prerogative.
+A9 | Explain and analyse three factors a prime minister considers when choosing a cabinet. | Loyalty, ability and party balance.
+A9 | Explain and analyse three ways in which individual ministerial responsibility differs from collective responsibility. | Whom it covers, what it requires and what happens when it breaks.
+A25 | The UK has prime ministerial government, not cabinet government. | Use the core executive model to challenge both.
+A25 | The Iraq war and the poll tax show that prime ministers have too much power. | AQA's own suggested examples.
+E30 | the prime minister's most important power is patronage | Weigh it against setting the agenda and calling elections.
+A9 | Explain and analyse three limits on the power of the prime minister. | Party, cabinet and events.
+
+@@ uk-relations
+E30 | the UK Supreme Court is an effective check on the executive | Miller 2 against the Rwanda Act.
+E30 | the UK judiciary is both independent and neutral | Pressure and bias are different questions.
+E30 | the balance of power has shifted from the executive to Parliament | Control of laws against control of survival.
+E30 | leaving the EU has made little difference to the sovereignty of Parliament | Legal sovereignty against real power.
+E30 | sovereignty in the UK is now shared between several bodies | Ask each time: could Parliament take it back?
+E30 | judicial review allows judges to interfere in politics | Political effect isn't political motive.
+A9 | Explain and analyse three ways in which judicial independence is protected. | Tenure, pay and appointments.
+A9 | Explain and analyse three cases that show the influence of the Supreme Court. | Miller 1, Miller 2 and Rwanda.
+A9 | Explain and analyse three aims of the European Union. | Peace, the single market and closer union.
+A25 | The Supreme Court has become too powerful in the UK political system. | It can't strike down an Act.
+A25 | The executive in the UK is an elective dictatorship. | Test Hailsham against 2017 to 2019 and 2022 to 2026.
+E30 | the executive now dominates Parliament more than ever | Compare 2019 with 2020 to 2021 and 2024 to 2026.
+E30 | judges are the most effective check on the government | Miller and Rwanda, against backbenchers and the Lords.
+A9 | Explain and analyse three ways in which the judiciary can limit the executive. | Judicial review, the Human Rights Act and ultra vires.
+
+@@ us-constitution
+E30 | the vagueness of the US Constitution is its greatest strength | Elastic phrases help survival and hand power to judges.
+E30 | the principle of limited government no longer applies in the USA | Tariffs struck down, but immunity granted.
+E30 | federalism protects freedom in the USA | Freedom for states isn't always freedom for people.
+E30 | partisanship has destroyed the system of checks and balances | Divided and unified government behave very differently.
+E30 | the USA is no longer a federal state | Dobbs is the strongest single challenge.
+A9 | Explain and analyse three ways in which the US Constitution can be changed. | Amendment, interpretation and convention.
+A9 | Explain and analyse three checks that Congress has on the president. | Money, confirmation and impeachment, each with its limits.
+A25 | The amendment process makes the US Constitution unfit for the twenty-first century. | It moves change to the judges.
+E30 | the separation of powers has failed | Parties beat branches. Then find evidence that it still holds.
+E30 | the US Constitution protects states from federal power | The 10th Amendment and Dobbs, against the commerce clause and conditions on grants.
+A9 | Explain and analyse three principles of the US Constitution. | Separation of powers, checks and balances, and federalism.
+
+@@ us-congress
+E30 | the House of Representatives is less powerful than the Senate | Judge by type of power.
+E30 | Congress represents interest groups better than it represents voters | Schattschneider and Fenno's paradox.
+E30 | the legislative process in Congress is designed to fail | Slowness as design against gridlock as failure.
+E30 | the filibuster should be abolished | Protecting minorities or defeating majorities?
+E30 | congressional oversight of the president is ineffective | It's partisan, not institutional.
+E30 | parties are now too strong in Congress | Strong partisanship, weak parties.
+A9 | Explain and analyse three differences between the powers of the House and the Senate. | Money bills, confirmation and impeachment roles.
+A9 | Explain and analyse three factors that influence how members of Congress vote. | Party, constituents and interest groups.
+A9 | Explain and analyse three stages of the legislative process in Congress. | Committee, floor debate and conference.
+A25 | Congress is a broken branch of government. | Captured by partisanship, not incapable.
+E30 | committees are the most important part of Congress | Woodrow Wilson against the power of modern party leaders.
+
+@@ us-presidency
+E30 | informal powers are more important to a president than formal powers | They grow when formal politics is blocked.
+E30 | executive orders are a sign of presidential weakness | They're what you use when you can't get a law.
+E30 | the presidency is now more imperial than imperilled | Imperial in action, imperilled in achievement.
+E30 | EXOP is more important than the cabinet | Name three parts and give an example of each.
+E30 | presidents are most limited by the electoral cycle | Always ask when, as well as how much.
+E30 | the Supreme Court is the most effective check on the president | Tariffs and birthright citizenship against immunity and Slaughter.
+A9 | Explain and analyse three informal powers of the US president. | Persuasion, executive orders and national events.
+A9 | Explain and analyse three ways the president can influence Congress. | Veto threat, party leadership and public appeal.
+A25 | The power of the US president depends on the individual who holds the office. | Weigh character against circumstances and structure.
+E30 | executive orders have made the president too powerful | Speed and scale, against courts and the next president.
+E30 | the president's cabinet is of little importance | Compare it with EXOP and with crisis roles.
+A9 | Explain and analyse three constraints on the power of the president. | Congress, courts and public opinion.
+
+@@ us-court
+E30 | the Supreme Court acts as a third house of the legislature | Judicial method, political consequences.
+E30 | the appointment process ensures that justices are well qualified but not impartial | Scalia 98 to 0, Barrett 52 to 48.
+E30 | the living Constitution is a better approach than originalism | Bostock complicates both sides.
+E30 | affirmative action was a necessary part of achieving racial equality | Colour-blind against race-conscious readings.
+E30 | the Voting Rights Act has been fatally weakened by the Supreme Court | Shelby County and Callais.
+E30 | rights in the USA depend more on Congress than on the Supreme Court | The Acts of 1964 and 1965 against Brown.
+A9 | Explain and analyse three landmark rulings of the Supreme Court. | Pick three that show different kinds of impact.
+A9 | Explain and analyse three ways in which the independence of the Supreme Court is protected. | Life tenure, pay and separation of powers.
+A9 | Explain and analyse three ways in which civil rights are protected in the USA. | Amendments, rulings and Acts of Congress.
+A25 | The Supreme Court has too much influence over public policy in the USA. | Its power reflects Congress's weakness.
+E30 | the Supreme Court has done more to protect rights than Congress | Brown and Obergefell, against the Acts of 1964 and 1965.
+E30 | the appointment process for justices is no longer fit for purpose | Garland and Barrett. Would term limits help?
+
+@@ us-elections
+E30 | the primary system is the worst way to choose a presidential candidate | Low turnout and cost against openness.
+E30 | the Electoral College should be replaced by a national popular vote | People or states?
+E30 | campaign finance reform is both necessary and impossible | Money is speech, says Buckley.
+E30 | incumbency has too great an advantage in US elections | Congress and the presidency differ sharply.
+E30 | the Republican Party is now united around the ideas of Donald Trump | Factions vary by issue.
+E30 | interest groups strengthen democracy in the USA | Access points help everyone in theory.
+A9 | Explain and analyse three reasons why third parties fail in the USA. | Electoral system, money and broad tents.
+A9 | Explain and analyse three methods used by US pressure groups. | Lobbying, the courts and elections.
+A9 | Explain and analyse three social factors that influence voting in the USA. | Education, race and religion.
+A25 | Money decides elections in the USA. | Clinton, Harris and Bloomberg all outspent their way to defeat.
+E30 | the two main US parties are more divided within themselves than from each other | Factions against voting records.
+
+@@ comparative
+E12 | Examine the differences between the checks and balances in the US and UK constitutions. | Compare in every paragraph. No judgement needed.
+E12 | Examine the similarities between the US House of Representatives and the UK House of Commons. | Elections, scrutiny and party.
+E12 | Examine the differences in the power of the US and UK supreme courts. | Basis of power, impact and appointments.
+E12 | Examine the ways in which the US cabinet differs from the UK cabinet. | Membership, collective responsibility and threat to the leader.
+E12T | Analyse the ways in which structural differences explain why it's harder to pass laws in the USA than in the UK. | Fusion against separation of powers.
+E12T | Analyse the ways in which rational approaches explain party unity in the USA and the UK. | Who controls promotion and selection?
+A9 | Explain and analyse three ways that structural theory could be used to study the US and UK constitutions. | Name the structure, then its effect in both countries.
+A25 | The UK Prime Minister is held to account more effectively than the US president. | Survival against policy.
+A25 | Pressure groups are more powerful in the USA than in the UK. | Access points, money and the courts.
+A25 | Devolution in the UK has made it more like the federal system of the USA. | Constitutional right against Act of Parliament.
+E12 | Examine the differences in how the UK and US constitutions can be changed. | Entrenchment, the role of the states and the role of courts.
+E12 | Examine the similarities between UK and US pressure groups. | Methods, money and access.
+E12T | Analyse the differences between party unity in the UK and the USA. | Whips, primaries and promotion. Rational theory fits well.
+E12T | Analyse the differences between the powers of the UK prime minister and the US president. | Start from structure: fused or separate powers.
+E12T | Analyse the ways in which cultural differences explain the protection of rights in the USA and the UK. | Rights against government, or rights from tradition.
+A9 | Explain and analyse three ways that rational theory could be used to study pressure groups in the USA and the UK. | Groups go where the pay-off is greatest.
+
+@@ idea-liberalism
+A9 | Explain and analyse three ways in which liberal thinkers have understood freedom. | Compare freedom from interference with freedom to develop. Locke, Mill and Rawls give you one each.
+A9 | Explain and analyse three reasons why liberals support limited government. | Think of power corrupting, natural rights and government by consent.
+E24 | To what extent do liberals agree on the role of the state? | Limited and consensual for all, minimal or enabling for each strand.
+E24 | To what extent is liberalism united in its view of freedom? | Negative and positive freedom.
+E24 | To what extent does liberalism support equality? | Foundational and formal yes, outcome no.
+A25 | Modern liberalism is a betrayal of classical liberalism. | Different means or a different end?
+E24 | To what extent do liberals agree about the individual? | Egoistic against developmental individualism. Mill sits between.
+
+@@ idea-conservatism
+A9 | Explain and analyse three ways in which conservatives have viewed human imperfection. | It can be moral, intellectual or psychological. Match each to Hobbes, Oakeshott or Burke.
+A9 | Explain and analyse three differences between traditional conservatism and the New Right. | Try the economy, change and society, naming a thinker for each.
+E24 | To what extent do conservatives agree on human nature? | Hobbes, Burke and Oakeshott against Rand and Nozick.
+E24 | To what extent is the new right a break from traditional conservatism? | Split it into its neo-liberal and neo-conservative halves.
+E24 | To what extent do conservatives support tradition? | Change in order to conserve.
+A25 | The new right is a contradiction in terms. | Small state, strong state.
+E24 | To what extent is the New Right truly conservative? | Compare its attitude to change with Burke and Oakeshott.
+
+@@ idea-socialism
+A9 | Explain and analyse three ways in which socialists have justified equality. | Use justice, cooperation and human nature. Say which strand each fits.
+E24 | To what extent do socialists agree on the economy? | Abolish, manage or accept capitalism.
+E24 | To what extent is the Third Way consistent with socialism? | Ask if the end has changed, not only the means.
+A25 | Revolutionary socialism and social democracy have nothing in common. | Same diagnosis, different cure.
+A9 | Explain and analyse three ways in which socialists have disagreed about achieving their goals. | Compare revolution, evolution through elections and the Third Way.
+E24 | To what extent do socialists agree about equality? | Need, outcome and opportunity.
+E24 | To what extent do socialists agree about the state? | Withering away, taking over or working through it.
+
+@@ idea-feminism
+A9 | Explain and analyse three ways in which feminists have understood patriarchy. | Take one from liberal, socialist and radical feminism.
+E24 | To what extent do feminists agree on the role of the state? | Referee, agent of capitalism or instrument of men.
+E24 | To what extent is feminism more divided than united? | Start with the private sphere.
+E24 | To what extent do feminists agree that gender is socially constructed? | Difference feminism is your challenge.
+A25 | Liberal feminism has achieved all that feminism needs to achieve. | hooks and Millett would both object, for different reasons.
+
+@@ idea-nationalism
+A9 | Explain and analyse three ways in which nationalists have defined the nation. | Use civic, cultural and ethnic ideas, each with a thinker.
+E24 | To what extent is nationalism a backward-looking ideology? | Mazzini and Garvey against Maurras.
+E24 | To what extent do nationalists agree on who belongs to the nation? | Civic, cultural and ethnic answers.
+E24 | To what extent does nationalism conflict with internationalism? | Liberal nationalists see no conflict.
+A25 | Nationalism is always a threat to peace. | Ask if it grants others the rights it claims.
+E24 | To what extent is nationalism a progressive idea? | Liberal and anti-colonial against conservative and expansionist.
+
+@@ idea-ecologism
+A9 | Explain and analyse three ways in which ecologists disagree about the economy. | Think about growth, technology and capitalism.
+E24 | To what extent do ecologists agree on how society should change? | Reform, replace or rethink.
+E24 | To what extent is ecologism compatible with capitalism? | Shallow greens say yes, with rules.
+E24 | To what extent do ecologists agree about human nature? | Masters of nature, members of it or victims of hierarchy.
+A25 | Shallow ecology isn't true ecologism. | Anthropocentric or ecocentric?
+
+@@ idea-multiculturalism
+A9 | Explain and analyse three ways in which multiculturalists have justified group rights. | Kymlicka, Parekh and Taylor each give a different reason.
+E24 | To what extent do multiculturalists agree on the value of diversity? | Within limits, or without a referee?
+E24 | To what extent is multiculturalism compatible with liberalism? | Kymlicka says yes, Parekh is doubtful.
+A25 | Multiculturalism weakens national identity. | Modood argues the opposite.
+E24 | To what extent do multiculturalists agree about integration? | Compare liberal, pluralist and cosmopolitan strands.
+E24 | To what extent do multiculturalists agree on integration? | Two-way process against separate paths.
+
+@@ idea-anarchism
+A9 | Explain and analyse three reasons why anarchists reject the state. | It can be seen as immoral, unnecessary and exploitative.
+E24 | To what extent do anarchists agree on the economy? | Common ownership, mutual exchange or free market.
+A25 | Anarchism is closer to socialism than to liberalism. | It depends which half you mean.
+E24 | To what extent do anarchists agree on human nature? | Kropotkin against Stirner.
+E24 | To what extent do anarchists agree in their rejection of the state? | Immoral, unnecessary and corrupting: the reasons are largely shared.
