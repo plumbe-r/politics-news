@@ -29,7 +29,7 @@ import archive
 from big import ALWAYS, why_big
 from cards import FACTS
 from course import LESSONS, QUESTIONS, Matcher
-from library import ESSAYS, SHELVES, comparisons, extra_cards, paragraphs, results, true_false
+from library import ESSAYS, SHELVES, angles, comparisons, extra_cards, paragraphs, results, true_false
 import videos
 from deep import DEEP
 from extras import EXAMPLES, THINKERS
@@ -62,6 +62,7 @@ amid about against before being just latest live news year years people t first 
 NOT_NEWS = re.compile(r"\|\s*\S+ \S+|join (?:the|our|us)\b|live discussion|newsletter|podcast"
                       r"|\bquiz\b|cartoon|in pictures|crossword|christmas advert|letters?:|\bpolitics live\b|[–—-]\s*(?:as it happened|(?:\w+ ){0,2}live)\s*$"
                       r"|^(?:Chris Mason|Laura Kuenssberg|Henry Zeffman|Faisal Islam)\s*:|\bsays about your?\b"
+                      r"|\bsanta\b|christmas (?:cards?|trees?|lights|jumpers?|travel|recipes?)|\bhoroscope|\brecipes?\b"
                       r"|answers? your questions|\bas it happened\b", re.I)
 
 
@@ -80,6 +81,7 @@ def clean(text, limit=None):
     """Turn feed HTML into plain text."""
     text = html.unescape(text or "")
     text = re.sub(r"(?is)<(script|style|figure|figcaption)\b.*?</\1>", " ", text)
+    text = re.sub(r"(?i)([a-z0-9’'\")])\s*</(?:p|li|h[1-6]|div)>\s*(?=<|$)", r"\1. ", text)     # a paragraph with no full stop gets one
     text = html.unescape(re.sub(r"(?s)<[^>]+>", " ", text))
     text = text.replace("{beacon}", " ")
     text = re.sub(r"The post .{0,300}? appeared first on .*$", "", text, flags=re.S)
@@ -122,6 +124,13 @@ def parse_date(value):
     return when.astimezone(timezone.utc)
 
 
+def plain_url(url):
+    """The address without tracking codes such as ?at_medium=RSS."""
+    parts = urllib.parse.urlsplit(url.strip())
+    kept = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True) if not re.match(r"(?:utm_|at_|ns_|cmp$|ref$|smid$|fbclid|gclid)", k, re.I)]
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(kept), ""))
+
+
 def parse_feed(raw, source):
     root = ET.fromstring(raw)
     items = []
@@ -142,7 +151,7 @@ def parse_feed(raw, source):
                     link = child.text
             elif name not in fields:
                 fields[name] = "".join(child.itertext())
-        link = link.strip()
+        link = plain_url(link)
         title = clean(fields.get("title"))
         when = parse_date(fields.get("pubdate") or fields.get("published")
                           or fields.get("updated") or fields.get("date"))
@@ -176,7 +185,7 @@ def fetch_all(sources):
             status.append({"name": source["name"], "ok": bool(found), "count": len(found)})
             print(f"  {source['name']}: {len(found)} stories")
         except Exception as error:  # any one feed may fail; the rest carry on
-            status.append({"name": source["name"], "ok": False, "count": 0})
+            status.append({"name": source["name"], "ok": False, "count": 0, "why": f"{type(error).__name__}: {error}"[:120]})
             print(f"  {source['name']}: FAILED ({type(error).__name__}: {error})")
     return items, status
 
@@ -246,10 +255,25 @@ def group(items):
     return [[items[i] for i in c] for c in clusters]
 
 
-def choose(items, region, now):
+IS_POLITICS = re.compile(r"\b(?:MPs?|MSPs?|peers?|ministers?|secretary|parliament|government|governors?|senat(?:e|ors?)|congress\w*|house (?:of|speaker|republicans|democrats)|president|"
+                         r"trump|white house|democrats?|republicans?|gop|labour|tor(?:y|ies)|conservatives?|reform uk|farage|lib dems?|liberal democrats?|snp|plaid|"
+                         r"elections?|voters?|ballots?|courts?|judges?|justices?|bill|laws?|legislation|policy|policies|councils?|mayors?|nato|sanctions|tax(?:es)?|budget|treasury|strikes?|"
+                         r"defence|defense|military|armed forces|troops|immigration|civil servants?|burnham|badenoch|pm)\b", re.I)
+
+
+def used_before(day):
+    """Addresses of every story shown on an earlier day, so it isn't shown again as today's."""
+    seen = set()
+    for path in sorted((DATA / "bank").glob("*.json"))[-2:]:
+        seen |= {plain_url(link["url"]) for s in read_json(path, []) if s["day"] < day for link in s["links"]}
+    return seen
+
+
+def choose(items, region, now, old=frozenset()):
     news = [i for i in items if i["region"] == region and i["kind"] in ("news", "comment")
+            and i["link"] not in old
             and not (i["kind"] == "news" and NOT_NEWS.search(i["title"]))]
-    for hours in (NEWS_HOURS, 72, 120):       # look further back on quiet days
+    for hours in (NEWS_HOURS, 72):       # look further back on quiet days
         recent = [i for i in news if timedelta(0) <= now - i["when"] + timedelta(hours=1)
                   and now - i["when"] <= timedelta(hours=hours)]
         stories = []
@@ -268,6 +292,8 @@ def choose(items, region, now):
             main, ideas, strength = score_topics(lead["title"], joined, region)
             if lead["filter"] and len(reports) == 1 and strength < 3:
                 continue
+            if not main and not IS_POLITICS.search(lead["title"] + " " + lead["blurb"][:300]):
+                continue                         # politics sections still carry weather and travel
             age = (now - max(m["when"] for m in reports)).total_seconds() / 3600
             rank = len(reports) * 3 + min(strength, 8) * 0.5 - age / 12
             stories.append({"rank": rank, "lead": lead, "members": unique, "reports": reports,
@@ -405,7 +431,30 @@ def same_fact(one, two):
     return len(a & b) >= 0.7 * max(1, min(len(a), len(b)))
 
 
+def same_words(paragraph, summary):
+    a, b = set(words(paragraph)), set(words(summary))
+    return bool(a) and len(a & b) >= 0.8 * len(a)
+
+
 TALLY = Counter()
+
+
+def job_holders():
+    """{name: job} for the people whose jobs the app keeps track of."""
+    return {h["name"]: job for job, h in read_json(DATA / "people.json", {}).get("holders", {}).items() if h.get("name")}
+
+
+def fix_jobs(text, holders):
+    """Small AIs get jobs wrong, such as "the minister Andy Burnham". These names and jobs are looked up, so they win."""
+    for name, job in holders.items():
+        if job not in ("Prime Minister", "President", "President of the United States"):
+            continue
+        short, last = ("Prime Minister" if job == "Prime Minister" else "President"), name.split()[-1]
+        who = rf"(?P<who>{re.escape(name)}|{re.escape(last)})\b"
+        text = re.sub(rf"\b(?:the |a )?(?:former|ex)[ -](?:US |UK |U\.S\. )?{short},? {who}", rf"{short} \g<who>", text, flags=re.I)
+        if short == "Prime Minister":
+            text = re.sub(rf"(?<!prime )(?<!first )\b(?:the |a )?(?<!prime )(?<!first )(?:government )?minister,? {who}", r"Prime Minister \g<who>", text, flags=re.I)
+    return text
 
 
 def add_ai(story):
@@ -421,8 +470,10 @@ def add_ai(story):
            "facts: 2 to 4 separate facts from the text.\n" if size > 600 else
            "paragraphs: 1 short paragraph with every detail the text gives, and nothing more.\n"
            "facts: 1 or 2 separate facts from the text.\n")
+    holders = job_holders()
+    jobs = "; ".join(f"{name} is {job}" for name, job in holders.items() if name.split()[-1] in source_text)
     answer = ask_ai(
-        f"NEWS TEXT\n{source_text}\n\n"
+        f"NEWS TEXT\n{source_text}\n\n" + (f"JOBS TODAY (use these if you mention a job): {jobs}.\n\n" if jobs else "") +
         "Write everything in your own words, clearly enough for a student who hasn't followed the story. Explain who people are if "
         "the text says. Only report what the text says. Don't comment on what it highlights, shows or could mean, and don't copy sentences.\n"
         "summary: 1 or 2 sentences saying what happened.\n" + ask,
@@ -440,10 +491,10 @@ def add_ai(story):
         TALLY[reason or "passed"] += 1
         return not reason
 
-    summary = split_sentences(trim_commentary(str(answer.get("summary", ""))))
-    paragraphs = [split_sentences(trim_commentary(str(p))) for p in answer.get("paragraphs") or []]
+    summary = split_sentences(fix_jobs(trim_commentary(str(answer.get("summary", ""))), holders))
+    paragraphs = [split_sentences(fix_jobs(trim_commentary(str(p)), holders)) for p in answer.get("paragraphs") or []]
     facts = []
-    for fact in (trim_commentary(str(f)) for f in answer.get("facts") or []):
+    for fact in (fix_jobs(trim_commentary(str(f)), holders) for f in answer.get("facts") or []):
         if 15 <= len(fact) <= 260 and not any(same_fact(fact, other) for other in facts):
             facts.append(fact)
     total = len(summary) + sum(map(len, paragraphs)) + len(facts)
@@ -476,6 +527,7 @@ def add_ai(story):
     if len(final) >= 60 and summary and summary[0] in fine:
         story["summary"], story["ai"], used = final[:600], True, True
     detail = [p for p in map(keep, paragraphs) if len(p) >= 60]
+    detail = [p for p in detail if not same_words(p, story.get("summary", ""))]     # no saying the same thing twice
     if detail:
         story["detail"], used = detail, True
     facts = [[f, outlets] for f in facts if f in fine and (outlets := outlets_for(f, story["reports"]))]     # no source, no fact
@@ -585,6 +637,8 @@ def names_in(story):
 
 
 WIKI_DOWN = [0]
+WIKI_WAITED = [0]
+WIKI_PATIENCE = 1500        # seconds one run may spend waiting for Wikipedia
 
 
 def wiki(params):
@@ -592,15 +646,22 @@ def wiki(params):
     query = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": "2", "redirects": "1", **params})
     request = urllib.request.Request("https://en.wikipedia.org/w/api.php?" + query, headers={
         "User-Agent": "PoliticsNewsFeed/3.0 (student revision page; github.com/plumbe-r/politics-news)"})
-    for wait in ((5, 20, 60, None) if WIKI_DOWN[0] < 2 else (None,)):     # after two failures, stop waiting around
+    for wait in ((5, 45, 120, 240, None) if WIKI_WAITED[0] < WIKI_PATIENCE else (None,)):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
-                result = json.loads(response.read())["query"]
+                answer = json.loads(response.read())
+            if "error" in answer:
+                raise RuntimeError(answer["error"].get("code", "error"))
+            result = answer.get("query", {})             # a search with no results has no "query" at all
+            WIKI_DOWN[0] = 0
             break
         except Exception as error:
             if wait is None or getattr(error, "code", 0) in (400, 403, 404, 414):
                 WIKI_DOWN[0] += 1
                 raise
+            asked = str(getattr(error, "headers", None) and error.headers.get("Retry-After") or "")
+            wait = max(wait, min(int(asked), 600)) if asked.isdigit() else wait
+            WIKI_WAITED[0] += wait
             note(f"Wikipedia: trying again in {wait}s ({type(error).__name__}: {error})")
             time.sleep(wait)
     time.sleep(1)                            # it asks apps not to rush
@@ -702,6 +763,9 @@ def source_links():
     path = DATA / "links.json"
     known = read_json(path, {})
     titles = sorted({e[4] for t in TIMELINES for e in t["events"]} | set(EXAMPLE_PAGES.values()))
+    saved = read_json(DATA / "links-checked.json", {})
+    if saved.get("titles") == len(titles) and saved.get("day", "") > (datetime.now(LONDON) - timedelta(days=14)).strftime("%Y-%m-%d"):
+        return known                          # these hardly ever change, so once a fortnight is enough
     try:
         fresh = {}
         for start in range(0, len(titles), 50):
@@ -710,6 +774,7 @@ def source_links():
                 if final(title) in pages:
                     fresh[title] = page_url(final(title))
         known = fresh or known
+        write_json(DATA / "links-checked.json", {"day": datetime.now(LONDON).strftime("%Y-%m-%d"), "titles": len(titles)})
         note(f"Sources: {len(known)} of {len(titles)} pages found. Missing: {[t for t in titles if t not in known]}")
     except Exception as error:
         note(f"Sources: using saved links ({type(error).__name__}: {error})")
@@ -753,6 +818,10 @@ def story_threads(bank, day):
     return sorted(result, key=lambda t: (t["items"][-1]["day"], len(t["items"])), reverse=True)[:40]
 
 
+# Wikipedia's lists and general pages, which say nothing about the story
+DULL_PAGE = re.compile(r" (?:court|justice|commons|representatives)$|^(?:White House|Oval Office|List of .*|Speaker \(politics\)|Head of .*|Prime minister|President.? \(.*\)|Member of .*)$")
+
+
 def add_background(stories):
     """Look up who and what is involved on Wikipedia. Only exact, politics-related matches are kept."""
     wanted = {id(s): names_in(s) for s in stories}
@@ -780,7 +849,7 @@ def add_background(stories):
         about = set(words(" ".join(m["title"] + " " + m["text"][:3000] for m in story["reports"])))
         for name in wanted[id(story)]:
             title = finals.get(name, name)
-            if title not in pages or any(c["name"] == title for c in cards) or re.search(r" (?:court|justice|commons)$", title):
+            if title not in pages or any(c["name"] == title for c in cards) or DULL_PAGE.search(title):
                 continue                     # those are Wikipedia's general pages, not the UK or US ones
             # Someone less known must share something with the story, in case it's another person with the same name
             if title in strangers and not (set(words(pages[title][:500])) & about) - set(words(title + " " + name)):
@@ -791,31 +860,96 @@ def add_background(stories):
     note(f"Background: {total} cards added")
 
 
+HOME_WORDS = {"uk": re.compile(r"\b(?:UK|United Kingdom|Brit(?:ain|ish)|Engl(?:and|ish)|Scot(?:land|tish)|Wales|Welsh|Northern Ireland|Westminster)\b"),
+              "us": re.compile(r"\b(?:U\.?S\.?|United States|America|American)\b")}
+PLAIN_NAMES = set("united states kingdom uk us act bill house senate commons lords parliament congress court supreme government politics political party "
+                  "minister prime president presidency presidential secretary department office committee election elections general british american".split())
+
+
+def right_country(name, extract, region, story_text):
+    """Keeps out pages like "Civil Services of India" for a British story: same subject, wrong country."""
+    if not HOME_WORDS[region].search(name + " " + extract[:900]):
+        return False
+    said = story_text.lower()
+    names = [w for w in re.findall(r"[^\W\d_][\w'’-]+", name)[1:] if w[0].isupper() and w.lower() not in PLAIN_NAMES]
+    return all(w.lower() in said for w in names)         # every place or person in the page's name must be in the story
+
+
+def check_saved(story):
+    """Takes a wrong background page off a story saved by an earlier version."""
+    page = story.get("context")
+    if page and page["url"].startswith("http") and (len(set(words(page["name"])) & set(words(story["title"]))) < 2
+                                                    or not HOME_WORDS[story["region"]].search(page["name"] + " " + " ".join(page["text"])[:900])):
+        story.pop("context")
+    return story
+
+
+ANGLES = angles()
+
+
+def political_angle(region, title, text):
+    """Our own background on the politics behind a story, picked by the words in it. UK for UK stories, US for US ones."""
+    best, score = None, 0
+    for place, pattern, name, topic, lesson, paragraphs_ in ANGLES:
+        if place != region:
+            continue
+        inside = len(pattern.findall(text[:6000]))
+        points = 10 * len(set(w.lower() for w in pattern.findall(title))) + min(inside, 8)
+        if points > score and (points >= 10 or inside >= 4):
+            best, score = {"name": name, "text": paragraphs_, "url": f"#lesson/{topic}/{lesson}"}, points
+    return best
+
+
+def fix_saved(story):
+    """Gives stories saved by an earlier version the same background as new ones."""
+    if story["ai"] or story.get("detail"):
+        if story["day"] >= (datetime.now(LONDON) - timedelta(days=30)).strftime("%Y-%m-%d"):      # jobs change, so only recent ones
+            holders = job_holders()
+            story["summary"] = fix_jobs(story["summary"], holders) if story["ai"] else story["summary"]
+            story["detail"] = [fix_jobs(p, holders) for p in story.get("detail") or [] if not same_words(p, story["summary"])]
+    story["background"] = [b for b in story.get("background") or [] if not DULL_PAGE.search(b["name"])]
+    angle = political_angle(story["region"], story["title"], " ".join([story.get("summary", "")] + [str(p) for p in story.get("detail") or []]))
+    if angle:
+        story["context"] = angle
+    return check_saved(story)
+
+
 def add_context(stories):
-    """The opening of the Wikipedia page closest to each story, as background reading. Not written by AI."""
+    """Background for each story: ours if there is one, or else the opening of the closest Wikipedia page. Not written by AI."""
     total = 0
     for story in stories:
         title = story["lead"]["title"]
-        about = Counter(words(" ".join(m["title"] + " " + m["text"][:2500] for m in story["reports"])))
-        key = [w for w, _ in Counter(words(title)).most_common(9)]
-        try:
-            pages, _ = wiki({"generator": "search", "gsrsearch": " ".join(key[:6]), "gsrlimit": "6", "gsrnamespace": "0",
-                             "prop": "extracts|pageprops", "exintro": "1", "explaintext": "1", "exlimit": "6", "ppprop": "disambiguation"})
-        except Exception as error:
-            note(f"Context: skipped ({type(error).__name__}: {error})")
-            if getattr(error, "code", 0) == 429:
-                return
+        angle = political_angle(story["lead"]["region"], title, " ".join(m["title"] + " " + m["text"][:2500] for m in story["reports"]))
+        if angle:
+            story["context"] = angle
+            total += 1
             continue
+        about = Counter(words(" ".join(m["title"] + " " + m["text"][:2500] for m in story["reports"])))
+        key, said, region = list(dict.fromkeys(words(title))), " ".join(m["title"] + " " + m["text"] for m in story["reports"]), story["lead"]["region"]
         best, score = None, 0
-        for name, page in pages.items():
-            extract = re.sub(r"[ \t]+", " ", re.sub(r"\s*\([^()]*\)", "", page.get("extract") or "")).strip()
-            shared = set(words(extract[:1500])) & set(about)
-            points = len(shared) + 3 * len(set(words(name)) & set(key))
-            if "disambiguation" in page.get("pageprops", {}) or not political(extract) or len(set(words(name)) & set(about)) < 1 or len(shared) < 6:
-                continue
-            if points > score:
-                best, score = (name, extract), points
-        if best and all(b["name"] != best[0] for b in story.get("background", [])[:1]):
+        # Wikipedia only finds pages holding every word, so if a long search finds nothing suitable, try a shorter one
+        for query in (" ".join(key[:5]), " ".join(key[:3]) + (" United Kingdom" if region == "uk" else " United States")):
+            try:
+                pages, _ = wiki({"generator": "search", "gsrsearch": query, "gsrlimit": "8", "gsrnamespace": "0",
+                                 "prop": "extracts|pageprops", "exintro": "1", "explaintext": "1", "exlimit": "8", "ppprop": "disambiguation"})
+            except Exception as error:
+                note(f"Context: skipped ({type(error).__name__}: {error})")
+                if getattr(error, "code", 0) == 429:
+                    return
+                break
+            for name, page in pages.items():
+                extract = re.sub(r"[ \t]+", " ", re.sub(r"\s*\([^()]*\)", "", page.get("extract") or "")).strip()
+                shared = set(words(extract[:1500])) & set(about)
+                points = len(shared) + 3 * len(set(words(name)) & set(key))
+                if "disambiguation" in page.get("pageprops", {}) or not political(extract) or len(set(words(name)) & set(about)) < 1 or len(shared) < 6:
+                    continue
+                if len(set(words(name)) & set(key)) < 2 or not right_country(name, extract, region, said) or any(c["name"] == name for c in story.get("background", [])):
+                    continue
+                if points > score:
+                    best, score = (name, extract), points
+            if best:
+                break
+        if best:
             parts, size = [], 0
             for paragraph in best[1].split("\n"):
                 if len(paragraph) > 60 and size < 1100:
@@ -824,6 +958,9 @@ def add_context(stories):
             story["context"] = {"name": best[0], "text": parts[:3], "url": page_url(best[0])}
             total += 1
     note(f"Context: background found for {total} of {len(stories)} stories")
+
+
+ARCHIVE_PAUSE = 6
 
 
 def past_events(day):
@@ -836,8 +973,10 @@ def past_events(day):
             result[year] = saved["stories"]
             continue
         stories, seen = [], set()
+        whole = True
         for region, names in archive.PAGES.items():
             try:
+                time.sleep(ARCHIVE_PAUSE)            # these pages are big, and Wikipedia refuses apps that rush
                 for name in names:
                     title = name.format(year)
                     pages, final = wiki({"prop": "revisions", "rvprop": "content", "rvslots": "main", "titles": title})
@@ -867,13 +1006,14 @@ def past_events(day):
                                     "links": links or [{"outlet": "Wikipedia", "title": head, "url": url, "comment": ""}],
                                     "big": why_big([head, split_sentences(event["text"])[0]], 1)})
             except Exception as error:
+                whole = False
                 note(f"Archive: {region} {year} not downloaded ({type(error).__name__}: {error})")
         if len(stories) < 0.6 * len(saved.get("stories", [])):       # a half-failed download never replaces a good one
             stories = saved["stories"]
         stories.sort(key=lambda s: s["day"])
         result[year] = stories
         if stories:
-            write_json(path, {"version": archive.VERSION, "checked": day, "stories": stories})
+            write_json(path, {"version": archive.VERSION, "checked": day if whole else "", "stories": stories})
     note("Archive: " + ", ".join(f"{y} {len(s)}" for y, s in result.items()))
     return result
 
@@ -959,10 +1099,12 @@ def save_bank(stories, day):
     for old in sorted((DATA / "bank").glob("*.json")):
         if old != path:
             everything += json.loads(old.read_text(encoding="utf-8"))
-    known = {link["url"] for s in everything[-400:] + saved for link in s["links"]}
-    fresh = [s for s in stories if s["links"][0]["url"] not in known]
+    known = {plain_url(link["url"]) for s in everything[-400:] + saved for link in s["links"]}
+    fresh = [s for s in stories if plain_url(s["links"][0]["url"]) not in known]
     write_json(path, saved + fresh)
-    return everything + saved + fresh
+    # Earlier versions let in the odd weather or Santa story, so those are hidden
+    return [fix_saved(s) for s in everything + saved + fresh
+            if not NOT_NEWS.search(s["title"]) and (s["topics"] or IS_POLITICS.search(s["title"] + " " + s["summary"][:300]))]
 
 
 def icons():
@@ -1004,7 +1146,8 @@ def main():
     day = now.astimezone(LONDON).strftime("%Y-%m-%d")
     print("Downloading feeds")
     items, status = fetch_all(json.loads((ROOT / "sources.json").read_text(encoding="utf-8")))
-    chosen = {region: choose(items, region, now) for region in STORIES}
+    old = used_before(day)
+    chosen = {region: choose(items, region, now, old) for region in STORIES}
     if not any(chosen.values()):
         sys.exit("No news could be downloaded, so yesterday's page has been left in place.")
     run_ai(chosen)

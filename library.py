@@ -89,6 +89,20 @@ def results():
     return found
 
 
+def angles():
+    """Political background for news stories: [region, pattern, heading, topic, lesson index, paragraphs]."""
+    found = []
+    for line in blocks("angles.txt"):
+        if line.startswith("@@"):
+            region, rest = line[2:].split("|", 1)
+            pattern, name, topic, number = [p.strip() for p in rest.rsplit("|", 3)]
+            assert int(number) <= len(LESSONS[topic]), name
+            found.append([region.strip(), re.compile(pattern.strip(), re.I), name, topic, int(number) - 1, []])
+        elif not line.startswith("#"):
+            found[-1][5].append(line)
+    return found
+
+
 def true_false():
     rows = [[p.strip() for p in line.split(" | ")] for line in blocks("truefalse.txt") if not line.startswith("#")]
     return [[answer == "T", claim, why, topic] for answer, claim, why, topic in rows]

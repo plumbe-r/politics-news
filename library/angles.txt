@@ -1,0 +1,217 @@
+# The political background shown on news stories. UK stories only ever get UK entries, and US stories only US ones.
+# @@ uk or us | words to look for | heading | topic | lesson number in that topic (from 1)
+
+@@ uk | civil serv(?:ice|ants?)\b|whitehall|permanent secretar(?:y|ies)|cabinet secretary | The civil service and ministers | uk-executive | 2
+The civil service carries out government policy. Unlike ministers, civil servants aren't elected and don't change when the government does. Three principles go back to the Northcote-Trevelyan Report of 1854: they should be **permanent**, **neutral** and **anonymous**. The Constitutional Reform and Governance Act 2010 put their core values into law.
+The key political question is who is responsible when things go wrong. Under individual ministerial responsibility, ministers answer to Parliament for their departments while officials stay out of the argument. In practice officials have sometimes gone while the minister stayed, as after the exam results failure of 2020.
+Ministers of both main parties have complained that Whitehall is slow or resists change, and have brought in special advisers as a result. Defenders answer that officials are there to give honest advice, including advice that ministers don't want to hear.
+
+@@ uk | hmrc|income tax|tax rises?|national insurance|the budget|treasury|chancellor|spending review|obr | Tax, spending and the power of the Treasury | uk-executive | 1
+The Chancellor is usually the most powerful minister after the prime minister, because every department needs money from the Treasury. That can make the Chancellor a rival as well as an ally, as Gordon Brown was to Tony Blair.
+Parliament has to approve taxes each year through the Finance Bill, and by long tradition the Lords can't block them. Under the Parliament Act 1911 peers can only delay money bills for a month. But a government with a majority almost always gets its Budget through, so the real limits are its own MPs, voters and the financial markets.
+The mini-budget of September 2022 is the example to remember. Liz Truss's government announced large tax cuts without independent forecasts, markets reacted badly, and she was gone within weeks.
+
+@@ uk | nhs|hospitals?|junior doctors|resident doctors|waiting lists?|social care | The NHS as a political issue | uk-voting | 1
+Health is a **valence issue**: nearly every voter wants a good NHS, so parties compete over who would run it best. Labour, which founded it in 1948, has usually been more trusted on it.
+It's also a devolution issue. Westminster controls the NHS in England only, while Scotland, Wales and Northern Ireland run their own. That's why prescriptions are free in three nations but not in England.
+Doctors are represented by the British Medical Association, an insider pressure group that has also used strikes. It's a useful example of how a sectional group can have both expert access and the power to disrupt.
+
+@@ uk | immigration|migrants?|asylum|small boats|deport|border force|channel crossings | Immigration and the law | uk-relations | 2
+Immigration has reshaped party politics. It helped UKIP and later Reform UK to win votes, and pushed both main parties towards tougher policies. It's a **salient issue** that can cut across old class loyalties.
+It also brings government into conflict with the courts. Judges apply the Human Rights Act 1998 and international agreements to individual cases. In 2023 the Supreme Court ruled that the plan to send asylum seekers to Rwanda was unlawful, and Parliament replied with an Act declaring Rwanda safe.
+That makes it one of the best topics for showing parliamentary sovereignty and the rule of law pulling in different directions.
+
+@@ uk | house of lords|\bpeers?\b|peerages?|crossbench|second chamber | The House of Lords | uk-parliament | 8
+The Lords revises bills and questions ministers, but no member is elected. It can delay most bills for about a year under the Parliament Acts, and by the Salisbury Convention it doesn't block promises made in the governing party's manifesto.
+Supporters point to its expertise and its independent crossbenchers, and to the fact that no party has a majority there. Critics say that people who make laws should be chosen by voters, and that prime ministers can use appointments to reward friends.
+The last hereditary peers left in 2026. Bigger reform has always failed because MPs can't agree on what should replace the Lords, or fear a stronger rival.
+
+@@ uk | (?:mps?|backbench(?:ers)?|labour|tory) (?:rebel|revolt)|(?:labour|tory|conservative) mps|mps (?:fear|urge|call|demand|warn|push)|rebellion|rebels?\b|whips?\b|backbench | Backbenchers and rebellion | uk-parliament | 5
+Party whips expect MPs to vote with their party, and a government with a majority seldom loses. But MPs have become more willing to rebel since the 1950s. A large majority can even encourage it, because rebels know that the government won't fall.
+Defeats aren't the only sign of influence. Ministers often change a plan before a vote because they fear losing it. In July 2025 Labour gave up the main cuts in its welfare bill when more than 120 of its own MPs threatened to vote against.
+The question for an essay is whether that shows a strong Parliament, or only a government that managed its own side badly.
+
+@@ uk | select committee|pmqs|prime minister's questions|urgent question|inquiry|watchdog|scrutin | How Parliament checks the government | uk-parliament | 6
+MPs check the government through questions, debates and select committees. Committees shadow departments, take evidence from witnesses and publish reports, usually agreed across party lines. The government has to reply but doesn't have to do what they say.
+Prime Minister's Questions gets far more attention, but it's often more theatre than scrutiny. Written questions and committee hearings tend to uncover more.
+Public inquiries are different: ministers set them up, normally under the Inquiries Act 2005, to look into a serious failure. They can be thorough but are often slow, and nobody has to accept their recommendations.
+
+@@ uk | supreme court|high court|court of appeal|judicial review|judges?\b|unlawful(?:ly)? | Judges and ministers | uk-relations | 2
+British judges can't strike down an Act of Parliament. What they can do is rule that a minister went beyond the powers the law gave them (**ultra vires**), acted unfairly or broke human rights law. This is called judicial review.
+Governments win most of these cases, and when they lose they can often change the law. But some defeats have been historic, such as the 2019 ruling that Boris Johnson's suspension of Parliament was unlawful.
+Critics say that judges are being drawn into politics. Defenders say that judges are only making sure ministers obey the laws that Parliament passed.
+
+@@ uk | human rights|echr|protest(?:s|ers)?\b|free speech|civil liberties|equality act|surveillance | Rights and civil liberties | uk-democracy | 8
+Rights in the UK are protected mainly by the Human Rights Act 1998 and the Equality Act 2010. Both are ordinary laws, so a future Parliament could change or repeal them.
+The debate is often about **individual** against **collective** rights. Laws passed in 2022 and 2023 gave police more power to limit disruptive protests. Ministers said that they protected the public, and groups such as Liberty said that they weakened a basic freedom.
+Some Conservatives and Reform UK want to leave the European Convention on Human Rights. That would give Parliament more freedom and people fewer ways to challenge it.
+
+@@ uk | scotland|scottish|holyrood|\bsnp\b|swinney|independence referendum | Scotland and devolution | uk-constitution | 5
+The Scottish Parliament has run matters such as health, schools and justice since 1999, and has gained tax and welfare powers since. Westminster keeps **reserved powers**, including defence, foreign policy and the constitution.
+In 2014 Scotland voted 55% to 45% to stay in the UK. In 2022 the Supreme Court ruled that the Scottish Parliament can't hold another vote without Westminster's agreement. That showed that the UK isn't federal, however much power has moved.
+Scottish voters use the Additional Member System, so majority governments are rare. It's a ready-made comparison with First Past the Post.
+
+@@ uk | wales|welsh|senedd|plaid|cardiff bay | Wales and devolution | uk-constitution | 5
+Welsh devolution was approved by just 50.3% of voters in 1997. The Senedd has grown from a body with few powers into one that makes laws and sets some taxes.
+In 2026 it became larger, with 96 members elected by a closed list system. Plaid Cymru came first, ending more than a century of Labour being the leading party in Wales.
+It shows devolution as a process, and how a change of electoral system can change which parties win.
+
+@@ uk | northern ireland|stormont|sinn f[eé]in|\bdup\b|windsor framework | Northern Ireland and power-sharing | uk-constitution | 5
+The Good Friday Agreement of 1998 set up a government in which unionists and nationalists must share power. The first and deputy first ministers have equal authority, so if one side walks out the whole executive can collapse, as it did from 2017 to 2020 and again from 2022 to 2024.
+Assembly members are elected by the Single Transferable Vote, which was chosen so that both communities would be fairly represented.
+Brexit made things harder, because Northern Ireland shares a land border with an EU country. The Windsor Framework of 2023 changed the trading rules that unionists had objected to.
+
+@@ uk | mayors?\b|councils?\b|councillors?|combined authorit|local government|levelling up | Mayors, councils and England | uk-constitution | 6
+England has no parliament of its own, so power has been passed to mayors through separate deals with the government. Mayors have a public voice and powers over areas such as transport and housing, but they raise little of their own money.
+Local councils provide services such as social care, bins and libraries. Most depend heavily on funding decided in Westminster, and they can do only what the law allows.
+The political question is whether this is real devolution, or central government handing over responsibility without enough power or cash.
+
+@@ uk | reform uk|farage | Reform UK and the challenge to two-party politics | uk-parties | 5
+Reform UK grew out of the Brexit Party. In 2024 it won 14.3% of the vote but only five seats, the clearest recent example of how First Past the Post punishes a party whose support is spread out.
+Its appeal is often called **populist**: it claims to speak for ordinary people against an out-of-touch elite, above all on immigration.
+A smaller party can matter without governing. UKIP never had more than two MPs, yet pressure from it helped to bring about the 2016 referendum.
+
+@@ uk | leadership (?:contest|race|election|challenge)|no confidence|resign(?:s|ed|ation)|sacked|reshuffle | How ministers and leaders fall | uk-executive | 5
+Prime ministers choose and dismiss ministers, and this power of **patronage** keeps colleagues loyal. But it works only while they think that the leader can win. Thatcher, Johnson and Starmer all lost the support of their own side between elections.
+Ministers usually go for one of three reasons: disagreeing with policy (collective responsibility), a failure in their department or their own conduct (individual responsibility). Conduct is now the most common.
+The prime minister decides what happens when the Ministerial Code is broken. Critics say that this makes the leader both judge and friend of the accused.
+
+@@ uk | second jobs?|mps?.{0,20}(?:earn|expenses)|outside interests|standards commissioner|ministerial code|sleaze | Standards and trust in MPs | uk-parliament | 5
+MPs are allowed to have other jobs, but they have to declare what they earn and mustn't be paid to lobby for anyone. The House of Commons can suspend an MP who breaks the rules, and a long enough suspension can lead to a **recall petition** and a by-election.
+Supporters say that outside work keeps MPs in touch with real life. Critics say that representing voters is already a full-time job, and that paid work creates conflicts of interest.
+The expenses scandal of 2009 did lasting damage to trust. In 2021 Boris Johnson's government tried to protect Owen Paterson, who had broken the lobbying rules, and had to give up within a day.
+
+@@ uk | donations?|donors?|electoral commission|party funding|lobby(?:ing|ists?) | Money and influence in politics | uk-parties | 1
+British parties are paid for by members, donors and, in Labour's case, trade unions. Opposition parties also receive public **Short money**. Large donations have to be declared to the Electoral Commission, and spending on campaigns is capped.
+There's no upper limit on the size of a donation from a permitted donor, so critics say that rich people can buy access. Plans for a cap have failed because each party thinks that the rules would help its rivals.
+More state funding would reduce the influence of donors, but voters might object to paying for parties they dislike.
+
+@@ uk | by-election|general election|\bpolls?\b|yougov|voters?\b|turnout|first past the post|voting age|votes at 16 | Elections and voters | uk-electoral | 1
+MPs are elected by First Past the Post: the candidate with the most votes in each of 650 constituencies wins, even without a majority. In 2024 Labour won 63% of the seats with 34% of the votes.
+Voters are much less loyal to one party than they were. Age and education are now better guides to how someone votes than social class alone.
+Treat a single poll or by-election with care. Polls carry a margin of error of about three points, and by-elections have low turnouts and attract protest votes.
+
+@@ uk | brexit|\beu\b|european union|brussels|single market|customs union | Britain and Europe after Brexit | uk-relations | 5
+The UK voted to leave the EU in 2016 by 52% to 48%, and left in January 2020. Parliament is again free to make law in areas once decided in Brussels.
+But legal sovereignty isn't the same as practical power. British firms that sell to the EU still have to meet its rules, without the UK having a vote on them.
+Brexit split both main parties and created new political identities. It also raised a question that hasn't gone away: when a referendum and Parliament disagree, who speaks for the people?
+
+@@ uk | defence|armed forces|military|\bnato\b|\bwar\b|drones?|veterans | War, defence and Parliament | uk-executive | 1
+Sending troops into action is a **prerogative power**: in law, the prime minister can do it without asking Parliament. Since the Iraq vote of 2003 there has been a growing expectation that MPs should have a say first.
+That expectation has limits. In 2013 the Commons rejected action in Syria and David Cameron accepted it. In 2018 Theresa May ordered air strikes there with no vote in advance.
+This is a good test of conventions. They depend on leaders choosing to follow them, because no court will enforce them.
+
+@@ uk | strikes?\b|trade unions?|\bunions?\b|\btuc\b|workers' rights|parental leave|paternity|minimum wage | Unions, workers and the Labour Party | uk-parties | 3
+Trade unions helped to found the Labour Party in 1900 and still give it money. They're sectional pressure groups, and their influence depends greatly on who is in government.
+Thatcher's laws in the 1980s limited strikes, and later Conservative governments added more. Labour's Employment Rights Act 2025 moved the other way and strengthened rights at work.
+The argument shows a difference between the parties: whether the state should protect workers, or leave employers and employees freer to agree terms.
+
+@@ uk | benefits?\b|welfare|universal credit|pensions?|pensioners|child poverty|two-child | Welfare and the role of the state | uk-parties | 3
+Welfare divides the parties and also divides them within. One-nation Conservatives and social democrats see it as a way to hold society together. Thatcherites worry that it's expensive and encourages dependence.
+Age matters here. Older people vote in much greater numbers than younger ones, which helps to explain why pensions have been better protected than other benefits.
+Governments of all kinds have been forced to retreat on it. Labour restored most winter fuel payments in 2025, and softened its cuts to disability benefits after its own MPs rebelled.
+
+@@ uk | net zero|climate|environment|north sea|oil and gas|renewable | Climate policy and party politics | uk-democracy | 5
+The Climate Change Act 2008 passed with support from every main party, and in 2019 the UK set a legal target of net zero emissions by 2050. That agreement has since broken down, with Reform UK and the Conservatives turning against the target.
+Pressure groups show the choice of methods. Friends of the Earth lobbies and goes to court, while Just Stop Oil used disruption, which won publicity but also led to tougher protest laws.
+The Greens won four seats in 2024, a record, with nearly 7% of the vote.
+
+@@ uk | police|prisons?|crime|sentenc(?:e|ing)|home office|terror | Law, order and liberty | uk-democracy | 8
+Governments have a duty to keep people safe, and voters expect it. The political argument is about how much liberty should be given up in exchange.
+In 2004 the Law Lords ruled that holding foreign terror suspects without trial broke human rights law. In 2005 MPs refused to allow 90 days' detention without charge, Tony Blair's first defeat in the Commons.
+The Home Office is one of the four great offices of state, and one of the riskiest. Several home secretaries have lost their jobs over immigration or their own conduct.
+
+@@ us | executive orders?|directs administration|signs? documents|executive action|memorandum | Executive orders and presidential power | us-presidency | 2
+An executive order tells the federal government how to carry out the law. It doesn't need a vote in Congress, so it lets a president act quickly, above all when Congress is divided or hostile.
+Its weakness is that it can be struck down in court or cancelled by the next president. It can't create a new law or spend money that Congress hasn't approved.
+Heavy use of orders can be read in two ways: as an **imperial presidency** getting round Congress, or as a sign that the president can't win enough votes to pass laws.
+
+@@ us | tariffs?|trade war|trade deal|import tax|imports? | Tariffs: who has the power? | us-presidency | 4
+The Constitution gives Congress the power to tax imports and to regulate trade with other countries. Over time, Congress has passed laws that let presidents set tariffs in certain situations, such as threats to national security.
+In 2026 the Supreme Court ruled six to three in *Learning Resources v Trump* that a 1977 emergency powers law didn't allow the president to impose tariffs. Presidents still have other trade laws they can use.
+It's a strong example for checks and balances. Notice that the Court, and not Congress, did the checking.
+
+@@ us | supreme court|justices\b|(?:chief|associate) justice|scotus|roe v|oral arguments? | The Supreme Court and politics | us-court | 1
+The nine justices are nominated by the president, confirmed by the Senate and serve for life. Six were appointed by Republican presidents and three by Democrats.
+The Court can strike down laws and presidential actions that break the Constitution. It gave itself that power of judicial review in *Marbury v Madison* in 1803.
+Critics see it as a political body whose decisions follow the views of its members. Defenders point to cases in which conservative justices have ruled against conservative presidents.
+
+@@ us | federal judge|appeals court|judge (?:blocks?|rules?|orders?)|lawsuits?|legal fight|sued?\b|injunction | The courts as a check on the president | us-presidency | 4
+Federal judges below the Supreme Court can also block a president's policy. Presidents of both parties have seen important plans held up within days of announcing them.
+In *Trump v CASA* in 2025 the Supreme Court limited the power of a single judge to block a policy for the whole country, which weakened this check.
+States and pressure groups now use the courts as a main way of fighting a president. Republican states sued Joe Biden, and Democratic states sue Donald Trump.
+
+@@ us | senate|senators?\b|filibuster|confirm(?:ed|ation)|nominee | The Senate and its special powers | us-congress | 1
+Every state has two senators, whatever its size. The Senate alone confirms judges and cabinet members, and approves treaties by a two-thirds vote.
+Most bills need 60 votes out of 100 to end a **filibuster**, so the minority party can stop a great deal. Judges and other nominees need only a simple majority.
+Supporters say that this protects small states and encourages compromise. Critics say that it lets senators who represent a minority of Americans block what most of them want.
+
+@@ us | house speaker|speaker of the house|house republicans|house democrats|representatives|congress(?:ional)?\b|bill\b|legislation|lawmakers | How Congress works, and why it gets stuck | us-congress | 3
+A bill has to pass both the House and the Senate in the same form and then be signed by the president. Most never get past a committee.
+Parties now vote together far more than they once did. When one party holds the White House and the other holds a chamber of Congress, the result is often **gridlock**.
+Because so few bills pass, leaders pack many subjects into one enormous bill that must go through. That gets things done, but leaves members little time to read what they're voting for.
+
+@@ us | government shutdown|shutdown|spending bill|debt ceiling|appropriations|budget | The power of the purse | us-congress | 4
+Only Congress can approve federal spending. If it can't agree on time, parts of the government shut down and many federal employees go unpaid.
+The shutdown of late 2025 lasted 43 days, the longest in history. Each side blames the other, because voters rarely agree on who was at fault.
+This is one of the strongest powers that Congress has over a president. It can also be a blunt one, since ordinary people suffer first.
+
+@@ us | impeach(?:ed|ment)?|investigat(?:e|es|ion|ions)|house committee|withh(?:old|eld)\w* (?:documents|records|files)|\bfiles\b|subpoenas?|oversight|epstein|special counsel | Congress investigating the president | us-congress | 4
+Congress can hold hearings, demand documents and question officials under oath. This work is called **oversight**. It's usually much tougher when the president's opponents control a chamber.
+The House can impeach a president by a simple majority, but removal needs two-thirds of the Senate. No president has ever been removed in this way.
+Party loyalty is the main reason. In 2021 seven Republican senators voted to convict Donald Trump, the most ever from a president's own party, and it still wasn't enough.
+
+@@ us | midterms?|primar(?:y|ies)|(?:potential|democratic|republican|presidential) (?:\w+ )?candidates?|2028|nomination|caucus|electoral college|swing states? | How Americans choose their leaders | us-elections | 1
+Candidates for president first have to win their party's nomination through **primaries** and **caucuses** held in each state. This lets ordinary voters choose, but gives great influence to states that vote early and to the most committed supporters.
+The general election is decided by the Electoral College. A candidate needs 270 of 538 votes, and nearly every state gives all of its votes to the winner there. That's why campaigns concentrate on a few swing states.
+Midterm elections halfway through a president's term usually go against the president's party. In November 2026 the Democrats won control of both houses of Congress.
+
+@@ us | super pacs?|campaign (?:finance|funds?|cash)|donors?|fundrais(?:er|ing)|lobby(?:ing|ists?) | Money in American politics | us-elections | 3
+Limits on spending in elections are hard to impose in the USA because the Supreme Court treats spending as a form of free speech. *Buckley v Valeo* in 1976 began this, and *Citizens United* in 2010 let companies and unions spend without limit on independent campaigning.
+**Super PACs** can raise unlimited sums but aren't allowed to coordinate their spending with a candidate. Critics say that this rule is weak in practice.
+Money doesn't guarantee victory. It matters most in primaries and for candidates who aren't yet well known.
+
+@@ us | abortion|dobbs|reproductive | Abortion, the Court and the states | us-court | 4
+In 1973 *Roe v Wade* found a right to abortion in the Constitution. In 2022 *Dobbs v Jackson* overturned it and handed the question back to the states.
+The law now depends on where someone lives, which is **federalism** in action. Voters in several states, including some conservative ones, have backed abortion rights in direct ballots.
+It's a key example for three debates at once: how much justices should respect earlier rulings, how far presidents shape the law through appointments, and whether rights should vary between states.
+
+@@ us | immigration|border|deport(?:ed|ation|ations)?|\bice\b|migrants?|citizenship|daca | Immigration and federal power | us-presidency | 2
+Immigration law is made by Congress, but it hasn't passed a major reform for decades. Presidents have filled the gap with executive action, from Barack Obama's protection for people brought in as children to Donald Trump's travel bans and deportations.
+The policy often ends up in court. In 2026 the Supreme Court rejected an order that would have denied citizenship to some children born in the United States, relying on the 14th Amendment.
+It also divides Washington from the states. Some cities and states refuse to help federal immigration officers, while others go further than Washington does.
+
+@@ us | \bguns?\b|second amendment|mass shooting|\bnra\b|firearms? | Guns and the Second Amendment | us-court | 5
+The Second Amendment protects "the right of the people to keep and bear Arms". In *District of Columbia v Heller* in 2008 the Supreme Court said that this covers a private person's gun at home, and in 2022 it made gun laws harder to defend.
+Congress rarely acts. Even after the Sandy Hook school shooting in 2012, a plan for wider background checks fell short of the 60 votes it needed in the Senate.
+Compare the UK, which banned most handguns soon after the Dunblane shooting of 1996. The difference comes from the Constitution, the Senate's rules and political culture.
+
+@@ us | voting rights|gerrymander(?:ing|ed)?|redistrict(?:ing|ed)?|voter id|ballots?\b|district maps? | Who draws the lines and who gets to vote | us-court | 6
+States run elections, even for Congress, so the rules on registration, postal voting and identification are different across the country. In most states politicians also draw the districts, and can shape them to help their own party. This is **gerrymandering**.
+The Voting Rights Act of 1965 gave Washington power to stop racial discrimination in voting. The Supreme Court has weakened it several times, most recently in *Louisiana v Callais* in 2026.
+In 2019 the Court also said that federal judges can't stop gerrymandering for party advantage, which leaves the question to states and Congress.
+
+@@ us | cannabis|marijuana|\bweed\b|medicaid|obamacare|affordable care act|governors?\b|state law | Federalism: Washington and the states | us-constitution | 4
+The 10th Amendment keeps for the states any power that the Constitution doesn't give to the federal government. States set many of their own laws on crime, schools, health and elections.
+The two levels often disagree. Many states allow cannabis while federal law still restricts it, and people can end up following one law while breaking another.
+Washington's strongest tool is money. It can attach conditions to grants, though the Supreme Court limited how far it can push the states in the 2012 case about the Affordable Care Act.
+
+@@ us | cabinet|white house staff|chief of staff|fired\b|fires\b|attorney general|secretary of (?:state|defen[cs]e|war) | The president's team | us-presidency | 3
+American cabinet members aren't members of Congress. The president chooses them, the Senate confirms them and the president can dismiss them at any time. They have no collective responsibility like a British cabinet.
+Presidents often rely more on the Executive Office of the President, which includes the White House staff and the National Security Council. Its senior staff work close to the president, and most don't need the Senate's approval.
+In *Trump v Slaughter* in 2026 the Supreme Court also let the president dismiss members of independent agencies, which strengthened control over the wider executive.
+
+@@ us | military|troops|air ?strikes?|war powers|pentagon|national guard|\bwar\b | The president as commander-in-chief | us-presidency | 5
+The Constitution splits power over war. Congress declares it, and the president commands the armed forces. Congress last made a formal declaration in 1942, yet presidents have sent troops into action many times since.
+The War Powers Resolution of 1973 says that a president must tell Congress within 48 hours and stop after 60 days without its approval. Presidents of both parties have found ways round it.
+This is the best evidence for the idea of an **imperial presidency**, since the president is much less limited abroad than at home.
+
+@@ us | china|russia|ukraine|treat(?:y|ies)|foreign policy|sanctions|export controls?|chips | Who controls foreign policy? | us-presidency | 5
+Presidents lead on foreign policy. They meet other leaders, make agreements and command the armed forces, and can act much faster than Congress.
+But Congress has real power too. It can pass sanctions, control money and restrict trade in sensitive technology, and the Senate must approve treaties by two-thirds. To avoid that vote, presidents often make **executive agreements** instead.
+When Congress and the president agree on a rival such as China, laws can pass with support from both parties, which is now rare on other subjects.
+
+@@ us | republicans?|democrats?|\bgop\b|\bmaga\b|progressives? | Parties and polarisation | us-elections | 5
+The two main parties are broad coalitions. Republicans include business conservatives, religious conservatives and Donald Trump's nationalist supporters. Democrats run from moderates to progressives such as Alexandria Ocasio-Cortez.
+The parties have moved further apart since the 1970s, a change called **polarisation**. Voters increasingly dislike the other side, which keeps very different groups together inside each party.
+Primaries make it stronger, because members of Congress may fear a challenger from their own party more than defeat by the other one.

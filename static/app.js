@@ -21,7 +21,7 @@ function el(tag, props, ...kids) {
     else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
     else node.setAttribute(k, v === true ? "" : v);
   }
-  node.append(...kids.flat(2).filter(k => k != null && k !== false && k !== ""));
+  node.append(...kids.flat(Infinity).filter(k => k != null && k !== false && k !== ""));
   return node;
 }
 function icon(name, cls) {           // drawings come from our own icons folder, never from a feed
@@ -313,8 +313,8 @@ async function viewStory(live, day, id) {
   if (s.background?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "Who and what"),
     el("div", {class: "who"}, s.background.map(b => el("div", {class: "box"}, el("h3", {}, out(b.url, b.name)), el("p", {}, b.text)))),
     el("p", {class: "small soft", style: "margin-top:8px"}, "From Wikipedia (CC BY-SA).")));
-  if (s.context) left.append(el("section", {class: "sec body"}, el("h2", {}, "The background: " + s.context.name), s.context.text.map(p => el("p", {}, p)),
-    el("p", {class: "small soft"}, "From ", out(s.context.url, "Wikipedia"), " (CC BY-SA). Matched automatically.")));
+  if (s.context) { const ours = s.context.url.startsWith("#"); left.append(el("section", {class: "sec body"}, el("h2", {}, "The background: " + s.context.name), s.context.text.map(p => el("p", {}, ours ? rich(p) : p)),
+    el("p", {class: "small soft"}, ours ? el("a", {href: s.context.url}, "Read the full lesson") : ["From ", out(s.context.url, "Wikipedia"), " (CC BY-SA). Matched automatically."]))); }
   const lesson = lessons && lessons[s.lesson[0]]?.[s.lesson[1]];
   if (lesson) left.append(el("section", {class: "sec body"}, el("h2", {}, "The politics behind it"), lesson.text.slice(s.lesson[2], s.lesson[2] + 3).map(p => el("p", {}, rich(p))),
     el("p", {style: "margin-top:16px"}, el("a", {class: "btn alt", href: "#lesson/" + s.lesson[0] + "/" + s.lesson[1]}, icon("graduation-cap"), "Full lesson: " + lesson.title))));
@@ -967,7 +967,7 @@ let turn = 0, cameFrom = null, here = location.hash;
 const scrolls = {};
 async function render() {
   const [name, a, b] = view(), mine = ++turn, live = () => mine === turn;
-  closeReader(); if (timer) { clearInterval(timer); timer = null; }
+  closeReader(); document.querySelectorAll("dialog[open]").forEach(d => d.close()); if (timer) { clearInterval(timer); timer = null; }
   const tab = HOME[name] ?? name;
   $("nav").replaceChildren(...TABS.map(([k, text, pic]) => el("a", {href: "#" + k, "aria-current": k === tab ? "page" : null}, icon(pic), text)));
   main.replaceChildren();

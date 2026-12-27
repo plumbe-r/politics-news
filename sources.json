@@ -3,10 +3,10 @@
   {"name": "Sky News", "region": "uk", "kind": "news", "url": "https://feeds.skynews.com/feeds/rss/politics.xml"},
   {"name": "The Guardian", "region": "uk", "kind": "news", "url": "https://www.theguardian.com/politics/rss"},
   {"name": "The Telegraph", "region": "uk", "kind": "news", "url": "https://www.telegraph.co.uk/politics/rss.xml"},
-  {"name": "The Independent", "region": "uk", "kind": "news", "url": "https://www.independent.co.uk/news/uk/politics/rss"},
   {"name": "PoliticsHome", "region": "uk", "kind": "news", "url": "https://www.politicshome.com/news/rss"},
+  {"name": "Politics.co.uk", "region": "uk", "kind": "news", "url": "https://www.politics.co.uk/feed/"},
   {"name": "ConservativeHome", "region": "uk", "kind": "comment", "leaning": "Conservative comment site", "url": "https://conservativehome.com/feed/"},
-  {"name": "Left Foot Forward", "region": "uk", "kind": "comment", "leaning": "left-wing comment site", "url": "https://leftfootforward.org/feed/"},
+  {"name": "LabourList", "region": "uk", "kind": "comment", "leaning": "Labour-supporting comment site", "url": "https://labourlist.org/feed/"},
   {"name": "The Conversation", "region": "uk", "kind": "explainer", "url": "https://theconversation.com/uk/politics/articles.atom"},
   {"name": "Commons Library", "region": "uk", "kind": "explainer", "url": "https://commonslibrary.parliament.uk/feed/"},
   {"name": "NPR", "region": "us", "kind": "news", "url": "https://feeds.npr.org/1014/rss.xml"},
@@ -17,6 +17,5 @@
   {"name": "Stateline", "region": "us", "kind": "news", "filter": true, "url": "https://stateline.org/feed/"},
   {"name": "SCOTUSblog", "region": "us", "kind": "explainer", "url": "https://www.scotusblog.com/feed/"},
   {"name": "Full Fact", "region": "uk", "kind": "factcheck", "url": "https://fullfact.org/feed/all/"},
-  {"name": "FactCheck.org", "region": "us", "kind": "factcheck", "url": "https://www.factcheck.org/feed/"},
-  {"name": "PolitiFact", "region": "us", "kind": "factcheck", "url": "https://www.politifact.com/rss/factchecks/"}
+  {"name": "FactCheck.org", "region": "us", "kind": "factcheck", "url": "https://www.factcheck.org/feed/"}
 ]

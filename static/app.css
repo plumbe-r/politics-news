@@ -202,7 +202,7 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 .lessons li.done::before{content:"✓";background:var(--c);color:var(--card)}
 .lessons a{font-weight:600}.lessons .small{display:block;margin-top:2px}
 .lesson{margin-top:26px;font-size:1.09rem;line-height:1.72}
-.lesson p+p{margin-top:1.05em}
+.lesson p~p{margin-top:1.05em}
 .tip{margin-top:28px;border-left:4px solid var(--c)}.tip h2{font-size:1.08rem;margin-bottom:6px}
 .next{display:inline-flex;align-items:center;gap:5px;margin-left:10px;padding-left:11px;border-left:1px solid color-mix(in srgb,var(--soft) 40%,transparent);font-variant-numeric:tabular-nums}
 .next svg{width:15px;height:15px}

@@ -39,7 +39,7 @@ function openReader(title, blocks) {              // blocks: [text, element on t
   closeReader();
   const list = blocks.flatMap(([text, node], b) => pieces(text).map(p => ({text: p, node, b})));
   if (!list.length) return;
-  let at = 0, playing = false, token = 0, tries = 0, begun = 0, heard = false, quietFor = 0, current = null, watch = null, wait = null, plainVoice = false;
+  let at = 0, playing = false, token = 0, tries = 0, begun = 0, heard = false, quietFor = 0, current = null, watch = null, wait = null, plainVoice = false, refused = 0;
   const speeds = [0.8, 1, 1.15, 1.3, 1.5, 1.75, 2];
   let speed = speeds.includes(setting("speed", 1)) ? setting("speed", 1) : 1;
   const note = el("p", {class: "small", role: "status", hidden: true}), where = el("span", {class: "small soft"}), bar = el("i");
@@ -84,7 +84,7 @@ function openReader(title, blocks) {              // blocks: [text, element on t
     u.lang = voice ? voice.lang.replace("_", "-") : "en-GB"; u.rate = speed;
     heard = false; quietFor = 0; begun = Date.now();
     u.onstart = () => { if (mine !== token) return; heard = true; if (tries > 1) { plainVoice = !voice; if (voice) pick.value = voice.voiceURI; } tries = 0; say(""); };   // keep whichever voice worked
-    u.onend = () => { if (mine === token && playing) { if (!heard && Date.now() - begun < 150) return retry(); at++; speak(); } };
+    u.onend = () => { if (mine === token && playing) { if (!heard && Date.now() - begun < 150) { refused++; return retry(); } at++; speak(); } };
     u.onerror = e => { if (mine === token && playing) e.error === "not-allowed" ? (pause(), say("Your browser blocked the sound. Press play.")) : retry(); };
     try { synth.resume(); synth.speak(u); } catch { retry(); }
   }
@@ -94,7 +94,7 @@ function openReader(title, blocks) {              // blocks: [text, element on t
     if (synth.speaking || synth.pending) { token++; synth.cancel(); wait = setTimeout(speak, 90); } else speak();
   }
   function retry() {
-    if (++tries > 4) { pause(); return say(voices.length ? "No sound is coming out. Try another voice, check your volume, and on an iPhone check the silent switch." : "This device doesn't have a voice installed, or this browser can't use it. Try Chrome, Edge or Safari."); }
+    if (++tries > 4) { pause(); return say(refused > 3 ? "This browser won't read aloud, which is common inside other apps. Open the app in Chrome, Edge or Safari instead." : voices.length ? "No sound is coming out. Try another voice, check your volume, and on an iPhone check the silent switch." : "This device doesn't have a voice installed, or this browser can't use it. Try Chrome, Edge or Safari."); }
     token++; synth.cancel(); clearTimeout(wait); wait = setTimeout(speak, 150 * tries);
   }
   function check() {                                     // runs every second while playing
@@ -105,7 +105,7 @@ function openReader(title, blocks) {              // blocks: [text, element on t
     if (heard && quietFor > 1) { at++; return start(); }                   // finished without telling us
     if (heard && gone > 7000 + length * 130 / speed) { at++; start(); }    // stuck part way through
   }
-  function play() { if (at >= list.length) at = 0; playing = true; tries = 0; say(""); face(); clearInterval(watch); watch = setInterval(check, 1000); start(); }
+  function play() { if (at >= list.length) at = 0; playing = true; tries = refused = 0; say(""); face(); clearInterval(watch); watch = setInterval(check, 1000); start(); }
   function pause() { playing = false; token++; clearInterval(watch); clearTimeout(wait); synth.cancel(); face(); }
   function again() { if (playing) { tries = 0; start(); } mark(); }
   function jump(step) {
@@ -320,6 +320,7 @@ function carryOn() {
 
 /* ------------------------------------------------- election results */
 const PARTY = {Con: ["Conservative", "usa"], Lab: ["Labour", "gov"], Lib: ["Liberals and Lib Dems", "idea"], Green: ["Greens", "pol"], Dem: ["Democrat", "usa"], Rep: ["Republican", "gov"], Reform: ["Reform UK", "soft"], SNP: ["SNP", "soft"], UKIP: ["UKIP", "soft"]};
+const named = (b, words) => { b.setAttribute("aria-label", words); b.title = words; return b; };
 async function viewResults(live, country, year) {
   const all = (await getLibrary()).results; if (!live()) return;
   if (!all) return main.append(toTopics("#library", "The library"), el("p", {class: "lede"}, "This couldn't be loaded. Check your connection."));
@@ -332,7 +333,7 @@ async function viewResults(live, country, year) {
   const need = Math.floor(total / 2) + 1, mentions = (await getLibrary()).shelves.find(s => s.id === (country === "US" ? "elections-us" : "elections-uk")), story = mentions.items.findIndex(x => x.name === when || x.name.replace("February", "Feb").replace("October", "Oct") === when);
   main.append(toTopics("#library", "The library"), el("h1", {}, "Votes against seats"), el("p", {class: "lede"}, country === "UK" ? "What each party won at every general election since 1945, and what it would have won if seats matched votes." : "The popular vote and the Electoral College at every presidential election since 1960."),
     el("div", {class: "row", style: "margin-bottom:20px"}, segment("Choose a country", [["UK", "UK"], ["US", "USA"]], country, c => location.replace("#results/" + c)),
-      at > 0 && button("round", () => go(list[at - 1][0]), icon("chevron-left")), pick, at + 1 < list.length && button("round flip", () => go(list[at + 1][0]), icon("chevron-left"))),
+      at > 0 && named(button("round", () => go(list[at - 1][0]), icon("chevron-left")), "Previous election"), pick, at + 1 < list.length && named(button("round flip", () => go(list[at + 1][0]), icon("chevron-left")), "Next election")),
     el("section", {class: "box"}, el("h2", {}, when + ": " + (best[2] >= need ? full(best[0]) + (country === "UK" ? " majority" : " win") : "nobody won a majority")),
       parties.map(([p, v, s]) => el("div", {class: "party"}, el("h3", {}, full(p)), row("Votes", v, PARTY[p]?.[1] || "soft"), row(country === "US" ? "Electors" : "Seats", s / total * 100, PARTY[p]?.[1] || "soft"),
         el("p", {class: "small soft"}, s + " " + seatWord + ". If they matched votes: about " + Math.round(total * v / 100) + "."))),
