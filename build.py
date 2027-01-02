@@ -29,7 +29,7 @@ import archive
 from big import ALWAYS, why_big
 from cards import FACTS
 from course import LESSONS, QUESTIONS, Matcher
-from library import ESSAYS, SHELVES, angles, comparisons, extra_cards, paragraphs, results, true_false
+from library import ESSAYS, SHELVES, angles, comparisons, concepts, extra_cards, paragraphs, results, true_false
 import videos
 from deep import DEEP
 from extras import EXAMPLES, THINKERS
@@ -63,6 +63,7 @@ NOT_NEWS = re.compile(r"\|\s*\S+ \S+|join (?:the|our|us)\b|live discussion|newsl
                       r"|\bquiz\b|cartoon|in pictures|crossword|christmas advert|letters?:|\bpolitics live\b|[–—-]\s*(?:as it happened|(?:\w+ ){0,2}live)\s*$"
                       r"|^(?:Chris Mason|Laura Kuenssberg|Henry Zeffman|Faisal Islam)\s*:|\bsays about your?\b"
                       r"|\bsanta\b|christmas (?:cards?|trees?|lights|jumpers?|travel|recipes?)|\bhoroscope|\brecipes?\b"
+                      r"|\b\d+ (?:moments|things|takeaways|ways|reasons|times|quotes)\b|\bsunday shows\b|\bpreview:|\b(?:politicians|ministers|we|labour|britain) must\b"
                       r"|answers? your questions|\bas it happened\b", re.I)
 
 
@@ -177,7 +178,7 @@ def fetch_all(sources):
     for source in sources:
         try:
             request = urllib.request.Request(source["url"], headers={
-                "User-Agent": "PoliticsNewsFeed/2.0 (personal RSS reader; runs once a day)",
+                "User-Agent": "PoliticsNewsFeed/2.0 (personal RSS reader; runs twice a day)",
                 "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
             with urllib.request.urlopen(request, timeout=30) as response:
                 found = parse_feed(response.read(8_000_000), source)
@@ -261,6 +262,9 @@ IS_POLITICS = re.compile(r"\b(?:MPs?|MSPs?|peers?|ministers?|secretary|parliamen
                          r"defence|defense|military|armed forces|troops|immigration|civil servants?|burnham|badenoch|pm)\b", re.I)
 
 
+OPINION_PAGE = re.compile(r"/(?:commentisfree|opinions?|comment|columnists?)/", re.I)
+
+
 def used_before(day):
     """Addresses of every story shown on an earlier day, so it isn't shown again as today's."""
     seen = set()
@@ -272,6 +276,7 @@ def used_before(day):
 def choose(items, region, now, old=frozenset()):
     news = [i for i in items if i["region"] == region and i["kind"] in ("news", "comment")
             and i["link"] not in old
+            and not (i["kind"] == "news" and OPINION_PAGE.search(i["link"]))
             and not (i["kind"] == "news" and NOT_NEWS.search(i["title"]))]
     for hours in (NEWS_HOURS, 72):       # look further back on quiet days
         recent = [i for i in news if timedelta(0) <= now - i["when"] + timedelta(hours=1)
@@ -292,7 +297,7 @@ def choose(items, region, now, old=frozenset()):
             main, ideas, strength = score_topics(lead["title"], joined, region)
             if lead["filter"] and len(reports) == 1 and strength < 3:
                 continue
-            if not main and not IS_POLITICS.search(lead["title"] + " " + lead["blurb"][:300]):
+            if not main and not IS_POLITICS.search(lead["title"]):
                 continue                         # politics sections still carry weather and travel
             age = (now - max(m["when"] for m in reports)).total_seconds() / 3600
             rank = len(reports) * 3 + min(strength, 8) * 0.5 - age / 12
@@ -431,9 +436,9 @@ def same_fact(one, two):
     return len(a & b) >= 0.7 * max(1, min(len(a), len(b)))
 
 
-def same_words(paragraph, summary):
+def same_words(paragraph, summary, share=0.8):
     a, b = set(words(paragraph)), set(words(summary))
-    return bool(a) and len(a & b) >= 0.8 * len(a)
+    return bool(a) and len(a & b) >= share * len(a)
 
 
 TALLY = Counter()
@@ -457,6 +462,39 @@ def fix_jobs(text, holders):
     return text
 
 
+# Sentences about the reporting and not about the news
+ABOUT_REPORT = re.compile(r"\b(?:media outlets|the (?:article|newspaper|outlet|text|piece) |(?:BBC(?: US| News)?|Fox News|Sky News|The Hill|NPR|The Guardian(?: US)?|The Telegraph|PoliticsHome)(?:'s)? (?:also |has |have )?"
+                          r"(?:report(?:s|ed|ing)?|cover(?:s|ed|age)|note[sd]|state[sd]|argue[sd]|describe[sd]|said|says|highlight\w*)\b(?! that))", re.I)
+SAYS_THAT = re.compile(r"^(?:According to )?(?:The )?(?:BBC(?: US| News)?|Fox News|Sky News|Hill|NPR|Guardian(?: US)?|Telegraph|PoliticsHome|article|report|newspaper)(?: also)?(?: (?:reports?|reported|states?|notes?|says?|said) that|,) ", re.I)
+NEEDS_BEFORE = re.compile(r"(?:He|She|They|It|This|That|These|Those|His|Her|Their|Its|However|But|Instead|Meanwhile|In response|Critics, however|"
+                          r"The (?:incident|resolutions?|situation|move|decision|case|ruling|measures?|statement|expert|charity|document|report|shift|change|proposals?|plan|group|poll|survey|deal|vote|both))\b")
+
+
+def tidy(sentence):
+    found = SAYS_THAT.match(sentence)
+    if found:
+        sentence = sentence[found.end():]
+        sentence = sentence[:1].upper() + sentence[1:]
+    return "" if ABOUT_REPORT.search(sentence) else sentence
+
+
+def fuller(summary, detail, facts, least=55):
+    """Makes a short first summary longer with sentences that have already passed the checks. Nothing is said twice."""
+    detail, facts = [split_sentences(p) for p in detail], list(facts)
+    while len(summary.split()) < least and detail:
+        if not detail[0]:
+            detail.pop(0)
+            continue
+        extra = detail[0].pop(0)
+        if not same_words(extra, summary, 0.6):
+            summary += " " + extra
+    while len(summary.split()) < 40 and facts and not any(detail):
+        extra = facts.pop(0)
+        if not same_words(extra[0], summary, 0.6):
+            summary += " " + extra[0]
+    return summary, [" ".join(p) for p in detail if p], facts
+
+
 def add_ai(story):
     """Try to add a checked, several-paragraph write-up. Returns True if any of it was used."""
     source_text = sources_for(story)
@@ -476,7 +514,8 @@ def add_ai(story):
         f"NEWS TEXT\n{source_text}\n\n" + (f"JOBS TODAY (use these if you mention a job): {jobs}.\n\n" if jobs else "") +
         "Write everything in your own words, clearly enough for a student who hasn't followed the story. Explain who people are if "
         "the text says. Only report what the text says. Don't comment on what it highlights, shows or could mean, and don't copy sentences.\n"
-        "summary: 1 or 2 sentences saying what happened.\n" + ask,
+        "summary: " + ("4 or 5 sentences" if size > 1800 else "3 or 4 sentences" if size > 600 else "1 or 2 sentences") + " giving the full picture to somebody who reads nothing else: "
+        "what happened, who did it, why, and what it leads to, as far as the text says.\n" + ask,
         {"type": "object", "required": ["summary", "paragraphs", "facts"], "properties": {
             "summary": {"type": "string"},
             "paragraphs": {"type": "array", "items": {"type": "string"}, "maxItems": 6},
@@ -491,8 +530,8 @@ def add_ai(story):
         TALLY[reason or "passed"] += 1
         return not reason
 
-    summary = split_sentences(fix_jobs(trim_commentary(str(answer.get("summary", ""))), holders))
-    paragraphs = [split_sentences(fix_jobs(trim_commentary(str(p)), holders)) for p in answer.get("paragraphs") or []]
+    summary = [x for x in map(tidy, split_sentences(fix_jobs(trim_commentary(str(answer.get("summary", ""))), holders))) if x]
+    paragraphs = [[x for x in map(tidy, split_sentences(fix_jobs(trim_commentary(str(p)), holders))) if x] for p in answer.get("paragraphs") or []]
     facts = []
     for fact in (fix_jobs(trim_commentary(str(f)), holders) for f in answer.get("facts") or []):
         if 15 <= len(fact) <= 260 and not any(same_fact(fact, other) for other in facts):
@@ -511,21 +550,23 @@ def add_ai(story):
         TALLY["AI said no"] += len(bad)
         fine -= bad
 
+    cut = [False]
+
     def keep(sentences):
-        """The sentences that passed. One starting "He" or "This" goes too if the sentence before it was cut."""
-        kept, gap = [], False
+        """The sentences that passed. One starting "He" or "The incident" goes too if the sentence before it was cut."""
+        kept = []
         for s in sentences:
-            if s not in fine or (gap and re.match(r"(?:He|She|They|It|This|That|These|Those|His|Her|Their|Its|However|But|Instead|Meanwhile|In response)\b", s)):
-                gap = True
+            if s not in fine or (cut[0] and NEEDS_BEFORE.match(s)):
+                cut[0] = True
                 continue
             kept.append(s)
-            gap = False
+            cut[0] = False
         return " ".join(kept)
 
     used = False
     final = keep(summary)
     if len(final) >= 60 and summary and summary[0] in fine:
-        story["summary"], story["ai"], used = final[:600], True, True
+        story["summary"], story["ai"], used = final, True, True
     detail = [p for p in map(keep, paragraphs) if len(p) >= 60]
     detail = [p for p in detail if not same_words(p, story.get("summary", ""))]     # no saying the same thing twice
     if detail:
@@ -533,6 +574,8 @@ def add_ai(story):
     facts = [[f, outlets] for f in facts if f in fine and (outlets := outlets_for(f, story["reports"]))]     # no source, no fact
     if facts:
         story["facts"], used = facts, True
+    if used:
+        story["summary"], story["detail"], story["facts"] = fuller(story["summary"], story.get("detail") or [], story.get("facts") or [])
     story["dropped"] = total - len(fine)
     TALLY["paragraphs"] += len(detail)
     return used
@@ -885,6 +928,38 @@ def check_saved(story):
 
 
 ANGLES = angles()
+CONCEPTS = concepts()
+
+
+def affects(story, most=4):
+    """The ideas a story connects to: [[concept id, which explanation, the sentence that shows it]].
+
+    It goes by the words in the story and fixed explanations written by hand, so nothing here is invented by AI."""
+    side, title, found = story["region"], story["title"], []
+    lines = [x for x in split_sentences(story["summary"]) + [x for p in story.get("detail") or [] for x in split_sentences(p)] if len(x) > 30]
+    for ident, c in CONCEPTS.items():
+        best = None
+        for n, (pattern, _, weak) in enumerate(c[side]):
+            top = {m.lower() for m in pattern.findall(title)}
+            hits = [(len({m.lower() for m in pattern.findall(x)}), -i, x) for i, x in enumerate(lines)]
+            hits = [h for h in hits if h[0]]
+            early = sum(1 for h in hits if -h[1] < 3)
+            points = 5 * len(top) + 2 * early + min(len(hits), 4) + (1 if c["topic"] in story["topics"] else 0)
+            points = points / 3 if weak else points
+            if (top or early or len(hits) >= 2) and (not best or points > best[0]):
+                best = (points, ident, n, max(hits)[2] if hits else "")
+        if best:
+            found.append(best)
+    found.sort(key=lambda b: -b[0])
+    strong = [b for b in found if b[0] >= max(2, 0.3 * found[0][0])][:most] if found else []
+    result = [[ident, n, shorten(quote, 260)] for _, ident, n, quote in strong]
+    for topic in story["topics"]:                 # something for every story that fits a topic
+        if len(result) >= 2:
+            break
+        for ident, c in CONCEPTS.items():
+            if topic in c[side + "*"] and ident not in [x[0] for x in result]:
+                result.append([ident, topic, ""])
+    return result
 
 
 def political_angle(region, title, text):
@@ -907,6 +982,8 @@ def fix_saved(story):
             holders = job_holders()
             story["summary"] = fix_jobs(story["summary"], holders) if story["ai"] else story["summary"]
             story["detail"] = [fix_jobs(p, holders) for p in story.get("detail") or [] if not same_words(p, story["summary"])]
+        story["detail"] = [" ".join(x for x in map(tidy, split_sentences(p)) if x) for p in story["detail"]]
+        story["summary"], story["detail"], story["facts"] = fuller(story["summary"], [p for p in story["detail"] if p], [f for f in story.get("facts") or [] if not isinstance(f, str)])
     story["background"] = [b for b in story.get("background") or [] if not DULL_PAGE.search(b["name"])]
     angle = political_angle(story["region"], story["title"], " ".join([story.get("summary", "")] + [str(p) for p in story.get("detail") or []]))
     if angle:
@@ -1090,6 +1167,13 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
+MOST_KEPT = 24       # stories from earlier in the day that stay on the page after the evening update
+
+
+def key_of(story):
+    return story["links"][0]["url"]
+
+
 def save_bank(stories, day):
     """Add today's stories to this month's file, without repeating any."""
     path = DATA / "bank" / f"{day[:7]}.json"
@@ -1113,16 +1197,20 @@ def icons():
     return {name: drawing for name, drawing in drawings.items() if not name.startswith("_")}
 
 
-FROM_HOUR = 4       # a morning page can be made from 4am, UK time
+SLOTS = ((4, 0), (16, 30))       # an update can start from 4am, and again from 4:30pm, UK time
+
+
+def slot_start(now):
+    """When the latest update of the day was due to start, or None before 4am."""
+    here = now.astimezone(LONDON)
+    due = [here.replace(hour=h, minute=m, second=0, microsecond=0) for h, m in SLOTS]
+    return max((d for d in due if d <= here), default=None)
 
 
 def already_done(page, now):
-    """True if the page online was made this morning. One made just after midnight doesn't count."""
-    found = re.search(r'"updated": *"([^"]+)"', page)
-    if not found:
-        return False
-    made, here = datetime.fromisoformat(found[1]).astimezone(LONDON), now.astimezone(LONDON)
-    return made.date() == here.date() and made.hour >= FROM_HOUR
+    """True if the page online was made since the latest update was due. One made just after midnight doesn't count."""
+    found, start = re.search(r'"updated": *"([^"]+)"', page), slot_start(now)
+    return bool(found and start and datetime.fromisoformat(found[1]) >= start)
 
 
 def check(now=None):
@@ -1130,7 +1218,7 @@ def check(now=None):
     now = now or datetime.now(timezone.utc)
     if os.environ.get("EVENT") != "schedule":       # you pressed the button or uploaded files
         return "skip=false"
-    if now.astimezone(LONDON).hour < FROM_HOUR:
+    if not slot_start(now):
         return "skip=true"
     owner, _, repo = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
     try:
@@ -1146,9 +1234,12 @@ def main():
     day = now.astimezone(LONDON).strftime("%Y-%m-%d")
     print("Downloading feeds")
     items, status = fetch_all(json.loads((ROOT / "sources.json").read_text(encoding="utf-8")))
-    old = used_before(day)
+    old, evening = used_before(day), now.astimezone(LONDON).hour >= 12
+    earlier = [s for s in read_json(DATA / "bank" / f"{day[:7]}.json", []) if s["day"] == day]     # from this morning
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        old |= {plain_url(link["url"]) for s in earlier for link in s["links"]}      # the evening update only writes up what's new
     chosen = {region: choose(items, region, now, old) for region in STORIES}
-    if not any(chosen.values()):
+    if not any(chosen.values()) and not earlier:
         sys.exit("No news could be downloaded, so yesterday's page has been left in place.")
     run_ai(chosen)
     add_background([s for group_ in chosen.values() for s in group_])
@@ -1159,7 +1250,15 @@ def main():
     stories = [publish(s, region, day) for region in STORIES for s in chosen[region]]
     today = {"updated": now.isoformat(timespec="seconds"), "day": day, "stories": stories,
              "explainers": explainers(items, now), "checks": checks, "status": status}
-    bank = save_bank(stories, day)
+    for story in stories:
+        story["when"] = "evening" if evening else "morning"
+    have = {plain_url(link["url"]) for s in stories for link in s["links"]}
+    kept = [s for s in earlier if plain_url(s["links"][0]["url"]) not in have][:MOST_KEPT]
+    bank = save_bank(stories + kept, day)
+    ids = {key_of(s) for s in kept}
+    kept = [s for s in bank if s["day"] == day and key_of(s) in ids]          # tidied copies
+    stories = sorted(stories + kept, key=lambda s: s["region"] != "uk")        # UK first, newest first within each
+    today["stories"] = stories
     today["threads"] = story_threads(bank, day)
     for story in bank:                      # tidy up stories saved by earlier versions
         story.pop("essay", None)
@@ -1177,21 +1276,23 @@ def main():
         story["lesson"] = matcher.pick(story["title"], story["summary"] + " " + " ".join(story.get("detail") or []),
                                        story["topics"] or [t["id"] for t in TOPICS if t["region"] == story["region"]])
         story["before"] = similar.find(story)
+        story["affects"] = affects(story)
 
     if SITE.exists():
         shutil.rmtree(SITE)
     shutil.copytree(ROOT / "static", SITE)
     # The list of past stories stays small; the full write-ups load one day at a time
-    heavy = ("detail", "facts", "background", "context", "check", "before", "lesson")
+    heavy = ("detail", "when", "facts", "background", "context", "check", "before", "lesson")
     write_json(SITE / "bank.json", [{k: v for k, v in s.items() if k not in heavy} for s in bank])
     for each in sorted({s["day"] for s in bank}):
         write_json(SITE / "days" / f"{each}.json", [s for s in bank if s["day"] == each])
     known = {s["links"][0]["url"] for s in bank}
     for year, events in past.items():
-        write_json(SITE / "archive" / f"{year}.json", [{**s, "lesson": matcher.pick(s["title"], s["summary"], s["topics"])}
+        write_json(SITE / "archive" / f"{year}.json", [{**s, "lesson": matcher.pick(s["title"], s["summary"], s["topics"]), "affects": affects(s, 3)}
                                                        for s in events if s["links"][0]["url"] not in known])
     write_json(SITE / "course.json", LESSONS)
     write_json(SITE / "library.json", {"shelves": SHELVES, "essays": ESSAYS, "compare": comparisons(), "results": results(),
+                                       "concepts": {i: {"ask": c["ask"], "why": {side: [w for _, w, _ in c[side]] for side in ("uk", "us")}, "other": {**c["uk*"], **c["us*"]}} for i, c in CONCEPTS.items()},
                                        "truefalse": true_false(), "paragraphs": paragraphs()})
     try:
         clips = videos.refresh(DATA / "videos.json", score_topics, note)
@@ -1199,7 +1300,7 @@ def main():
         note(f"Videos: skipped ({type(error).__name__}: {error})")
         clips = {"groups": {t: [[i, title, ""] for i, title in group] for t, group in videos.GROUPS.items()}, "new": []}
     write_json(SITE / "videos.json", clips)
-    payload = json.dumps({"today": today, "years": sorted(past, reverse=True), "questions": QUESTIONS,
+    payload = json.dumps({"today": today, "years": sorted(past, reverse=True), "concepts": {i: [c["name"], c["topic"], c["lesson"], c["means"]] for i, c in CONCEPTS.items()}, "questions": QUESTIONS,
                           "course": {t: [[l["title"], l["edexcel"], l["aqa"]] for l in ls] for t, ls in LESSONS.items()}, "sections": SECTIONS, "topics": [
         {**{k: v for k, v in t.items() if k != "keywords"}, "examples": [e + [links.get(EXAMPLE_PAGES.get(e[0]), "")] for e in EXAMPLES.get(t["id"], [])],
          "thinkers": {n: THINKERS.get(n, "") for n in t.get("thinkers", [])},

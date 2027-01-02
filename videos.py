@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).parent
-AGENT = {"User-Agent": "Mozilla/5.0 (compatible; PoliticsNewsFeed/2.0; runs once a day)", "Accept-Language": "en-GB,en"}
+AGENT = {"User-Agent": "Mozilla/5.0 (compatible; PoliticsNewsFeed/2.0; runs twice a day)", "Accept-Language": "en-GB,en"}
 OEMBED = "https://www.youtube.com/oembed?format=json&url="
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id="
 KEEP = 40           # newest videos to keep

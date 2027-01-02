@@ -215,11 +215,12 @@ async function buildSearch() {
   for (const s of lib.shelves) s.items.forEach((x, i) => add("Library", x.name, s.name, (x.detail + ". " + x.text + " " + x.use).replace(/\*/g, ""), "#library/" + s.id + "/" + i, SHELF_ICON[s.id], shelfClass(s.id)));
   for (const p of people.list) add("People", p.name, p.role, (p.text || "") + " " + p.use, "#people/" + p.topic, "user-round", "s-" + byId[p.topic].section);
   for (const t of timelines) add("Timelines", t.title, plural(t.events.length, "event"), t.events.map(e => e.slice(0, 4).join(" ")).join(" "), "#timeline/" + t.id, "history", "s-" + t.section);
+  for (const [id, [name, topic, , means]] of Object.entries(concepts)) add("Ideas in the news", name, byId[topic].name, means + " " + (lib.concepts?.[id]?.ask || ""), "#concept/" + id, "link", "s-" + byId[topic].section);
   for (const s of stories) add("News", s.title, niceDate(s.day), s.summary, storyHash(s), picture(s), tone(s));
   if (!lessons || !lib.shelves.length) return list;       // something didn't load, so try again next time
   return searchIndex = list;
 }
-const ORDER = ["Topics", "Lessons", "Library", "Key terms", "Thinkers", "Essay plans", "People", "Timelines", "Example questions", "Videos", "News"];
+const ORDER = ["Topics", "Ideas in the news", "Lessons", "Library", "Key terms", "Thinkers", "Essay plans", "People", "Timelines", "Example questions", "Videos", "News"];
 function snippet(x, q) {
   const low = x.text.toLowerCase(), hit = Math.min(...q.map(w => low.indexOf(w)).filter(i => i >= 0)), from = Number.isFinite(hit) ? Math.max(0, low.lastIndexOf(" ", Math.max(0, hit - 50)) + 1) : 0;
   const part = (from ? "…" : "") + x.text.slice(from, from + 170) + (x.text.length > from + 170 ? "…" : "");
@@ -235,6 +236,7 @@ async function viewSearch(live, words) {
   status.textContent = "Getting everything ready";
   const list = await buildSearch(); if (!live()) return;
   function draw() {
+    if (!/^#search/.test(location.hash)) return;      // already leaving this page
     const q = tokens(input.value).filter(w => w.length > 1 || /\d/.test(w)); history.replaceState(null, "", "#search" + (input.value.trim() ? "/" + encodeURIComponent(input.value.trim()) : "")); here = location.hash;
     if (!q.length) { status.textContent = ""; return box.replaceChildren(el("p", {class: "small soft"}, "Or start with one of these:"), el("div", {class: "chips", style: "margin-top:10px"}, ["Parliamentary sovereignty", "Prorogation", "Thatcher", "Filibuster", "Human nature", "Reform UK", "Dobbs"].map(w => el("a", {href: "#search/" + encodeURIComponent(w), class: "s-uk-politics"}, w)))); }
     const whole = q.join(" "), score = x => (x.low === whole ? 60 : 0) + (x.low.startsWith(whole) ? 20 : 0) + (x.low.includes(whole) ? 15 : 0) + q.filter(w => x.low.includes(w)).length * 6 + (x.all.includes(whole) ? 4 : 0) - (["Videos", "News", "Example questions"].includes(x.kind) ? 14 : 0);
@@ -395,4 +397,84 @@ function explain(word, found) {
 function lessonPart(text) {
   const tips = [], p = el("p", {}, rich(text).map(x => { if (!(x instanceof Element) || x.tagName !== "B") return x; const f = meaningOf(x.textContent); if (!f) return x; const [b, tip] = explain(x.textContent, f); tips.push(tip); return b; }));
   return [p, ...tips];
+}
+
+/* ------------------------------------------------ what a story affects */
+const conceptTone = id => "s-" + byId[concepts[id][1]].section;
+const conceptLink = (id, text) => el("a", {href: "#concept/" + id, class: conceptTone(id)}, text || concepts[id][0]);
+const whyLinked = (texts, side, [id, n]) => typeof n === "number" ? texts[id]?.why[side]?.[n] : texts[id]?.other[n];
+function conceptChips(s, most) {
+  const list = (s.affects || []).filter(x => concepts[x[0]]).slice(0, most);
+  return list.length > 0 && el("ul", {class: "ideas", "aria-label": "What this affects"}, list.map(([id]) => el("li", {}, conceptLink(id))));
+}
+function affectsBox(s, texts) {
+  const list = (s.affects || []).filter(x => concepts[x[0]]);
+  if (!list.length || !texts) return null;
+  const said = new Set();
+  return el("section", {class: "sec", id: "affects"}, el("h2", {}, "What this affects"), el("p", {class: "lede"}, "The course ideas this story connects to, and why."),
+    list.map(x => { const [id, , quote] = x, [name, topic, lesson, means] = concepts[id];
+      return el("div", {class: "box affect " + conceptTone(id)}, el("h3", {}, conceptLink(id)), el("p", {class: "small soft"}, means),
+        el("p", {}, whyLinked(texts, s.region, x) || ""),
+        !said.has(quote || s.title) && said.add(quote || s.title) && el("p", {class: "from-story"}, el("b", {}, "In this story: "), quote || s.title),
+        texts[id] && el("p", {class: "small"}, el("b", {}, "Ask yourself: "), texts[id].ask),
+        el("p", {class: "small"}, el("a", {href: "#lesson/" + topic + "/" + lesson}, "Lesson: " + course[topic][lesson][0]), " · ", el("a", {href: "#concept/" + id}, "More stories like this"))); }),
+    el("p", {class: "small soft", style: "margin-top:10px"}, "Matched by the words in the story, using explanations written for this app. Decide for yourself how strong each link is."));
+}
+// Buttons at the top of a long story that jump to each part
+function storyMap(top, left) {
+  const parts = [...left.querySelectorAll(":scope > section > h2")]; if (parts.length < 4) return;
+  const words = left.innerText.trim().split(/\s+/).length;
+  top.append(el("p", {class: "small soft"}, "About " + plural(Math.max(1, Math.round(words / 220)), "minute") + " to read all of it"),
+    el("div", {class: "jump still noread", role: "navigation", "aria-label": "Parts of this story"}, parts.map(h => button("", () => h.scrollIntoView({behavior: "smooth", block: "start"}), h.textContent.replace(/^The background: .*/, "Background")))));
+}
+function conceptStrip(list) {
+  const count = {}; for (const s of list) for (const [id] of s.affects || []) if (concepts[id]) (count[id] ||= []).push(s);
+  const top = Object.entries(count).sort((a, b) => b[1].length - a[1].length).slice(0, 6);
+  return top.length > 2 && el("section", {class: "region"}, el("h2", {}, "What today's news affects"), el("p", {class: "lede"}, "The ideas that come up most in today's stories."),
+    el("div", {class: "ideabars"}, top.map(([id, s]) => el("a", {href: "#concept/" + id, class: conceptTone(id)}, el("span", {}, concepts[id][0]), el("i", {}, el("u", {style: "width:" + s.length / top[0][1].length * 100 + "%"})), el("b", {}, plural(s.length, "story"))))),
+    el("p", {style: "margin-top:14px"}, el("a", {href: "#concepts"}, "All ideas")));
+}
+function viewConcepts() {
+  main.append(toTopics(), el("h1", {}, "Ideas in the news"), el("p", {class: "lede"}, "The ideas examiners want to see you use. Pick one to see what it means and every story that affects it."),
+    [["UK politics", "uk-politics"], ["UK government", "uk-gov"], ["USA and comparing", "usa"]].map(([name, sec]) => el("section", {class: "sec"}, el("h2", {}, name),
+      el("div", {class: "grid two"}, Object.entries(concepts).filter(([, c]) => byId[c[1]].section === sec).map(([id, [n, , , means]]) => el("a", {class: "box bit " + conceptTone(id), href: "#concept/" + id}, el("h3", {}, n), el("p", {class: "small"}, means)))))));
+}
+async function viewConcept(live, id, side) {
+  if (!concepts[id]) return void (location.hash = "#concepts");
+  const [name, topic, lesson, means] = concepts[id], [lib, all] = await Promise.all([getLibrary(), withArchive(years)]); if (!live()) return;
+  const info = lib.concepts?.[id], every = all.filter(s => (s.affects || []).some(x => x[0] === id)).sort((a, b) => b.day.localeCompare(a.day));
+  const both = every.some(s => s.region === "uk") && every.some(s => s.region === "us"), hits = every.filter(s => !both || !["uk", "us"].includes(side) || s.region === side);
+  const reasons = info ? [...new Set(["uk", "us"].flatMap(r => info.why[r]).concat(Object.values(info.other)))] : [];
+  const term = meaningOf(name), box = el("div"); let shown = 12;
+  const draw = () => box.replaceChildren(...hits.slice(0, shown).map(s => { const x = s.affects.find(y => y[0] === id), why = lib.concepts && whyLinked(lib.concepts, s.region, x);
+    return el("a", {class: "hit " + tone(s), href: storyHash(s)}, icon(picture(s)), el("div", {}, el("b", {}, s.title), el("span", {class: "small soft"}, niceDate(s.day) + " · " + s.region.toUpperCase().replace("US", "USA")), why && el("p", {class: "small"}, why))); }),
+    hits.length > shown ? button("btn alt", () => { shown += 20; draw(); }, "Show more (" + (hits.length - shown) + " left)") : "");
+  draw();
+  main.append(el("div", {class: "narrow " + conceptTone(id)}, toTopics("#concepts", "Ideas in the news"), el("h1", {}, name), el("p", {class: "lede"}, means),
+    info && el("div", {class: "box"}, el("h2", {}, "Ask this about any story"), el("p", {}, info.ask)),
+    reasons.length > 0 && el("section", {class: "sec"}, el("h2", {}, "How the news affects it"), el("ul", {class: "plainlist"}, reasons.map(r => el("li", {}, r)))),
+    el("div", {class: "row sec"}, el("a", {class: "btn", href: "#lesson/" + topic + "/" + lesson}, icon("graduation-cap"), "Lesson: " + course[topic][lesson][0]), el("a", {class: "btn alt", href: "#questions/" + topic}, "Example questions"),
+      listenButton(name, () => [[name + ". " + means, null], ...reasons.map(r => [r, null])])),
+    el("section", {class: "sec"}, el("h2", {}, plural(hits.length, "story") + (hits.length ? " since " + hits.at(-1).day.slice(0, 4) : "")),
+      both && el("div", {style: "margin-bottom:14px"}, segment("Choose a country", [["all", "All"], ["uk", "UK"], ["us", "USA"]], ["uk", "us"].includes(side) ? side : "all", v => location.replace("#concept/" + id + (v === "all" ? "" : "/" + v)))), box)));
+}
+// Real stories: which idea does each one connect to?
+async function viewConnect(live) {
+  const [lib, all] = await Promise.all([getLibrary(), getBank()]); if (!live()) return;
+  const usable = all.filter(s => s.affects?.length && s.affects[0][2]); let list = [], at = 0, right = 0; const box = el("div", {class: "narrow"});
+  const start = () => { list = shuffle(usable.slice(-60)).slice(0, 8); at = right = 0; draw(); };
+  const draw = () => {
+    if (!list.length) return box.replaceChildren(el("p", {class: "soft"}, "There aren't any linked stories yet. Try again after the next update."));
+    if (at >= list.length) return box.replaceChildren(el("div", {class: "box"}, el("h2", {}, "You got " + right + " out of " + list.length), el("p", {}, "Linking news to ideas like this is what turns a fact into analysis."), el("div", {class: "row"}, button("btn", start, "Go again"))));
+    const s = list[at], linked = s.affects.map(x => x[0]), best = s.affects[0], same = Object.keys(concepts).filter(i => !linked.includes(i) && (s.region === "uk" ? /^uk/ : /^us/).test(concepts[i][1]));
+    const choices = shuffle([best[0], ...shuffle(same).slice(0, 3)]), result = el("div", {role: "status"});
+    const opts = el("div", {class: "opts"}, choices.map(id => button("", () => {
+      [...opts.children].forEach(b => b.disabled = true); const ok = id === best[0]; right += ok; record(concepts[best[0]][1], ok);
+      opts.children[choices.indexOf(best[0])].className = "right"; if (!ok) opts.children[choices.indexOf(id)].className = "wrong";
+      const next = button("btn", () => { at++; draw(); }, at + 1 < list.length ? "Next" : "See score");
+      result.append(el("p", {class: "verdict"}, el("b", {}, ok ? "Correct. " : "The strongest link is " + concepts[best[0]][0].toLowerCase() + ". "), whyLinked(lib.concepts || {}, s.region, best) || ""), el("p", {class: "small", style: "margin:0 0 14px"}, el("a", {href: storyHash(s)}, "Read the story")), next); next.focus();
+    }, concepts[id][0])));
+    box.replaceChildren(el("div", {class: "track"}, el("i", {style: "width:" + at / list.length * 100 + "%"})), el("p", {class: "small soft"}, niceDate(s.day) + " · " + s.links[0].outlet), el("h2", {style: "margin:6px 0"}, s.title), el("p", {}, best[2]), el("p", {class: "small soft", style: "margin-top:12px"}, "Which idea does this connect to most?"), opts, result);
+  };
+  main.append(toRevise(), el("h1", {}, "What does it affect?"), el("p", {class: "lede"}, "Real stories from the last few weeks."), box); start();
 }

@@ -1,5 +1,5 @@
 "use strict";
-const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines, always, years, questions, course, shelves, videoCount} = window.DATA;
+const {today, sections, topics, exam, mistakes, icons, models, exemplars, predict, links, spot, people, marks, official, sources, timelines, always, years, questions, course, shelves, videoCount, concepts} = window.DATA;
 const byId = Object.fromEntries(topics.map(t => [t.id, t]));
 const $ = id => document.getElementById(id);
 const main = $("main");
@@ -133,6 +133,7 @@ function chooseFolders(s, after) {
 function noteText(s) {
   const lines = [s.title + " (" + niceDate(s.day) + ")", s.summary, ...(s.facts || []).map(f => "- " + factText(f) + (factFrom(f).length ? " (" + factFrom(f).join(", ") + ")" : ""))];
   if (s.topics.length) lines.push("Topics: " + s.topics.concat(s.ideas).filter(t => byId[t]).map(t => byId[t].name).join(", "));
+  if (s.affects?.length) lines.push("Links to: " + s.affects.map(x => concepts[x[0]]?.[0]).filter(Boolean).join(", "));
   if (notes[key(s)]) lines.push("My note: " + notes[key(s)]);
   lines.push("Source: " + s.links[0].outlet + ", " + key(s));
   return lines.join("\n");
@@ -161,7 +162,8 @@ function tile(s, showDate, why) {
     el("h3", {}, el("a", {href: storyHash(s)}, s.title)),
     why && el("p", {class: "reason"}, icon("flame"), bigWhy(s)),
     el("p", {class: "sum"}, s.summary),
-    el("div", {class: "foot"}, el("span", {}, !why && isBig(s) && el("b", {class: "flag"}, "Big news · "), el("b", {}, t ? t.name : "In the news"), " · " +
+    conceptChips(s, 3),
+    el("div", {class: "foot"}, el("span", {}, s.when === "evening" && s.day === today.day && today.stories.some(x => x.when === "morning") && el("b", {class: "flag new"}, "New this evening · "), !why && isBig(s) && el("b", {class: "flag"}, "Big news · "), el("b", {}, t ? t.name : "In the news"), " · " +
       (showDate ? niceDate(s.day) : s.links.length > 1 ? plural(s.links.length, "outlet") : s.links[0].outlet + " only")), star));
 }
 // Marks numbers, money, dates and percentages like a highlighter pen
@@ -240,7 +242,7 @@ async function viewToday(live) {
   const lead = list[0];
   if (lead) main.append(el("a", {class: "lead " + tone(lead), href: storyHash(lead)}, icon(picture(lead), "art"),
     el("p", {class: "kick"}, icon(picture(lead)), (topicOf(lead) || {name: "Top story"}).name),
-    el("h1", {}, lead.title), el("p", {}, lead.summary), el("span", {class: "go"}, "Read the full breakdown", icon("arrow-right"))));
+    el("h1", {}, lead.title), el("p", {}, lead.summary), lead.affects?.length > 0 && el("p", {class: "small leadlinks"}, el("b", {}, "Links to: "), lead.affects.map(x => concepts[x[0]]?.[0]).filter(Boolean).join(", ")), el("span", {class: "go"}, "Read the full breakdown", icon("arrow-right"))));
   const huge = list.filter(isBig).length;
   if (huge) main.append(el("p", {class: "bignote"}, icon("flame"), el("a", {href: "#big"}, plural(huge, "story") + " in Big news today")));
   for (const [id, name] of [["uk", "UK"], ["us", "USA"]]) {
@@ -250,6 +252,7 @@ async function viewToday(live) {
       rest.length ? el("div", {class: "grid two"}, rest.map(s => tile(s)))
         : el("p", {class: "soft"}, lead && lead.region === id ? "Just the one big story today." : "No stories could be loaded for this section today.")));
   }
+  const strip = conceptStrip(list); if (strip) main.append(strip);
   const bit = region === "all" && await todaysBit(); if (!live()) return;
   if (bit) main.append(bit);
   const checked = (today.checks || []).filter(x => region === "all" || x.region === region);
@@ -276,7 +279,7 @@ async function viewStory(live, day, id) {
   let s = day === today.day || (await getBank()).some(x => x.day === day) ? (await getDay(day)).find(x => key(x) === url) : null;
   if (!s && years.includes(+String(day).slice(0, 4))) s = (await getYear(day.slice(0, 4))).find(x => key(x) === url);
   if (!s) for (const f of folders) s = s || f.items[url];
-  const lessons = s && s.lesson ? await getLessons() : null;
+  const lessons = s && s.lesson ? await getLessons() : null, conceptText = s?.affects?.length ? (await getLibrary()).concepts : null;
   if (!live()) return;
   const back = button("back", () => cameFrom ? history.back() : (location.hash = "#today"), icon("chevron-left"), "Back");
   if (!s) return main.append(back, el("h2", {}, "This story couldn't be loaded"), el("p", {class: "lede"}, "Check your internet connection and try again."));
@@ -293,7 +296,7 @@ async function viewStory(live, day, id) {
     if (now === !!s.big?.length) delete bigPicks[key(s)]; else bigPicks[key(s)] = now ? 1 : 0;
     store("big", bigPicks); mark.lastChild.textContent = bigText(); toast(now ? "Added to Big news" : "Removed from Big news");
   }, icon("flame"), el("span", {}, bigText()));
-  const listen = listenButton(s.title, () => [[s.title, null], ...[...left.querySelectorAll(".body")].flatMap(x => readable(x, "h2, p:not(.small)"))]);
+  const listen = listenButton(s.title, () => [[s.title, null], ...[...left.querySelectorAll(".body, .affect")].flatMap(x => readable(x, "h2, h3, p:not(.small)"))]);
 
   const top = el("div", {class: "top"}, el("h1", {}, s.title),
     el("p", {class: "small soft"}, niceDate(s.day) + " · " + reports.map(l => l.outlet).join(", ")),
@@ -303,11 +306,12 @@ async function viewStory(live, day, id) {
 
   const left = el("div"), side = el("aside");
   const written = s.detail && s.detail.length, from = reports.slice(0, 4).map(l => l.outlet).join(", ");
-  const body = written ? (s.ai && s.detail.join(" ").length > s.summary.length ? s.detail : [s.summary, ...s.detail]) : [s.summary];
-  left.append(el("section", {class: "sec body"}, el("h2", {}, "What happened"), body.map(p => el("p", {}, p)),
+  const body = [s.summary, ...(s.detail || [])];
+  left.append(el("section", {class: "sec body", id: "what"}, el("h2", {}, "What happened"), body.map(p => el("p", {}, p)),
     el("p", {class: "small soft"}, s.past ? ["Description from ", out(s.past, "Wikipedia"), " (CC BY-SA), which cites the reports below."]
-      : written ? "Written by AI from " + from + ". Check the article before you quote it." : "This is the preview " + s.links[0].outlet + " shares. Read the article for the full report."),
+      : written || s.ai ? "Written by AI from " + from + ". Check the article before you quote it." : "This is the preview " + s.links[0].outlet + " shares. Read the article for the full report."),
     el("p", {style: "margin-top:16px"}, el("a", {class: "btn alt", href: key(s), target: "_blank", rel: "noopener noreferrer"}, "Read it on " + s.links[0].outlet, icon("arrow-right")))));
+  const linked = affectsBox(s, conceptText); if (linked) left.append(linked);
   if (s.facts?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "Key facts"),
     el("ul", {class: "facts"}, s.facts.map(f => el("li", {}, icon("check"), el("span", {}, highlight(factText(f)), factFrom(f).length > 0 && el("span", {class: "from"}, factFrom(f).join(", "))))))));
   if (s.background?.length) left.append(el("section", {class: "sec"}, el("h2", {}, "Who and what"),
@@ -343,6 +347,7 @@ async function viewStory(live, day, id) {
   const thread = threadsNow().find(x => x.items.some(i => i.url === url));
   if (thread) left.append(el("section", {class: "sec"}, el("h2", {}, "The story so far"), line(thread.items.map(i => ({when: niceDate(i.day), title: i.title, href: i.url === url ? null : "#story/" + i.day + "/" + encodeURIComponent(i.url), text: i.outlet})).reverse())));
   main.append(back, el("article", {class: "story " + tone(s)}, top, left, side));
+  storyMap(top, left);
 
   const all = today.stories, at = all.findIndex(x => key(x) === url);
   if (at >= 0) main.append(el("div", {class: "pager"}, at > 0 ? el("a", {href: storyHash(all[at - 1])}, "Previous story") : el("span"),
@@ -358,7 +363,7 @@ async function viewTopics(live) {
   const list = await getBank(); if (!live()) return;
   const has = id => list.filter(s => s.topics.includes(id) || s.ideas.includes(id)).length;
   main.append(el("h1", {}, "Topics"), el("p", {class: "lede"}, "Everything for the course, for both Edexcel and AQA."), carryOn(),
-    el("div", {class: "grid two region"}, panel("#course", "graduation-cap", "The full course", "A professor-style lesson for every point in both specs."), panel("#library", "library", "The library", shelves.reduce((n, s) => n + s[3], 0) + " elections, leaders, cases, laws, numbers and quotes."), panel("#videos", "circle-play", "Videos", videoCount + " explainers, sorted by topic."), panel("#arguments", "messages-square", "Arguments", "Points and counter-points for every topic."), panel("#compare", "git-compare", "UK and USA side by side", "The comparisons that come up most."), panel("#timelines", "history", "Timelines", "How it all happened, plus news stories as they unfold."),
+    el("div", {class: "grid two region"}, panel("#course", "graduation-cap", "The full course", "A professor-style lesson for every point in both specs."), panel("#concepts", "link", "Ideas in the news", Object.keys(concepts).length + " ideas such as mandate and sovereignty, with every story that affects them."), panel("#library", "library", "The library", shelves.reduce((n, s) => n + s[3], 0) + " elections, leaders, cases, laws, numbers and quotes."), panel("#videos", "circle-play", "Videos", videoCount + " explainers, sorted by topic."), panel("#arguments", "messages-square", "Arguments", "Points and counter-points for every topic."), panel("#compare", "git-compare", "UK and USA side by side", "The comparisons that come up most."), panel("#timelines", "history", "Timelines", "How it all happened, plus news stories as they unfold."),
       panel("#people", "user-round", "People to know", "Who does what now, and past leaders worth quoting."), panel("#week", "calendar-days", "This week's roundup", "The stories most worth remembering.")),
     sections.map(([id, name]) => el("section", {class: "region s-" + id}, el("h2", {}, name), el("div", {class: "grid two"},
       topics.filter(t => t.section === id).map(t => el("a", {class: "topic", href: "#topic/" + t.id}, icon(ICON[t.id]), el("b", {}, t.name),
@@ -735,6 +740,7 @@ function viewRevise() {
       ["#questions", "file-check", "Example questions", Object.values(questions).flat().length + " exam-style questions for Edexcel and AQA, with hints."],
       ["#sources", "newspaper", "Source questions", "Practice sources with a timer and a model plan."],
       ["#mock", "clipboard-list", "Mock exams", "A full two-hour paper for either board, with a clock."],
+      ["#connect", "git-compare", "What does it affect?", "Real headlines. Pick the idea each one connects to."],
       ["#fix", "wrench", "Fix the paragraph", "Spot what's wrong with a weak answer, then see a better one."],
       ["#truefalse", "circle-check", "True or false", "The mistakes students make most, in ten quick questions."],
       ["#order", "shuffle", "Put them in order", "Which case, law or crisis came first?"],
@@ -961,7 +967,7 @@ function writingPad({id, back, topic, title, aqa, note, minutes, before, parts, 
 
 /* ---------------------------------------------------------------- router */
 const TABS = [["today", "Today", "newspaper"], ["big", "Big news", "flame"], ["topics", "Topics", "landmark"], ["past", "Past news", "calendar-clock"], ["revise", "Revise", "graduation-cap"], ["folders", "Folders", "folder"]];
-const HOME = {search: "", results: "topics", truefalse: "revise", order: "revise", fix: "revise", videos: "revise", library: "topics", compare: "topics", mock: "revise", course: "topics", lesson: "topics", questions: "revise", question: "revise", topic: "topics", folder: "folders", cards: "revise", quiz: "revise", terms: "revise", write: "revise", guide: "revise", marks: "revise", sources: "revise", source: "revise", weak: "revise", timelines: "topics", timeline: "topics", thread: "topics", people: "topics", arguments: "topics", week: "topics", predict: "revise", models: "revise", links: "revise", checks: "revise", story: "today"};
+const HOME = {search: "", concepts: "topics", concept: "topics", connect: "revise", results: "topics", truefalse: "revise", order: "revise", fix: "revise", videos: "revise", library: "topics", compare: "topics", mock: "revise", course: "topics", lesson: "topics", questions: "revise", question: "revise", topic: "topics", folder: "folders", cards: "revise", quiz: "revise", terms: "revise", write: "revise", guide: "revise", marks: "revise", sources: "revise", source: "revise", weak: "revise", timelines: "topics", timeline: "topics", thread: "topics", people: "topics", arguments: "topics", week: "topics", predict: "revise", models: "revise", links: "revise", checks: "revise", story: "today"};
 const view = () => { const v = location.hash.slice(1).split("/"); return v[0] ? v : ["today"]; };
 let turn = 0, cameFrom = null, here = location.hash;
 const scrolls = {};
@@ -974,7 +980,7 @@ async function render() {
   await ({today: () => viewToday(live), topics: () => viewTopics(live), topic: () => viewTopic(live, a, b), past: () => viewPast(live), story: () => viewStory(live, a, b),
     folders: viewFolders, folder: () => viewFolder(+a), revise: viewRevise, cards: () => viewCards(a), quiz: () => viewQuiz(a), terms: () => viewTerms(a),
     write: () => viewWrite(a, b), guide: viewGuide, marks: viewMarks, weak: viewWeak, sources: viewSources, source: () => viewSource(+a), timelines: viewTimelines, timeline: () => viewTimeline(live, a), thread: () => viewThread(a),
-    big: () => viewBig(live), course: viewCourse, lesson: () => viewLesson(live, a, +b), questions: () => viewQuestions(a), question: () => viewQuestion(a, +b), people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: () => viewModels(live), search: () => viewSearch(live, a), videos: () => viewVideos(live, a), library: () => a ? viewShelf(live, a, b) : viewLibrary(), compare: () => viewCompare(live), mock: viewMock, results: () => viewResults(live, a, b), truefalse: () => viewTrue(live, a), order: () => viewOrder(live), fix: () => viewFix(live), links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
+    big: () => viewBig(live), course: viewCourse, lesson: () => viewLesson(live, a, +b), questions: () => viewQuestions(a), question: () => viewQuestion(a, +b), people: () => viewPeople(live, a), arguments: () => viewArguments(a), week: () => viewWeek(live), predict: () => viewPredict(live), models: () => viewModels(live), search: () => viewSearch(live, a), videos: () => viewVideos(live, a), library: () => a ? viewShelf(live, a, b) : viewLibrary(), compare: () => viewCompare(live), mock: viewMock, concepts: viewConcepts, concept: () => viewConcept(live, a, b), connect: () => viewConnect(live), results: () => viewResults(live, a, b), truefalse: () => viewTrue(live, a), order: () => viewOrder(live), fix: () => viewFix(live), links: viewLinks, checks: viewChecks}[name] || (() => viewToday(live)))();
 }
 let goingBack = false;
 history.scrollRestoration = "manual";
@@ -993,15 +999,17 @@ addEventListener("storage", e => { if (e.key === "folders") { folders = tidy(loa
 
 const updated = new Date(today.updated);
 // The page is usually ready by 6am in London. GitHub decides exactly when, and it's sometimes late
-const NEXT = [6, 0], FROM = [4, 0];     // FROM matches FROM_HOUR in build.py
+// [an update can start from, usually ready by]. The first part matches SLOTS in build.py
+const RUNS = [[[4, 0], [6, 0]], [[16, 30], [17, 30]]];
 function londonParts(ms) { const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23"}).formatToParts(ms).map(x => [x.type, +x.value])); return p; }
-function runTime(now, addDays, at = NEXT) {
+function runTime(now, addDays, at) {
   const p = londonParts(now), guess = Date.UTC(p.year, p.month - 1, p.day + addDays, ...at), q = londonParts(guess);
   return guess - (Date.UTC(q.year, q.month - 1, q.day, q.hour, q.minute) - guess);
 }
 function countdown(now = Date.now()) {
-  const done = +updated >= runTime(now, 0, FROM), due = done || now < runTime(now, 0) ? runTime(now, done ? 1 : 0) : 0;
-  if (!due) return "Today's update is late. It tries again every half hour";
+  const times = RUNS.map(([from, ready]) => [runTime(now, 0, from), runTime(now, 0, ready)]), last = times.filter(t => t[0] <= now).at(-1);
+  if (last && +updated < last[0] && now >= last[1]) return "The latest update is late. It tries again every half hour";
+  const waiting = last && +updated < last[0], next = times.find(t => t[0] > now), due = waiting ? last[1] : next ? next[1] : runTime(now, 1, RUNS[0][1]);
   const mins = Math.ceil((due - now) / 60e3), h = Math.floor(mins / 60);
   return "Next update due in " + (h ? h + "h " : "") + mins % 60 + "m";
 }

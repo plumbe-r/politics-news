@@ -103,6 +103,31 @@ def angles():
     return found
 
 
+def concepts():
+    """What a story affects. Returns {id: {name, topic, lesson, means, ask, uk: [[pattern, why]], us: ..., "uk*": {topic: why}}}."""
+    found, now = {}, None
+    for line in blocks("concepts.txt"):
+        if line.startswith("@@"):
+            ident, name, topic, number = [p.strip() for p in line[2:].split("|")]
+            LESSONS[topic][int(number) - 1]                 # stops the build if the lesson doesn't exist
+            now = found[ident] = {"name": name, "topic": topic, "lesson": int(number) - 1, "means": "", "ask": "", "uk": [], "us": [], "uk*": {}, "us*": {}}
+        elif line.startswith("#"):
+            continue
+        elif line.startswith("= "):
+            now["means"] = line[2:]
+        elif line.startswith("? "):
+            now["ask"] = line[2:]
+        else:
+            side, rest = line.split(":", 1)
+            look, why = [p.strip() for p in rest.split("=>")]
+            if side.endswith("*"):
+                now[side][look] = why
+            else:
+                weak = look.startswith("~")
+                now[side].append([re.compile(r"(?:" + look.lstrip("~ ") + ")", re.I), why, weak])
+    return found
+
+
 def true_false():
     rows = [[p.strip() for p in line.split(" | ")] for line in blocks("truefalse.txt") if not line.startswith("#")]
     return [[answer == "T", claim, why, topic] for answer, claim, why, topic in rows]

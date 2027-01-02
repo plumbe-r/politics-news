@@ -1,0 +1,244 @@
+# What a story affects. Written by hand, not by AI.
+# @@ id | name | topic | lesson number in that topic (from 1)
+# = definition      ? question to ask yourself
+# uk or us: words to look for => why a story like this affects the concept
+# "~" after the colon marks a weak link, used only when stronger ones are missing
+# uk* or us*: topic => used only when nothing more exact fits
+
+@@ mandate | Mandate | uk-parties | 1
+= The authority to govern or to carry out a policy, given by voters in an election.
+? Did voters actually choose this, or is the government claiming more support than it had?
+uk: manifesto|election promise|pledge|u-turn|broken promise|10-year plan => A promise made to voters is where a mandate comes from. Keeping it makes the claim stronger. Changing or dropping it lets opponents say that nobody voted for what's happening now.
+uk: general election|landslide|vote share|new prime minister|without an election => Winning power gives a government its claim to act. But that claim is weaker when it won on a low share of the vote, or when the prime minister changed without an election.
+us: ~ midterms?|landslide|election (?:win|victory|results?)|won the popular vote => Presidents and Congress are elected separately, so each can claim its own mandate. When voters choose different parties for each, both sides say that the public is behind them.
+us: campaign promise|agenda|pledge => A president uses election victory to argue that Congress should pass their plans. The further away the election gets, the harder that is to claim.
+
+@@ legitimacy | Legitimacy | uk-democracy | 1
+= The rightful use of power: whether people accept that somebody has the right to rule or decide.
+? Where does this person or body get its right to decide, and do people accept it?
+uk: unelected|house of lords|\bpeers?\b|peerages?|appointed|quango => People who make decisions without being elected have to justify their power in another way, such as expertise. Stories like this raise the question of whether that's enough.
+uk: turnout|low vote|first past the post|electoral reform|wasted votes => If few people vote, or seats don't match votes, a winner's right to govern looks weaker even when the result is perfectly legal.
+uk: trust in politic|sleaze|scandal|corruption|misled|cover-up|dishonest => Government depends on people accepting that leaders act honestly. Losing that trust damages legitimacy even if no law was broken.
+us: stolen election|election results?|certif(?:y|ied|ication)|january 6|disputed => A democracy works only if losers accept the result. Challenging it without good evidence damages the legitimacy of whoever wins.
+us: supreme court|unelected judges?|court (?:reform|packing)|ethics => Justices aren't elected, so their authority depends on people seeing them as fair. Rulings that split along party lines put that at risk.
+
+@@ sovereignty | Parliamentary sovereignty | uk-relations | 6
+= Parliament is the highest legal authority in the UK. It can make or remove any law, and no court can strike down an Act.
+? Is Parliament really in control here, or does the power lie somewhere else?
+uk: supreme court|high court|court of appeal|human rights|echr|strasbourg|unlawful => Courts can't cancel an Act, but they can rule that ministers broke the law, or that an Act clashes with human rights. Parliament can answer by changing the law, which shows where the final word lies.
+uk: devolution|devolved|scottish parliament|senedd|stormont|holyrood|independence => In law Westminster could take back devolved powers. In politics it would be very hard. Stories about devolution test the gap between those two.
+uk: \beu\b|european union|brexit|brussels|treaty|international law|trade deal => Agreements with other countries limit what a government can do in practice, although Parliament can legally leave them.
+uk: referendum => A referendum lets the people decide, while Parliament keeps the legal power. When the two disagree, it isn't clear who should win.
+uk: act of parliament|new law|legislation|\bbill\b|royal assent|repeal => Any law can be made or undone by a simple majority of MPs. That makes reform quick, but means that nothing is safe from the next Parliament.
+
+@@ turnout | Turnout and participation | uk-democracy | 2
+= How many people take part in politics, by voting or in other ways such as petitions, protests and joining parties.
+? Would this make people more or less likely to take part, and which people?
+uk: turnout|voter id|register(?:ed)? to vote|postal vot|votes at 16|voting age|compulsory voting => Rules about who can vote and how easy it is affect turnout. They don't affect everybody equally, since young and poorer people already vote less.
+uk: petition|protests?\b|march(?:es|ed)?\b|demonstrat|social media|tiktok|instagram => Voting is only one way of taking part. Campaigning online or in the street may show that participation is changing and not dying.
+uk: by-election|local elections?|general election => Turnout is usually much lower in by-elections and local elections than in a general election, so be careful about what their results prove.
+uk: trust in politic|apathy|disillusion|fed up => People who stop trusting politicians may stay at home or turn to newer parties. Both change election results.
+us: turnout|voter registration|early voting|mail-in|absentee|voter id|voting rights => States set most voting rules, so how easy it is to vote depends on where someone lives. Changing the rules can change who turns out.
+us: ~ midterms? => Fewer people vote in midterms than in presidential elections, which gives the keenest supporters on each side more influence.
+
+@@ accountability | Accountability | uk-parliament | 6
+= Having to explain your decisions, and facing consequences if you get them wrong.
+? Who has to answer for this, and what can actually be done to them?
+uk: select committee|inquiry|watchdog|ombudsman|audit office|scrutin|questioned by|pmqs => Committees, inquiries and watchdogs make governments explain themselves. They can expose failure, but usually can't force a change.
+uk: resign(?:s|ed|ation)?|sacked|apolog|ministerial code|standards|misled => When something goes wrong, somebody should answer for it. Whether they really go often depends more on the prime minister and the media than on the rules.
+uk: mps? (?:fear|warn|urge|demand|accuse)|opposition|criticis => Pressure from MPs is one of the main ways of holding a government to account between elections.
+us: oversight|subpoenas?|hearings?|inspector general|investigat|testif(?:y|ied)|contempt => Congress can make officials answer questions under oath and hand over documents. How hard it tries usually depends on which party is in control.
+us: impeach => Impeachment is the final way of holding a president to account, but it needs two-thirds of the Senate to remove anyone.
+
+@@ representation | Representation | uk-parliament | 2
+= How far politicians speak and act for the people, and how far they resemble them.
+? Whose views are being heard here, and whose are being left out?
+uk: constituen(?:ts?|cy|cies)|local mp|mps? (?:fear|urge|warn|call|push) => MPs have to weigh up their voters, their party and their own judgement. This is the difference between the delegate, mandate and trustee models.
+uk: women mps|ethnic minorit|diversity|working[- ]class|female|disabled|birth rate|parental leave|paternity => Who sits in Parliament affects which subjects get noticed. Issues linked to one group are often raised most by politicians from that group.
+uk: first past the post|proportional|electoral reform|wasted votes|smaller parties => The electoral system decides which opinions turn into seats. Some large groups of voters end up with very few MPs.
+us: redistrict|gerrymander|district maps?|voting rights act => The way district lines are drawn affects whose votes count. Politicians can end up choosing their voters instead of the other way round.
+us: \bpolls?\b|voters (?:say|want|think)|percent of americans|constituents|town hall => Members of Congress watch opinion closely because they face elections so often. The question is whether they follow all of their voters, or only those who vote in primaries.
+
+@@ pm-power | Power of the prime minister | uk-executive | 5
+= How far a prime minister can get their way, using patronage, authority and control of cabinet and party.
+? Does this show the prime minister in control, or being controlled by events and colleagues?
+uk: reshuffle|cabinet|sacked|appoint(?:s|ed)|downing street|no\.? ?10 => Choosing and removing ministers is a prime minister's strongest tool. It works best while they're popular and look like winning.
+uk: ~ prime minister|burnham|\bpm\b => A prime minister's power isn't fixed. It rises and falls with their majority, their popularity, their party and events.
+uk: rebel|leadership|no confidence|resign|u-turn|backlash|weak spot => Pressure from their own side is what most often weakens prime ministers. Even one with a big majority can be forced to retreat.
+uk*: uk-executive => Stories about government show how much a prime minister and ministers can really control.
+
+@@ collective | Collective responsibility | uk-executive | 3
+= Ministers must support government decisions in public, or resign.
+? Are ministers all saying the same thing, and what happens if one doesn't?
+uk: cabinet (?:split|row|clash|rift|tension|divi)|ministers? (?:split|clash|disagree)|leaked|leaks?\b|breaks ranks|privately => Ministers can argue in private but should agree in public. Leaks and open rows show that the convention is under strain.
+uk: minister.{0,60}(?:resign|quit)|(?:resign|quit).{0,60}over => A minister who can't support a policy should resign. Those who do can cause serious damage to a prime minister.
+
+@@ individual | Individual ministerial responsibility | uk-executive | 2
+= Ministers answer to Parliament for their department and for their own behaviour.
+? Is this about a mistake in the department or the minister's own conduct? Which is more likely to end a career?
+uk: civil serv|whitehall|permanent secretary|department (?:failed|failure|error)|officials => Ministers are supposed to answer for what their officials do. In practice they often say that they weren't told, and it's an official who leaves.
+uk: ministerial code|standards adviser|bullying|expenses|tax affairs|undeclared|conflict of interest|taxes => Ministers are expected to behave honestly. Personal conduct now ends far more careers than failures of policy do.
+uk: ~ (?:home|foreign|health|education|defence|justice|transport|energy|culture) secretary|chancellor|minister (?:says|admits|defends|accused) => A named minister is responsible for this area, so Parliament can demand answers from that person.
+
+@@ devolution | Devolution | uk-constitution | 5
+= Passing power from Westminster to the nations and regions, without giving up final legal control.
+? Who holds the power here: Westminster, a devolved government or a mayor? Who pays?
+uk: scotland|scottish|holyrood|swinney|\bsnp\b => Scotland has its own parliament and laws in many areas, so policies can differ from England's. Disagreements with Westminster feed arguments about independence.
+uk: wales|welsh|senedd|plaid => Wales has gained powers step by step since 1999. Stories like this test how much further that should go.
+uk: northern ireland|stormont|sinn f[eé]in|\bdup\b => Government in Northern Ireland depends on unionists and nationalists sharing power, so disputes there can stop decisions being made at all.
+uk: mayors?\b|councils?\b|combined authorit|devolution|local government => England has no parliament of its own. Mayors and councils get powers from Westminster in separate deals, so power and money vary from place to place.
+
+@@ rule-of-law | Rule of law | uk-relations | 2
+= Everybody, including the government, must obey the law, and people have a right to a fair hearing.
+? Is somebody in power being held to the same rules as everyone else?
+uk: unlawful|supreme court|high court|court of appeal|judges?\b|judicial review|tribunal|legal challenge => When a court rules on what the government has done, it's applying the rule of law. Ministers have to obey the judgment, even if they then try to change the law.
+uk: police|prosecut|charged|arrest|\btrial\b|hmrc|investigat => The rule of law means that powerful people are treated like anyone else, and that they're innocent until something is proved.
+us: justice department|\bdoj\b|prosecut|indict|grand jury|pardon|\bfbi\b|criminal probe => Law should be enforced without favour. Stories about investigating opponents, or protecting allies, raise doubts about whether it is.
+us: defy|ignor(?:e|ed|ing) (?:the )?(?:court|judge|ruling)|court order|unconstitutional|illegal => A court's power depends on others obeying it. If a government ignores a ruling, the rule of law itself is at stake.
+
+@@ rights | Rights and civil liberties | uk-democracy | 8
+= Freedoms that protect people from the state and from one another, such as free speech, a fair trial and equal treatment.
+? Whose rights are involved, and do they clash with somebody else's?
+uk: human rights|protest|free speech|surveillance|equality|discriminat|privacy|echr => Rights in the UK rest on ordinary laws, so Parliament can strengthen or weaken them. That makes public and political support important.
+uk: asylum|refugees?|immigration|deport|migrants? => Immigration policy has to fit with human rights law. That's why it so often leads to arguments between ministers, judges and campaigners.
+us: birthright|citizenship|free speech|first amendment|second amendment|\bguns?\b|abortion|civil rights|transgender|religious (?:freedom|liberty)|voting rights => American rights are protected by the Constitution, so arguments about them usually end up in the Supreme Court and not just in Congress.
+us: deport|immigration|detain => The Constitution protects people as well as citizens in many situations, so immigration cases often test how far those rights go.
+
+@@ separation | Checks and balances | us-constitution | 3
+= Each branch of government can limit the others, so that no one person or body has too much power.
+? Which branch is acting here, and which one is trying to stop it?
+us: veto|overrid|executive order|blocks?\b|struck down|supreme court|federal judge|injunction => When one branch blocks or limits another, the system is working as the Founders planned. Whether it goes too far is the usual argument.
+us: congress(?:ional)? (?:approval|authori[sz])|war powers|without congress|lawmakers? (?:warn|speak|sound|push)|oversight|subpoena => Congress is meant to check a president, above all over money and war. It tends to push back hardest when the other party is in control.
+us: confirm(?:ed|ation)|nominee|senate vote => The Senate can reject the people a president chooses, which is a check on appointments to courts and government.
+us*: us-constitution => Stories about how American government works usually come back to who can stop whom.
+
+@@ president-power | Presidential power | us-presidency | 1
+= What a president can do alone, and what needs Congress, the courts or public support.
+? Is the president acting alone or persuading others? Would this last after they leave office?
+us: executive order|emergency powers?|tariffs?|national guard|unilateral|directs|memorandum => Acting without Congress is quick, but courts can stop it and the next president can undo it.
+us: military|troops|strikes?\b|\bwar\b|cuba|iran|venezuela|commander => A president has the most freedom abroad. Congress alone can declare war, but presidents often use force without that.
+us: ~ trump|white house|president\b => A president's influence depends on more than formal powers. Popularity, party loyalty and who controls Congress all matter.
+us*: us-presidency => Stories about the White House show the limits as well as the reach of a president's power.
+
+@@ federalism | Federalism | us-constitution | 4
+= Power is shared between Washington and the states, and the Constitution protects both.
+? Should this be decided in Washington or by each state?
+us: governors?\b|state (?:law|legislature|supreme court|officials)|states? (?:sue|ban|pass)|statehouse => States make many of their own laws, so rights and services can be very different from one to another.
+us: abortion|marijuana|cannabis|\bweed\b|medicaid|death penalty|school|election rules|sanctuary => This is an area where states and Washington often disagree about who should be in charge.
+us: national guard|federal (?:agents|funding|officers|troops)|\bice\b => Sending federal officers or cutting federal money are ways for Washington to put pressure on states. States may fight back in court.
+
+@@ court-role | Judicial power | us-court | 3
+= How far judges, and above all Supreme Court justices, shape policy when they interpret the law.
+? Are the judges just applying the law, or are they making policy?
+us: supreme court|justices\b|justice (?:jackson|thomas|alito|sotomayor|kagan|gorsuch|kavanaugh|barrett|roberts)|scotus => Nine unelected justices can decide some of the country's most divisive questions. How they read the Constitution matters as much as what it says.
+us: appeals court|federal judge|ruling|lawsuit => Lower courts decide most cases and can delay a president's plans. Few cases ever reach the Supreme Court.
+us*: us-court => Stories about the courts raise the question of how much power judges should have in a democracy.
+
+@@ judiciary-uk | Judicial independence and neutrality | uk-relations | 1
+= Judges should be free from political pressure (independence) and shouldn't let their own views affect their decisions (neutrality).
+? Is anybody putting pressure on judges here, or claiming that they're biased?
+uk: judges?\b|supreme court|high court|court of appeal|lord chancellor|sentenc|judicial => Criticising a judgment is allowed, but politicians attacking judges personally can threaten their independence.
+uk*: uk-relations => Stories about the courts and government show how each limits the other.
+
+@@ lords | Role of the House of Lords | uk-parliament | 8
+= The unelected second chamber, which revises and delays laws but can't block them for ever.
+? Is the Lords improving the law here, or getting in the way of elected MPs?
+uk: house of lords|\bpeers?\b|the lords|peerages?|crossbench|second chamber|lords (?:vote|defeat|reform) => The Lords can improve bills and make ministers think again. Because it isn't elected, it nearly always gives way in the end.
+
+@@ scrutiny | Scrutiny of government | uk-parliament | 6
+= Examining what the government does and testing its plans before they become law.
+? Is this scrutiny likely to change anything?
+uk: \bbill\b|legislation|amendment|second reading|committee stage|law to ban|parliamentary time => Parliament is supposed to test laws in detail. Governments control most of the timetable, which limits how much time MPs get.
+uk*: uk-parliament => Stories about Parliament show how well MPs and peers can challenge a government.
+
+@@ party-unity | Party unity | uk-parliament | 5
+= How far members of a party stick together, and how much a leader can rely on them.
+? Is this a small disagreement or a real split? What could it cost the leader?
+uk: rebel|backbench|labour mps|tory mps|conservative mps|split|infighting|defect|whips?\b|factions? => A divided party looks weak to voters and makes laws harder to pass. Leaders need their own MPs more than they need to beat the opposition.
+us: \bmaga\b|moderates?|progressives?|freedom caucus|house republicans|house democrats|break(?:s|ing)? with|gop (?:divided|split|leadership)|roadmap|factions? => American parties are broad coalitions with weak leaders. Members can defy their party if their own voters agree with them.
+
+@@ polarisation | Polarisation and partisanship | us-elections | 5
+= The two parties moving further apart and cooperating less.
+? Are politicians voting on the issue, or on which side it belongs to?
+us: bipartisan|partisan|across the aisle|party[- ]line|clash(?:es)?|fiery|democrats (?:say|accuse|demand|blast|slam)|republicans (?:say|accuse|demand|blast|slam)|both republicans and democrats => How the parties line up shows whether this issue follows the usual divide. Agreement between them is now unusual enough to be worth noticing.
+us: speaker|majority leader|minority leader|house control => Party leaders decide what gets a vote, so a change of leader or majority changes the whole agenda.
+us*: us-congress => Whether Congress acts often depends on party loyalty more than on the issue itself.
+
+@@ electoral-system | Electoral systems | uk-electoral | 1
+= The rules that turn votes into seats, such as First Past the Post or proportional representation.
+? Would this have turned out differently under another system?
+uk: first past the post|proportional representation|electoral reform|by-election|general election|marginal|safe seat|tactical vot|\bseats\b => First Past the Post rewards parties whose support is concentrated in certain places, and punishes those whose support is spread out.
+us: electoral college|swing states?|battleground|270|popular vote => The Electoral College makes a few closely fought states decide the presidency, so candidates spend most of their time there.
+uk*: uk-electoral => Stories about elections show how the rules shape who wins and how people vote.
+
+@@ voting | Voting behaviour | uk-voting | 1
+= Why people vote as they do: age, class, education, region, issues, leaders and the media.
+? Which voters might this move, and would it matter in the places that decide elections?
+uk: \bpolls?\b|yougov|voters?\b|more in common|approval rating|popularity|swing => Opinion polls suggest which way voters are moving, but one poll is only a snapshot with a margin of error.
+uk: cost of living|inflation|economy|\bjobs\b|waiting lists?|\bnhs\b|mortgage|energy bills => On issues like the economy and health, voters mostly judge who would manage things best. This is called valence or governing competence.
+uk: social media|newspapers?|\bmedia\b|broadcast|tiktok|online => The media may not change many votes directly, but they influence which subjects people think about and how leaders are seen.
+uk*: uk-voting => Stories like this can shift how voters see parties and leaders.
+us: \bpolls?\b|voters?\b|hispanic|latino|black voters|suburban|evangelical|working-class|percent of americans => American parties rely on coalitions of groups. A small movement in one group can change the result in a close state.
+
+@@ party-system | Party system | uk-parties | 6
+= How many parties have a real chance of power or influence.
+? Is Britain still a two-party country when you look at this story?
+uk: reform uk|farage|lib dems?|liberal democrats?|greens?\b|\bsnp\b|plaid|coalition|hung parliament|multi-party => Smaller parties can change the direction of bigger ones even without many seats, by taking votes or setting the agenda.
+uk*: uk-parties => Stories about parties show how they compete, what they stand for and who they represent.
+
+@@ ideology | Party ideas and ideology | uk-parties | 3
+= The beliefs behind a party's policies, such as the size of the state, equality, tradition and individual freedom.
+? Is this policy what you'd expect from that party's traditional beliefs?
+uk: tax(?:es)?\b|welfare|benefits?\b|nationalis|public ownership|privatis|workers' rights|trade unions?|spending|homeless|poverty|child ?care => Arguments over tax, welfare and ownership go back to how big parties think the state should be. Compare it with One Nation, Thatcherite, social democratic and Third Way ideas.
+us: tax cuts?|medicare|medicaid|obamacare|affordable care|welfare|minimum wage|climate|gun control|spending => Democrats usually want a bigger role for the federal government in the economy, and Republicans a smaller one. Look for members who don't fit that pattern.
+
+@@ pressure-groups | Pressure groups | uk-democracy | 5
+= Organisations that try to influence government without wanting to run it themselves.
+? What gives this group influence: expertise, money, numbers or publicity?
+uk: charit(?:y|ies)|campaigners?|trade unions?|\btuc\b|\bbma\b|\bnfu\b|lobby|think tank|rescue committee|greenpeace|liberty => Groups like these try to change policy. Insiders do it through access to ministers, and outsiders through publicity and protest.
+us: \bnra\b|\baclu\b|interest groups?|lobby|advocacy|chamber of commerce|unions?\b|planned parenthood => American groups have more places to apply pressure: Congress, the courts, the states and elections.
+
+@@ money | Money in politics | uk-parties | 1
+= How parties and candidates are paid for, and whether donors gain influence.
+? Who's paying, and what might they expect in return?
+uk: donat|donors?|party funding|electoral commission|outside earnings|second job|gifts?\b => British parties rely on members, donors and unions. The worry is that large gifts buy access or influence.
+us: super pacs?|donors?|fundrais|campaign (?:finance|funds?|cash)|billionaires? => The Supreme Court treats spending as a form of speech, so limits on money are weak. That raises questions about political equality.
+
+@@ constitution-change | Constitutional reform | uk-constitution | 7
+= Changing how the UK is governed: who holds power, how they're chosen and what rights people have.
+? Is this a small adjustment, or does it change where power lies?
+uk: constitution(?:al)?|lords reform|electoral reform|bill of rights|codif|devolution|votes at 16|royal prerogative => The UK constitution can be changed by an ordinary Act of Parliament. That makes reform possible, but also easy to reverse.
+uk*: uk-constitution => Stories about how the UK is governed test how well an uncodified constitution works.
+
+@@ prerogative | Prerogative powers | uk-constitution | 2
+= Powers that used to belong to the monarch and are now used by ministers, such as sending troops and making treaties.
+? Should Parliament get a vote on this?
+uk: troops|military action|air ?strikes?|armed forces|defence|\bnato\b|treaty|foreign policy|russia|ukraine|prorogu|sanctions => Ministers can act in defence and foreign affairs without a vote in Parliament. There's an expectation that MPs should be asked about war, but it isn't law.
+
+@@ international | Foreign policy | us-presidency | 5
+= How a country deals with others, and who gets to decide.
+? Who is making this decision, and who could stop them?
+us: cuba|iran|russia|ukraine|china|israel|gaza|venezuela|\bnato\b|treaty|sanctions|\bu\.?n\.?\b|serbia|embargo => The president leads on foreign policy, but Congress controls the money, can pass sanctions and must approve treaties in the Senate.
+
+@@ gridlock | Gridlock | us-congress | 3
+= When Congress can't agree and little gets passed.
+? Is this being blocked by the rules, or by the parties?
+us: shutdown|filibuster|stalled?|deadlock|gridlock|divided government|debt ceiling|continuing resolution|blocked? in the senate => Two equal chambers, a president's veto and the filibuster give opponents many chances to stop a bill.
+us: congress prepares|new congress|democratic (?:control|majority|house|senate)|change in power => When a president's opponents take over Congress, new laws become much harder to pass and investigations become more likely.
+
+@@ candidates | Choosing candidates | us-elections | 1
+= How parties pick who stands for them, through primaries, caucuses and money.
+? Does this system choose the best candidate, or the one who pleases the keenest supporters?
+us: 2028|primar(?:y|ies)|nominee|nomination|presidential (?:candidate|hopeful|race|contender)|endorse|front-?runner => Candidates have to win over their own party's voters first. That can reward stronger views than the general public holds.
+us*: us-elections => Stories about elections show how candidates, money and party support fit together.
+
+@@ statutory | Law-making | uk-parliament | 4
+= How an idea becomes law, and who can stop or change it on the way.
+? Does this need a new law, and does the government have the time and the votes?
+uk: ban\b|bans\b|new law|king's speech|legislat|white paper|consultation|royal assent|act of parliament => A policy usually needs a bill that passes both Houses. With a majority a government can nearly always do it, but time in Parliament is limited.
+
+@@ comparative | Comparing the UK and USA | comparative | 1
+= Finding what's similar and different between the two systems, and explaining why.
+? Could this happen in the other country? What would stop it?
+us*: comparative => Think about how the same thing would work in the UK, where the executive usually controls the legislature.
+uk*: comparative => Think about how the same thing would work in the USA, where powers are separated and the constitution is codified.

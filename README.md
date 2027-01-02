@@ -10,7 +10,7 @@ UK and US politics every morning, matched to A-level Politics topics. It runs on
 
 The page appears at `https://YOUR-USERNAME.github.io/politics-news/`.
 
-After that it makes one new page each morning, UK time. GitHub often starts timed jobs late, so it checks every half hour until the page is done. It also updates whenever you upload files.
+After that it makes a new page each morning and again around 5pm, UK time. GitHub often starts timed jobs late, so it checks every half hour until the page is done. It also updates whenever you upload files.
 
 ## Changing things
 
@@ -26,6 +26,8 @@ After that it makes one new page each morning, UK time. GitHub often starts time
 | Example questions | `questions.txt` |
 | The library (elections, leaders, cases, laws, groups, numbers, quotes) | `library/1-elections.txt` to `6-facts.txt` |
 | "Go deeper" parts of lessons, model essays, UK and USA table | `library/deeper-*.txt`, `essays.txt`, `compare.txt` |
+| "What this affects" links (mandate, sovereignty and so on) | `library/concepts.txt` |
+| Background on news stories | `library/angles.txt` |
 | Videos | `library/videos.txt` (one line each: video id, then title) |
 | News archive since 2022 | `archive.py` |
 | History timelines | `timelines.py` |
